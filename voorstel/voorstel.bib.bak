@@ -48,7 +48,7 @@
   year     = {2019},
 }
 
-@Article{DBLP:journals/corr/AlmeidaSM14,
+@Article{Almeida2014,
   author     = {Fernando Almeida and Jos{\'{e}} D. Santos and Jos{\'{e}} A. Monteiro},
   title      = {e-commerce business models in the context of web3.0 paradigm},
   eprint     = {1401.6102},
@@ -61,6 +61,10 @@
   journal    = {CoRR},
   timestamp  = {Mon, 13 Aug 2018 16:49:11 +0200},
   year       = {2014},
+}
+
+@Article{,
+  url = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4268681},
 }
 
 @Comment{jabref-meta: databaseType:biblatex;}
