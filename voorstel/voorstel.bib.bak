@@ -34,4 +34,18 @@
   file   = {Deloitte - Using Blockchain to Drive Supply Chain Transparency and Innovation:/Users/nino/Documents/HoGent/Vakken/SEM9/bachelorproef-20223/bp-literatuurstudie/blockchainXsupplyChain/us-blockchain-to-drive-supply-chain-innovation.pdf:PDF},
 }
 
+@Article{Ding2019,
+  author   = {Long Ding and Bin Hu and Changying Ke and Tingting Wang and Shan Chang},
+  title    = {Effects of IoT technology on gray market: An analysis based on traceability system design},
+  doi      = {https://doi.org/10.1016/j.cie.2019.06.038},
+  issn     = {0360-8352},
+  pages    = {80-94},
+  url      = {https://www.sciencedirect.com/science/article/pii/S0360835219303687},
+  volume   = {136},
+  abstract = {Gray market emerges when the retailer diverts product from a lower-price market to a higher-price market without the manufacturer’s permission. Internet of Thing (IoT) technology enables the manufacturer to track gray-product distribution and monitor gray market activity. In this paper, we aim to introduce IoT technology into gray market management and investigate the impact of IoT technology on gray market and firms' profits. First, we design an IoT-based traceability system which realizes the real-time monitoring of gray market activity. Based on the IoT-based traceability system, then we consider the manufacturer’s two coping strategies and establish three game models to examine how IoT technology affects gray market and firms’ profits. Finally, we present the numerical simulations to perfect and supplement our findings. We find that IoT technology has significant implications which can inhibit gray market. However, it is not always beneficial to the manufacturer or harmful to the retailer. If the manufacturer takes an appropriate coping strategy, a win-win situation can be achieved.},
+  journal  = {Computers & Industrial Engineering},
+  keywords = {Supply chain management, IoT technology, Gray market, Traceability system, Game theory},
+  year     = {2019},
+}
+
 @Comment{jabref-meta: databaseType:biblatex;}
