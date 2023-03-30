@@ -38,25 +38,45 @@ De technologie wordt omschreven als een middel tot "vertrouwenloos vertrouwen" w
 \subsection{Fundamentele aspecten van een blockchain}
 \label{sec:fundamentele-aspecten-blockchain}
 We bespreken enkele belangrijke aspecten waarop een blockchain functioneert. 
-\subsubsection{Wat is een node?}
-\label{sec:wat-is-een-node}
-Als we spreken over een node in de context van blockchain technologie, dan is een node een computer of toestel dat verbonden is aan het blockchain netwerk. Een node neemt deel aan het netwerk door het te ondersteunen en de volledigheid als veiligheid te behouden. \autocite{Ghiro2021} \\
-
-Elke node of computer die aansluit aan het blockchain netwerk krijgt een kopie van het volledige digitale grootboek en kan zelf de betrouwbaarheid van elke transactie op het netwerk controleren. Nodes communiceren met elkaar om transacties en blokken te verspreiden over het hele netwerk, zodat alle nodes over de meest actuele versie van de blockchain beschikken. \autocite{Ghiro2021} \\
-
-Nodes zijn van cruciaal belang voor de veiligheid en het gedecentraliseerde aspect van het blockchain netwerk. Ze zorgen ervoor dat geen enkel individu of organisatie het netwerk kan controleren. Bovendien hebben nodes de mogelijkheid om instemming te krijgen bij het nemen van beslissingen. Dit kan gaan over verbeteringen of uitbreidingen van protocollen, wat een blockchain netwerk echt gedecentraliseerd en democratisch maakt. \autocite{Ghiro2021} \\
-
-
-\subsubsection{Wat is een transactie?}
-\label{sec:registratie-transacties}
-Een transactie in de context van een blockchain valt te vergelijken met een banktransactie. Het duidt  een overhandeling aan van geld of (digitale) goederen tussen twee partijen dat op het blockchain netwerk wordt geregistreerd. Vaak wordt de term "node" genoemd als we het hebben over deelnemers van een netwerk. Een node is een computer dat deel uitmaakt van het blockchain netwerk. Elke deelnemer beschikt over een uniek blockchain adres dat te vergelijken is met een rekeningnummer bij een bank. \\
 
 \subsubsection{Wat is een blockchain adres?}
 \label{sec:wat-is-een-blockchain-adres}
 TODO
+\subsubsection{Wat is een publieke en private sleutel?}
+\label{sec:wat-is-een-publieke-private-sleutel}
+TODO
+
+\subsubsection{Wat is een node?}
+\label{sec:wat-is-een-node}
+Als we spreken over een node in de context van blockchain technologie, dan is een node een computer of toestel dat verbonden is aan het blockchain netwerk. Een node neemt deel aan het netwerk door het te ondersteunen en de volledigheid als veiligheid te behouden. \autocite{Ghiro2021} \\
+
+Elke node of computer die aansluit aan het blockchain netwerk krijgt een kopie van het volledige digitale grootboek en kan zelf de betrouwbaarheid van elke transactie op het netwerk controleren. Nodes communiceren met elkaar om transacties en blokken te verspreiden over het hele netwerk, zodat alle nodes over de meest actuele versie van de blockchain beschikken. Dit soort netwerk noemen we een peer-to-peer netwerk (P2P), omdat deze computers (of nodes) zich als soort van collega's gaan gedragen. \autocite{Ghiro2021} \\
+
+Nodes zijn van cruciaal belang voor de veiligheid en het gedecentraliseerde aspect van het blockchain netwerk. Ze zorgen ervoor dat geen enkel individu of organisatie het netwerk kan controleren. Bovendien hebben nodes de mogelijkheid om instemming te krijgen bij het nemen van beslissingen. Dit kan gaan over verbeteringen of uitbreidingen van protocollen, wat een blockchain netwerk echt gedecentraliseerd en democratisch maakt. \autocite{Ghiro2021} \\
+
+\subsubsection{Verschillende types van nodes}
+\label{sec:types-van-nodes}
+Er zijn verschillende types van nodes binnen een blockchain netwerk. Zo zijn er Full Nodes, Light Nodes en Minder Nodes. Full Nodes of volledige nodes staan in voor het opslaan van een volledige kopie van de blockchain als het valideren van alle transacties en blokken. Lichte nodes houden maar een deel bij en vertrouwen op de volledige nodes om transacties te valideren. Miner nodes zijn verantwoordelijk voor het aanmaken van nieuwe blokken op de blockchain door middel van het "mining" proces. Hierover later meer. \autocite{Ghiro2021} \\
+
+\subsubsection{Wat is een transactie?}
+\label{sec:registratie-transacties}
+Een transactie in de context van een blockchain valt te vergelijken met een banktransactie. Het duidt  een overhandeling aan van geld of (digitale) goederen tussen twee partijen dat op het blockchain netwerk wordt geregistreerd. Dit kan gaan over de overdracht van cryptovaluta of een ander type van digitale goederen. Een node is een computer dat deel uitmaakt van het blockchain netwerk. Elke deelnemer beschikt over een uniek blockchain adres dat te vergelijken is met een rekeningnummer bij een bank. \autocite{Ghiro2021} \\
+
+Elke transactie op de blockchain bevat informatie zoals de publieke sleutel van de zender en de ontvanger, het bedrag van de overgedragen waarde, en een digitale handtekening die de echtheid van de transactie controleert. Deze gegevens worden permanent opgesllagen op de blockchain en is toegankelijk voor iedereen met toegang tot het blockchain netwerk. \autocite{Ghiro2021} \\
+
 \subsubsection{Hoe wordt een transactie geregistreerd op de blockchain?}
 \label{sec:registratie-transacties}
-Alles begint bij een transactie die wordt aangekondigd door een bepaalde computer of deelnemer in het netwerk. Een blockchain netwerk bestaat uit nodes of computers die elkaar informatie gaan doorgeven over de staat van het netwerk. Dit soort netwerk noemen we een peer-to-peer netwerk (P2P), omdat deze computers (of nodes) zich als soort van collega's gaan gedragen.
+Alles begint bij een transactie die wordt aangekondigd door een node in het peer-to-peer (P2P) netwerk. Deze transactie wordt ontvangen door nodes die aan de hand van een protocol een validatie gaan uitvoeren, om te controleren of deze transactie geldig is. Dit soort protocol noemen we een consensus protocol. De transactie wordt geldig verklaard als de nodes tot een consensus of besluit komen, waarbij het toestel in kwestie, effectief de eigenaar is over de middelen die het wenst uit te geven. \autocite{Ghiro2021} \\
+
+Vanaf dat een transactie geldig is verklaard:
+\begin{enumerate}
+    \item Transactie wordt gegroepeerd samen met alle andere transacties die ook recentelijk zijn goedgekeurd. 
+    \item Na het succesvol groeperen, worden deze transacties omhult door een nieuwe blok en toegevoegd aan de blockchain. Door het toevoegen wordt het ook geregistreerd in het digitaal grootboek. 
+    \item Succes van deze transactie wordt  rondgestuurd naar de gebruikers en overgebracht naar het apparaat of node binnen het netwerk.
+\end{enumerate}
+
+
+
 \subsubsection{Publieke of toestemmingsvrije blockchain}
 \label{sec:publiek-toestemmingsvrij-blockchain}
 
