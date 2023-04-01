@@ -100,10 +100,38 @@ In het geval dat men kritische bedrijfsoperaties moet ondersteunen, waar er geen
 Toestemmingsloze grootboeken of blockchains maken het mogelijk om de nood aan vertrouwde tussenpersonen zoals banken te elimeneren. Het validatieproces vindt steeds  transparant in het openbaar plaats, zonder dat enige identiteit van de gebruiker wordt vrijgegegeven.
 \\
 \\
-Een blockchain zonder vereiste toestemming kan worden aanzien als iets dat vertrouwen opbouwt in een vertrouwensloos netwerk. Een netwerk met een open markt, beschermend van privacy, zonder nood aan tussenpersonen.
+Een blockchain zonder vereiste toestemming kan worden aanzien als iets dat vertrouwen opbouwt in een vertrouwensloos netwerk. Een netwerk met een open markt, beschermend van privacy, zonder nood aan vertrouwenspersonen.
+
+\subsection{Veiligheid en validatie}
+\label{sec:veiligheid-validatie}
 
 \subsubsection{De nood aan een geschiedenis van transacties}
 \label{sec:nood-geschiedenis-transacties}
+Nodes die fungeren als validators hebben nood aan een geschiedenis om te bepalen wie en hoeveel middelen elke gebruiker verbruikt. Om nieuwe transacties te kunnen valideren is deze informatie onmisbaar. Het bijhouden van een geschiedenis is echter niet vanzelfsprekend en kan ingewikkeld worden in een gedistribueerd systeem. Een probleem dat zich kan voordoen is het zogenaamde 'Dubbele Bestedings Probleem'. \autocite{Ghiro2021}
+
+\subsubsection{Probleem van een dubbele uitbesteding}
+\label{sec:probleem-dubbele-uitbesteding}
+We hebben in deze studie al gesproken over het soort netwerk waarop een Blockchain steunt, namelijk het Peer-to-Peer netwerk (P2P), dat rekent op zijn verbonden nodes of computers om het in stand en veilig te houden door te communiceren met elkaar. Deze communicatie kan echter vertragingen oplopen. In scenario's waar er een bepaalde geldwaarde of digitale goederen worden overgedragen, mogen vertragingen geen invloed hebben op de juistheid van dit proces. Dit probleem wordt ook wel het gedistribueerd consensus probleen genoemd. Te vergelijken met een evenwaardig probleem waarbij een gedistribueerde server instaant voor het aanduiden van tijd om transacties te kunnen sorteren in een onbetwistbare chronologoische volgorde.
+\\
+\\
+Hieronder een afbeelding dat een beeld geeft van hoe twee transacties die dezelfde hoeveelheid aan middelen uitgeven, in een verschillende volgorde kunnen uitgevoerd worden door verschillende validators, verspreid over het P2P netwerk.  
+\begin{figure}[!]
+    \centering
+    \includegraphics[width=0.25\textwidth]{bachproef/graphics/hogent_logo.eps}
+    \caption{Dubbel uitgaven probleem}
+    \label{fig:my_label}
+\end{figure}
+\\
+\\
+Wanneer er vertraging oploopt bij de communicatie in een blockchain, verwijst dit naar de tijd die nodig is om een nieuw aangemaakte transactie (of blok van transacties) uit te zenden en door heel het netwerk te verspreiden, zodat alle knooppunten op de hoogte zijn van deze informatie. Een vertraging kan voorkomen door verschillende factoren zoals een overbelast netwerk, de afstand tussen nodes en het aantal nodes die zich in het netwerk bevinden. Hoe meer nodes, hoe langer het duurt eer dat iedereen op de hoogte is.
+\\
+\\
+Het gevolg van vertraging bij communicatie kan gevolgen hebben op de algemene prestaties en veiligheid van het blockchain netwerk. Hoe meer tijd er nodig is om informatie over een nieuwe blok of transactie door het nettwerk te verspreiden, hoe langer het duurt om de blok of transactie effectief te bevestigingen en hoe hoger het risico op het dubbele uitgaven probleem. Het vermijden of minimaliseren van deze vertragingen is noodzakelijk om de efficiëntie en veilighoud tot stand te houden in het blockchain netwerk.
+\\
+\subsubsection{Oplossing voor een dubbele uitbesteding}
+\label{sec:oplossing-dubbele-uitbesteding}
+Op het moment dat het probleem zich voordoet, is het belangrijk dat validators overeenkomen in welke volgorde ze deze transacties gaan uitvoeren. Ze moeten bepalen welke van hen als eerste aan de beurt komt, geldig wordt verklaard, en welke als tweede komt die uiteindelijk geweigerd moet worden.
+
 
 \subsection{Architectuur van een blockchain}
 \label{sec:blockchain-datastructuur}
