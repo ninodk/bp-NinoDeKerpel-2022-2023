@@ -132,10 +132,51 @@ Het gevolg van vertraging bij communicatie kan gevolgen hebben op de algemene pr
 \label{sec:oplossing-dubbele-uitbesteding}
 Op het moment dat het probleem zich voordoet, is het belangrijk dat validators overeenkomen in welke volgorde ze deze transacties gaan uitvoeren. Ze moeten bepalen welke van hen als eerste aan de beurt komt, geldig wordt verklaard, en welke als tweede komt die uiteindelijk geweigerd moet worden.
 
+\subsection{Is een historiek niet voldoende voor een correcte validatie?}
+\label{sec:historiek-niet-voldoende-validatie}
+Een gebruiker met slechte bedoelingen zou de inhoud van een blok kunnen wijzigen om een ongewenste transactie te verwerpen en zo het validatieproces te vervalsen. Om vervalsingen tegen te gaan moet een blockchain het volgende zijn:
+\begin{itemize}
+    \item Onvervalsbaar
+    \begin{itemize}
+        \item  Er moet op een eenvoudige manier gecontroleerd worden of transacties na de registratie gemanipuleerd zijn.
+        \item Er moet op een eenvoudige manier vastgesteld worden of er effectief informatie van  de transactie is gewijzigd. 
+    \end{itemize}
+    \item Onveranderlijk
+    \begin{itemize}
+        \item Een digitaal grootboek op basis van blockchain moet aanvallen  met aanleiding tot manipulatie kunnen weerstaan.
+    \end{itemize}
+\end{itemize}
+De eigenschap van onvervalsbaarheid van blockchains wordt bereikt door het integreren van Cryptografische Hash Functies (CHFs) in de datastructuur van een blockchain. Dit wordt uitgelegd in paragraaf \ref{sec:blockchain-datastructuur}.
+
 
 \subsection{Architectuur van een blockchain}
 \label{sec:blockchain-datastructuur}
-TODO: datastructuur
+Het integreren van Cryptografische Hash Functies (CHFs) zijn noodzakelijk om blockchains onvervalsbaar te houden. Dit bekomt men door transacties te groeperen in blokken, die op hun beurt nog wat extra informatie bevatten. Hieronder een figuur om een beeld te schetsen. 
+\subsubsection{Wat is Hashen?}
+\label{sec:wat-is-hashen}
+Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gegevens naar een code van een vooraf bepaalde en afgesproken grootte. Deze code noemen we een Hash(code). Een Hash is vergelijkbaar met een digitale vingerafdruk om toegang te verkrijgen tot die originele gegevens, en dient als een manier om de volledigheid en betrouwbaarheid van die gegevens te verifiëren. Je kan het vergelijken met een kluis waar (gevoelige) informatie in wordt opgeslagen, de hashcode die nodig is om deze te openen en toegang te krijgen tot die informatie.
+
+\subsubsection{Het gebruik van Hashen in blockchain}
+\label{sec:hashen-in-blockchain}
+We nemen de cryptovaluta Bitcoin als voorbeeld om inzicht te creëren in hoe zo een Cryptografische Hash Functie (CHF) tewerk gaat. 
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.25\textwidth]{bachproef/graphics/hogent_logo.eps}
+    \caption{Structuur van een blockchain}
+    \label{fig:fig2_structure_blockchain}
+\end{figure}
+In Bitcoin is een blok geldig als bij het hashen van de geegevens, de ervan geproduceerde hashwaarde (met vaste lengte) een vooraf bepaald aantal voorloopnullen bevat. Dit noemen we een Blok Hash. De Blok hash, uitgedrukt in een getal, moet lager zijn dan een bepaalde streefwaarde. Die streefwaarde kan steeds worden aangepast om de moeilijkheid te verhogen of verlagen voor het vinden van een geldige Blok Hash.
+\\
+\\
+Het vinden van een Blok Hash kan een moeilijke opdracht zijn door de willekeurige aard van CHFs, en de keuze van de strategie van de node voor het aanmaken van nieuwe blokken. 
+
+\subsection{Aanmaken van nieuwe blockchain blokken}
+\label{sec:aanmaken-nieuwe-blokken}
+Het aanmaken van nieuwe blokken verloopt als volgt:
+\begin{enumerate}
+    \item Een validator groepeert een aantal recente transacties tesamen, en kent een tijdstip toe
+    \item 
+\end{enumerate}
 \subsection{Consensus protocollen}
 \label{sec:consensus-protocollen}
 TODO: PoW mechanisme
