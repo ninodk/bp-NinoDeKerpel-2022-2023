@@ -174,11 +174,34 @@ Het vinden van een Blok Hash kan een moeilijke opdracht zijn door de willekeurig
 \label{sec:aanmaken-nieuwe-blokken}
 Het aanmaken van nieuwe blokken verloopt als volgt:
 \begin{enumerate}
-    \item Een validator groepeert een aantal recente transacties tesamen, en kent een tijdstip toe
-    \item 
+    \item Een validator groepeert een aantal recente transacties tesamen, en kent een tijdstip toe.
+    \item In de nieuwe blok wordt de hash opgeslagen van de vorige blok
+    \item Een validator raadt een willekeurige waarde (of ook wel nonce genoemd)
+    \begin{enumerate}
+        \item De willekeurige waarde of  none wordt opgenomen in de nieuwe blok
+        \item De hashfuntie neemt de gegevens van de transactie als invoer en geeft een uniek numeriek bericht terug als resultaat. Dit noemt men ook wel de message digest.
+        \item De nieuwe "message digest" wordt een blok hash kandidaat
+    \end{enumerate}
+    \item Een node wordt gedwongen steeds stap 3 opnieuw te proberen met zoveel mogelijk verschillende willekeurige waarden of nonces totdat het een geldige Blok Hash produceert.
 \end{enumerate}
+
+We verwijzen naar vorige blokken om tijdsafhankelijkheid af te dwingen tussen de aangemaakte blokken, en dus vormt een ketting van blokken, vandaar de term blockchain. 
+\\
+\\
+Als deze message digest kleiner is dan de vooropgelegde streefwaarde, dan wordt deze ongeldig verklaard.
+
+\subsubsection{Het mechanisme als een fraudebestendige technologie}
+\label{sec:fraudebestendig-technologie}
+In blockchain wordt de "message digest" of het unieke numerieke bericht gebruikt om de gegevens van de transactie veilig te houden en onvervalsbaar te maken. De hashfunctie gaat voor elke invoer van gegevens, dat van elke type kan zijn, in dit geval een transactie, een unieke message digest genereren. Dus voor elke verandering in de gegevens van de transacite wordt er een nieuwe message digest gegenereerd. Daarom fungeert die message digest als een digitale vingerafdruk voor de gegevens en kan het worden gebruikt om elke manipulatie of wijziging van de oorspronkelijke gegevens op te sporen.
+\\
+\\
+Elke blok in de blockchain bevat een reeks van transacties die door de hashfunctie gekenmerkt wordt door een unieke message digest, die wordt opgeslagen in de volgende blok. Elke blok is dus gekoppeld aan de vorige met behulp van die message digest en creëert dus een ketting van blokken. Deze koppeling van blokken creëert een onbreekbare keten waarbij elke verandering in een blok een verschil veroorzaakt in de hash ervan en dus als een domino-effect alle opeenvolgende ongeldig verklaard. 
+\\
+Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie. 
+
 \subsection{Consensus protocollen}
 \label{sec:consensus-protocollen}
+\subsubsection{Proof-of-Work (PoW)}
 TODO: PoW mechanisme
 
 \subsection{Veiligheid en validatie}
