@@ -313,9 +313,45 @@ De eerste twee die we bespreken zijn traditionele DB technologieën die we gaan 
 \textbf{Een gedistribueerde databank} is moeilijker om mee te knoeien. Iemand die een aanval doet moet meer nodes aantasten of manipuleren, aangezien elke node in het netwerk een kopie heeft van de databank. Alle schrijfoperaties worden ook gevalideerd door een groep van peers. Dit mechanisme vergroot transparantie omdat er geen volledig vertrouwen meer moet zijn in één centrale beheerder. Het systeem is echter pas veilig als de meerderheid van de deelnemers ook eerlijk is.
 \\
 \\
-Beheerders zijn vrij voor het opslaan van gegevens in eender welke datastructuur op voorwaarde dat de applicaite voldoet aan de vooropgestelde vereisten in het interne consensus protocol. 
+Beheerders zijn vrij voor het opslaan van gegevens in eender welke datastructuur op voorwaarde dat de applicaite voldoet aan de vooropgestelde vereisten in het interne consensus protocol. Deze datastructuren hoeven niet per se blockchains te zijn. 
+
+\textbf{Klassieke blockchains} \\
+Enkele iconische blockchain platformen zoals Bitcoin en Ethereum steunt op het Proof-of-Work mechanisme, net zoals andere populaire blockchains die samen meer dan 90\% van de markt kapitaliseren van de bestaande cryptovaluta's. Publieke, toestemmingsvrije en Proof-of-Work gebasseerde blockchains worden ook wel klassieke blockchains genoemd. Dit is een bijzonder geval van gedecentraliseerde databanken waar transparantie en onveranderlijkheid tot het uiterste worden benut. De datastructuur van deze klassieke blockchains is zoals het zelf zegt, een ketting van (data)blokken. Deze datastructuur komt overeen met een gelinkte lijst die wordt gekenmerkt door cryptografische koppelingen en blokken van transacties, als items van een lijst.
+
+\textbf{Onveranderlijk} omdat in een blockchain enkel data kan worden toegevoegd en nooit worden verwijderd of gewijzigd.
+\textbf{Openbaar en transparant} omdat alle transacties op elk moment gevalideerd kunnen worden door elke deelnemer in het netwerk.
+\textbf{Open voor anonieme gebruikers} door een sterk consensus protocol die het digitaal grootboek veilig houdt. Dit leidt echter wel tot trage transactiesnelheden, hogere wachttijden en stroomverbruik.
+\\
+\\
+Sterke consensus mechanismen die worden gebruikt in publieke blockchains zorgen inderdaad voor vertraging en vergen meer stroom. Maar hierdoor is er geen nood meer aan vertrouwde autoriteiten en is het mogelijk om transacties door te voeren tussen anonieme en onbetrouwbare gebruikers.
+
 \subsubsection{Connotatieve betekenis van blockchain}
 \label{sec:connotatieve-betekenis-blockchain}
+De connotatieve betekenis van een blockchain is de voorstelling die eraan is verbonden, de emotionele aard dat het met zich meebrengt bovenop de eigenlijke betekenis. 
+\\
+\\
+\textbf{Verschillende karakteristieken} van een blockchain onderscheiden het van alle andere gedistribueerde grootboek technologiën.
+\begin{enumerate}
+    \item Openheid voor anonieme gebruikers
+    \begin{enumerate}
+        Het eerste en belangrijke kenmerk van een blockchain. Een blockchain heeft het vernogen om de privacy van de gebruiker meer dan ooit te beschermen in vergelijking met banken of andere gecentraliseerde implementaties van een gedeeld grootboek door open te staan voor anonimiteit van gebruikers. Dit is fundamenteel voor het maken van gedecentraliseerde blockchains.
+\\
+\\
+Als een gebruiker identificeerbaar zou moeten zijn, zou er nood zijn aan een vertrouwde, mogelijks discriminerende partij, wat het gedecentraliseerde aspect van het grootboek in gevaar zou brengen.
+\\
+\\
+Openheid voor anonieme gebruikers is dus noodzakelijk voor een blockchain, maar introduceert een nieuw probleem. Anonimiteit zorgt ervoor dat transacties niet betwist kunnen worden. Een gebruiker die anoniem is kan men niet vervolgen in geval van fraude, wat wilt zeggen dat gebruikers moeten accepteren dat transacties dus niet betwist kunnen worden. 
+\\
+\\
+Het aanvaarden van onbetwistbare transacties kan alleen maar als men op eigen houtje, op elk moment, kan controleren of een transactie geldig is. Dit is het volledig tegenovergestelde van centrale vertrouwde autoriteit, bijvoorbeeld een bank. Een gebruiker zou hierbij kunnen vertrouwen op een privaat, niet-transparant en intern grootboek van deze bank om transacties te beheren.
+\\
+\\
+Het verwijderen van vertrouwde tussenpersonen vereist een openbaar grootboek van transacties. Anders wordt gedistribueerde validatie onmogelijk.
+    \end{enumerate}
+    \item Openbare en volledige geschiedenis van transacties
+    \item Een sterk gedistribueerd consensus protocoll
+\end{enumerate}
+
 
 \subsection{Wat zijn Smart Contracts of Slimme Contracten?}
 \label{sec:smart-contracts}
