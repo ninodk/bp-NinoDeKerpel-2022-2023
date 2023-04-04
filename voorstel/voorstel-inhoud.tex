@@ -18,7 +18,9 @@ De steeds toenemende nood aan een transparantere wereld gaat hand in hand met de
 \label{sec:introductie}
 Blockchain kreeg een kop in de krant met de komst van de meest succesvolle digitale munt, Bitcoin. In 2021 haalde de munt met storm en wind een nieuw record met een marktkapitalisatie van 758 miljard dollar. Velen kregen voor het eerst te maken met de term blockchain, toch bestaat het al een tijdje. In 2008 werd blockchain ontwikkeld door een mysterieuze Satoshi Nakamoto, met de bedoeling een manier te leveren om transacties en gebeurtenissen op te slaan en te verzamelen in een digitaal grootboek. De volledige geschiedenis ervan is toegankelijk voor iedereen, beschermd tegen aanvallen en de gegevens hierin opgeslagen zijn onveranderlijk. Het enthousiasme dat Bitcoin met zich mee bracht leidde tot een breder gebied waar blockchain kan worden toegepast. Samen met dat enthousiasme kwamen ook veel onduidelijkheden die het concept van blockchain vaag en verdacht deed lijken. Een oude maar toch nieuwe technnologie die gebruikt kan worden door toepassingen in verschillende domeinen, zoals gezondheidszorg, banken, toeleveringsketens, slimme steden, etc. Elk met hun vereisten voor prestaties en veiligheid. In deze literatuurstudie gaan we deze onzekerheden aanpakken door de definitie te gaan ontleden en de fundamentele eigenschappen, architectuur en veiligheid te bespreken dat de essentie vormt van deze technologie.
 \autocite{Ghiro2021}
+
 \subsubsection{Waarom kwam Blockchain tot stand?}
+TODO
 \subsubsection{Architectuur}
 \label{sec:architectuur}
 Een blockchain is zoals het woord het zelf zegt een ketting van blokken. Deze blokken bevatten en bewaren informatie zoals transacties die gemaakt zijn, hoeveelheden en de betrokken partijen. Het is mogelijk toegang te krijgen tot alle vorige blokken die in de ketting aan elkaar zijn verbonden. Op die manier bewaart het digitale grootboek de volledige geschiedenis van activa en instructies, van de eerste tot de laatste.
@@ -28,7 +30,7 @@ Een blockchain is zoals het woord het zelf zegt een ketting van blokken. Deze bl
 \label{sec:veiligheid-validatie}
 Blockchain vergemakkelijkt authenticiteit door bij verschillende gebruikers te gaan controleren dat hun kopie van de blockchain overeenkomst alle anderen. 
 
-Validatie transacties gebeurt volgens het Proof-of-Work model waarbij elke transactie wordt gevalideerd door een netwerk van gebruikers. Deze gebruikers worden "miners" genoemd. De taak van minders is het uitvoeren van grote berekeningen om hun "werk" aan te tonen en moeten dit telkens doen voordat ze het recht krijgen een nieuze blok toe te voegen aan de ketting. 
+Validatie transacties gebeurt volgens het Proof-of-Work model waarbij elke transactie wordt gevalideerd door een netwerk van gebruikers. Deze gebruikers worden "miners" genoemd. De taak van miners is het uitvoeren van grote berekeningen om hun "werk" aan te tonen en moeten dit telkens doen voordat ze het recht krijgen een nieuze blok toe te voegen aan de ketting. 
 \\
 De hoeveelheid werk dat nodig is om elke blok te creëren zou (in theorie) iemand met kwaadwillige bedoelingen moeten ontmoedigen om de hele blockchain te creërenmet gemanipuleerde gegevens om de authentieke kopieën te vervangen. 
 \\
@@ -111,10 +113,10 @@ Nodes die fungeren als validators hebben nood aan een geschiedenis om te bepalen
 
 \subsubsection{Probleem van een dubbele uitbesteding}
 \label{sec:probleem-dubbele-uitbesteding}
-We hebben in deze studie al gesproken over het soort netwerk waarop een Blockchain steunt, namelijk het Peer-to-Peer netwerk (P2P), dat rekent op zijn verbonden nodes of computers om het in stand en veilig te houden door te communiceren met elkaar. Deze communicatie kan echter vertragingen oplopen. In scenario's waar er een bepaalde geldwaarde of digitale goederen worden overgedragen, mogen vertragingen geen invloed hebben op de juistheid van dit proces. Dit probleem wordt ook wel het gedistribueerd consensus probleen genoemd. Te vergelijken met een evenwaardig probleem waarbij een gedistribueerde server instaant voor het aanduiden van tijd om transacties te kunnen sorteren in een onbetwistbare chronologoische volgorde.
+We hebben in deze studie al gesproken over het soort netwerk waarop een Blockchain steunt, namelijk het Peer-to-Peer netwerk (P2P), dat rekent op zijn verbonden nodes of computers om het in stand en veilig te houden door te communiceren met elkaar. Deze communicatie kan echter vertragingen oplopen. In scenario's waar er een bepaalde geldwaarde of digitale goederen worden overgedragen, mogen vertragingen geen invloed hebben op de juistheid van dit proces. Dit probleem wordt ook wel het gedistribueerd consensus probleen genoemd. Te vergelijken met een evenwaardig probleem waarbij een gedistribueerde server instaant voor het aanduiden van tijd om transacties te kunnen sorteren in een onbetwistbare chronologoische volgorde. \autocite{Ghiro2021}
 \\
 \\
-Hieronder een afbeelding dat een beeld geeft van hoe twee transacties die dezelfde hoeveelheid aan middelen uitgeven, in een verschillende volgorde kunnen uitgevoerd worden door verschillende validators, verspreid over het P2P netwerk.  
+Hieronder een afbeelding dat een beeld geeft van hoe twee transacties die dezelfde hoeveelheid aan middelen uitgeven, in een verschillende volgorde kunnen uitgevoerd worden door verschillende validators, verspreid over het P2P netwerk.
 \begin{figure}[!]
     \centering
     \includegraphics[width=0.25\textwidth]{bachproef/graphics/hogent_logo.eps}
@@ -123,14 +125,14 @@ Hieronder een afbeelding dat een beeld geeft van hoe twee transacties die dezelf
 \end{figure}
 \\
 \\
-Wanneer er vertraging oploopt bij de communicatie in een blockchain, verwijst dit naar de tijd die nodig is om een nieuw aangemaakte transactie (of blok van transacties) uit te zenden en door heel het netwerk te verspreiden, zodat alle knooppunten op de hoogte zijn van deze informatie. Een vertraging kan voorkomen door verschillende factoren zoals een overbelast netwerk, de afstand tussen nodes en het aantal nodes die zich in het netwerk bevinden. Hoe meer nodes, hoe langer het duurt eer dat iedereen op de hoogte is.
+Wanneer er vertraging oploopt bij de communicatie in een blockchain, verwijst dit naar de tijd die nodig is om een nieuw aangemaakte transactie (of blok van transacties) uit te zenden en door heel het netwerk te verspreiden, zodat alle knooppunten op de hoogte zijn van deze informatie. Een vertraging kan voorkomen door verschillende factoren zoals een overbelast netwerk, de afstand tussen nodes en het aantal nodes die zich in het netwerk bevinden. Hoe meer nodes, hoe langer het duurt eer dat iedereen op de hoogte is. \autocite{Ghiro2021}
 \\
 \\
-Het gevolg van vertraging bij communicatie kan gevolgen hebben op de algemene prestaties en veiligheid van het blockchain netwerk. Hoe meer tijd er nodig is om informatie over een nieuwe blok of transactie door het nettwerk te verspreiden, hoe langer het duurt om de blok of transactie effectief te bevestigingen en hoe hoger het risico op het dubbele uitgaven probleem. Het vermijden of minimaliseren van deze vertragingen is noodzakelijk om de efficiëntie en veilighoud tot stand te houden in het blockchain netwerk.
+Het gevolg van vertraging bij communicatie kan gevolgen hebben op de algemene prestaties en veiligheid van het blockchain netwerk. Hoe meer tijd er nodig is om informatie over een nieuwe blok of transactie door het nettwerk te verspreiden, hoe langer het duurt om de blok of transactie effectief te bevestigingen en hoe hoger het risico op het dubbele uitgaven probleem. Het vermijden of minimaliseren van deze vertragingen is noodzakelijk om de efficiëntie en veilighoud tot stand te houden in het blockchain netwerk. \autocite{Ghiro2021}
 \\
 \subsubsection{Oplossing voor een dubbele uitbesteding}
 \label{sec:oplossing-dubbele-uitbesteding}
-Op het moment dat het probleem zich voordoet, is het belangrijk dat validators overeenkomen in welke volgorde ze deze transacties gaan uitvoeren. Ze moeten bepalen welke van hen als eerste aan de beurt komt, geldig wordt verklaard, en welke als tweede komt die uiteindelijk geweigerd moet worden.
+Op het moment dat het probleem zich voordoet, is het belangrijk dat validators overeenkomen in welke volgorde ze deze transacties gaan uitvoeren. Ze moeten bepalen welke van hen als eerste aan de beurt komt, geldig wordt verklaard, en welke als tweede komt die uiteindelijk geweigerd moet worden. \autocite{Ghiro2021}
 
 \subsection{Is een historiek niet voldoende voor een correcte validatie?}
 \label{sec:historiek-niet-voldoende-validatie}
@@ -146,26 +148,27 @@ Een gebruiker met slechte bedoelingen zou de inhoud van een blok kunnen wijzigen
         \item Een digitaal grootboek op basis van blockchain moet aanvallen  met aanleiding tot manipulatie kunnen weerstaan.
     \end{itemize}
 \end{itemize}
-De eigenschap van onvervalsbaarheid van blockchains wordt bereikt door het integreren van Cryptografische Hash Functies (CHFs) in de datastructuur van een blockchain. Dit wordt uitgelegd in paragraaf \ref{sec:blockchain-datastructuur}.
+
+De eigenschap van onvervalsbaarheid van blockchains wordt bereikt door het integreren van Cryptografische Hash Functies (CHFs) in de datastructuur van een blockchain. Dit wordt uitgelegd in paragraaf \ref{sec:blockchain-datastructuur}. \autocite{Ghiro2021}
 
 
 \subsection{Architectuur van een blockchain}
 \label{sec:blockchain-datastructuur}
-Het integreren van Cryptografische Hash Functies (CHFs) zijn noodzakelijk om blockchains onvervalsbaar te houden. Dit bekomt men door transacties te groeperen in blokken, die op hun beurt nog wat extra informatie bevatten. Hieronder een figuur om een beeld te schetsen. 
+Het integreren van Cryptografische Hash Functies (CHFs) zijn noodzakelijk om blockchains onvervalsbaar te houden. Dit bekomt men door transacties te groeperen in blokken, die op hun beurt nog wat extra informatie bevatten. Hieronder een figuur om een beeld te schetsen. \autocite{Ghiro2021}
 \subsubsection{Wat is Hashen?}
 \label{sec:wat-is-hashen}
-Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gegevens naar een code van een vooraf bepaalde en afgesproken grootte. Deze code noemen we een Hash(code). Een Hash is vergelijkbaar met een digitale vingerafdruk om toegang te verkrijgen tot die originele gegevens, en dient als een manier om de volledigheid en betrouwbaarheid van die gegevens te verifiëren. Je kan het vergelijken met een kluis waar (gevoelige) informatie in wordt opgeslagen, de hashcode die nodig is om deze te openen en toegang te krijgen tot die informatie.
+Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gegevens naar een code van een vooraf bepaalde en afgesproken grootte. Deze code noemen we een Hash(code). Een Hash is vergelijkbaar met een digitale vingerafdruk om toegang te verkrijgen tot die originele gegevens, en dient als een manier om de volledigheid en betrouwbaarheid van die gegevens te verifiëren. Je kan het vergelijken met een kluis waar (gevoelige) informatie in wordt opgeslagen, de hashcode die nodig is om deze te openen en toegang te krijgen tot die informatie.  \autocite{Ghiro2021}
 
 \subsubsection{Het gebruik van Hashen in blockchain}
 \label{sec:hashen-in-blockchain}
-We nemen de cryptovaluta Bitcoin als voorbeeld om inzicht te creëren in hoe zo een Cryptografische Hash Functie (CHF) tewerk gaat. 
+We nemen de cryptovaluta Bitcoin als voorbeeld om inzicht te creëren in hoe zo een Cryptografische Hash Functie (CHF) tewerk gaat. \autocite{Ghiro2021}
 \begin{figure}[h!]
     \centering
     \includegraphics[width=0.25\textwidth]{bachproef/graphics/hogent_logo.eps}
     \caption{Structuur van een blockchain}
     \label{fig:fig2_structure_blockchain}
 \end{figure}
-In Bitcoin is een blok geldig als bij het hashen van de geegevens, de ervan geproduceerde hashwaarde (met vaste lengte) een vooraf bepaald aantal voorloopnullen bevat. Dit noemen we een Blok Hash. De Blok hash, uitgedrukt in een getal, moet lager zijn dan een bepaalde streefwaarde. Die streefwaarde kan steeds worden aangepast om de moeilijkheid te verhogen of verlagen voor het vinden van een geldige Blok Hash.
+In Bitcoin is een blok geldig als bij het hashen van de geegevens, de ervan geproduceerde hashwaarde (met vaste lengte) een vooraf bepaald aantal voorloopnullen bevat. Dit noemen we een Blok Hash. De Blok hash, uitgedrukt in een getal, moet lager zijn dan een bepaalde streefwaarde. Die streefwaarde kan steeds worden aangepast om de moeilijkheid te verhogen of verlagen voor het vinden van een geldige Blok Hash. \autocite{Ghiro2021}
 \\
 \\
 Het vinden van een Blok Hash kan een moeilijke opdracht zijn door de willekeurige aard van CHFs, en de keuze van de strategie van de node voor het aanmaken van nieuwe blokken. 
@@ -178,57 +181,108 @@ Het aanmaken van nieuwe blokken verloopt als volgt:
     \item In de nieuwe blok wordt de hash opgeslagen van de vorige blok
     \item Een validator raadt een willekeurige waarde (of ook wel nonce genoemd)
     \begin{enumerate}
-        \item De willekeurige waarde of  none wordt opgenomen in de nieuwe blok
+        \item De willekeurige waarde of  nonce wordt opgenomen in de nieuwe blok
         \item De hashfuntie neemt de gegevens van de transactie als invoer en geeft een uniek numeriek bericht terug als resultaat. Dit noemt men ook wel de message digest.
         \item De nieuwe "message digest" wordt een blok hash kandidaat
     \end{enumerate}
     \item Een node wordt gedwongen steeds stap 3 opnieuw te proberen met zoveel mogelijk verschillende willekeurige waarden of nonces totdat het een geldige Blok Hash produceert.
 \end{enumerate}
+\autocite{Ghiro2021}
 
-We verwijzen naar vorige blokken om tijdsafhankelijkheid af te dwingen tussen de aangemaakte blokken, en dus vormt een ketting van blokken, vandaar de term blockchain. 
+We verwijzen naar vorige blokken om tijdsafhankelijkheid af te dwingen tussen de aangemaakte blokken, en dus vormt een ketting van blokken, vandaar de term blockchain. \autocite{Ghiro2021}
 \\
 \\
-Als deze message digest kleiner is dan de vooropgelegde streefwaarde, dan wordt deze ongeldig verklaard.
+Als deze message digest kleiner is dan de vooropgelegde streefwaarde, dan wordt deze ongeldig verklaard. \autocite{Ghiro2021}
 
 \subsubsection{Het mechanisme als een fraudebestendige technologie}
 \label{sec:fraudebestendig-technologie}
-In blockchain wordt de "message digest" of het unieke numerieke bericht gebruikt om de gegevens van de transactie veilig te houden en onvervalsbaar te maken. De hashfunctie gaat voor elke invoer van gegevens, dat van elke type kan zijn, in dit geval een transactie, een unieke message digest genereren. Dus voor elke verandering in de gegevens van de transacite wordt er een nieuwe message digest gegenereerd. Daarom fungeert die message digest als een digitale vingerafdruk voor de gegevens en kan het worden gebruikt om elke manipulatie of wijziging van de oorspronkelijke gegevens op te sporen.
+In blockchain wordt de "message digest" of het unieke numerieke bericht gebruikt om de gegevens van de transactie veilig te houden en onvervalsbaar te maken. De hashfunctie gaat voor elke invoer van gegevens, dat van elke type kan zijn, in dit geval een transactie, een unieke message digest genereren. Dus voor elke verandering in de gegevens van de transacite wordt er een nieuwe message digest gegenereerd. Daarom fungeert die message digest als een digitale vingerafdruk voor de gegevens en kan het worden gebruikt om elke manipulatie of wijziging van de oorspronkelijke gegevens op te sporen/ \autocite{Ghiro2021}
 \\
 \\
-Elke blok in de blockchain bevat een reeks van transacties die door de hashfunctie gekenmerkt wordt door een unieke message digest, die wordt opgeslagen in de volgende blok. Elke blok is dus gekoppeld aan de vorige met behulp van die message digest en creëert dus een ketting van blokken. Deze koppeling van blokken creëert een onbreekbare keten waarbij elke verandering in een blok een verschil veroorzaakt in de hash ervan en dus als een domino-effect alle opeenvolgende ongeldig verklaard. 
+Elke blok in de blockchain bevat een reeks van transacties die door de hashfunctie gekenmerkt wordt door een unieke message digest, die wordt opgeslagen in de volgende blok. Elke blok is dus gekoppeld aan de vorige met behulp van die message digest en creëert dus een ketting van blokken. Deze koppeling van blokken creëert een onbreekbare keten waarbij elke verandering in een blok een verschil veroorzaakt in de hash ervan en dus als een domino-effect alle opeenvolgende ongeldig verklaard. \autocite{Ghiro2021}
 \\
-Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie. 
+Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie. \autocite{Ghiro2021}
 
 \subsection{Consensus protocollen}
 \label{sec:consensus-protocollen}
-\subsubsection{Proof-of-Work (PoW)}
-TODO: PoW mechanisme
 
-\subsection{Veiligheid en validatie}
-\label{sec:veiligheid-validatie}
-TODO
+\subsubsection{Proof-of-Work (PoW)}
+Wanneer een node een geldige willekeurige waarde of none vindt, kan deze node dit doorgeven aan alle andere nodes in het netwerk als een bewijs van werk of ook wel een Proof-of-Work (PoW) genoemd binnen de context van blockchain. Dit wilt zeggen dat een node een bewijs van inspanning toont voor het vinden van een andere node in het netwerk. Deze inspanning is in de vorm van rekenkracht en uiteindelijk energie die verbruikt wordt. \autocite{Ghiro2021}
+\\
+\\
+Het bitoin protocol kan een beloning geven aan de node die de geldige nonce heeft ontdekt. Die beloning is het recht krijgen een transactie op te nemen dat bitcoins oplevert en doorgestuurd wordt naar de digitale portomonnee van de node die de geldige nonce heeft ontdekt. Beloningen motiveert nodes om deze moeilijke taak voor het ontdekken van geldige nonces. Nodes die voortdurend opzoek zijn naar geldige nonces worden "miners" genoemd. Ze minen of ontginnen dus naar geldige nonces. Miners vragen een inspanning te leveren (PoW) voor het bouwen van een nieuwe blok is een mechanisme dat belangrijk is om tijd tussen het aanmaken van nieuwe blokken te controleren. \autocite{Ghiro2021}
+
+Het type van de Cryptografische Hash Functie (CHF) door het Bitcoin protocol is double-SHA256. Dit betekent dat het message digests, of een unieke berichtentekst produceert van 256 bits. De moeilijkheidsgraad van Bitcoin vereist dat de eerste 77 bits nul moeten zijn. De kans dat een willekeurige nonce geldig is kan worden berekend als een functie van het vereiste aantal verloopnullen. De verzameling van alle mogelijke message digests dat de double-SHA256 functie kan genereren heeft een kardinaliteit van 256. Enkel diegene die het juist aantal voorloopnullen heeft zijn geldig. \autocite{Ghiro2021}
+
+\subsection{Het verschil in tijd voor het aanmaken van nieuwe blokken}
+\label{sec:verschil-tijd-aanmaken-nieuwe-blokken}
+De moeilijkheidsgraad van het Proof-of-Work mechanisme is afgestemend zodat het hele Peer-to-Peer (P2P) netwerk van miners gemiddeld om de 10 minuten een geldig blok maakt. Om een constant verschil in tijd of interval voor het aanmaken van nieuwe blokken te behouden (Bgi) moet de moeilijkheidsgraad van het Proof-of-Work mechanisme worden afgestemd op de minimale rekenkracht. Deze rekenkracht is laatste jaren toegenomenen en heeft 166 658 miljoen Terahash per seconde (TH/s) bereikt.
+\\
+\\
+De waarde van Bgi of het verschil in tijd voor het aanmaken van nieuwe blokken, moet men zo hoog mogelijk proberen houden om te voorkomen dat twee blokken op hetzelfde moment worden aangemaakt. Twee blokken worden als gelijktijdig beschouwd als de tweede blok gegenereerd wordt binnen de gemiddelde tijd voor het bekendmaken van een blok, wat bij een Peer-to-Peer (P2P) netwerk gebasseerd op transacties in de orde van grootte van een second tot maximaal tientallen ligt. 
+
+\subsubsection{Waarom aanmaken van gelijktijdige blokken problematisch zijn}
+\label{sec:gelijktijdige-blokken-problematisch}
+Blockchain blokken die op hetzelfde moment worden aangemaakt zorgen ervoor dat nnodes in het Blockchain netwerk worden verdeeld in 2 deelnemende partijen die de twee verschillende blokken zullen toevoegen aan de blockchain en zo twee takken vormen. Dit wordt een "fork" van de blockchain genoemd. Een fork in de blockchainn wilt zeggen dat er een gebrek is aan een consensus protcol die overeenstemt over de volgorde van transacties. \autocite{Ghiro2021}
+\\
+\\
+Geen overeenstemming betekent dat het systeem bloot ligt voor dubbele uitgaven aanvallen.
+\subsubsection{Mechanisme van de langste ketting regel}
+\label{sec:mechanisme-langste-ketting-regel}
+In het algemeen zijn forks tijdelijk en worden gewist eens een andere blok tevoorschijn koomt, wat de ene tak langer maakt (van de fork) dan de andere. Dit beschrijft het mechanisme van de langste ketting regel. Dit mechanisme is ingeworteld in de blockchain technologie en is een verplichting in het ontwerp van systemen op basis van blockchain.
+\\
+\\
+De regel van de langste ketting houdt ook in dat een "wees"-blok niet behoort tot de langste ketting, ongeldig wordt verklaard. Deze blokken worden \textit{stale blocks} genoemd. Transacties en beloningen worden dan ook op hun beurt ongelldig. Als miners merken dat ze zich op de kortste tak bevinden, veranderen ze onmiddelijk. Miners willen geen energie verspillen aan blokken die geen deel uitmaken van de langste tak. Dit verhoogd hun kansen om een eerlijkere beloning te krijgen met als resultaat dat de meerderheid va de miners op de langste tak zitten!
+
+
 
 \subsection{Stroomverbruik}
 \label{sec:stroomverbruik}
-TODO
+In paragraaf \autocite{} wordt er aangetoond hoe de veiligheid van blockchain kan verhoogd worden door de Block Generation Interval (Bgi) uit te breiden. Uitbreiden van de Bgi kan onmiddelijk gebeuren door de moeilijkheidsgraad voor een blok te maken te verhogen. De cryptografische puzzel die opgelost moet worden voor het produceren van een geldige blok wordt moeilijker, vraagt dus meer tijd, en dus meer energie.
+\\
+\\
+De inspanning om de blockchain zo veilig mogelijk te maken en te houden zorgde ervoor dat in Bitcoin het Proof-of-Work (PoW) mechanisme enorm veel energie vraagt. Het energie verbruik van het Bitcoin netwerk in 2018 werd geschat 2.55GW te zijn en zou in de toekomst stijgen naar 7.67GW. Dit is vergelijkbaar met de hoeveelheid energie die nodig is om Ierland te voorzien van stroom. 
 
-\subsection{Definitie van een blockchain}
+\subsection{Op weg naar een definitie van een blockchain}
 \label{sec:definitie-blockchain}
+Blockchain lijkt een bijna universele technologie zonder grenzen. Het gebied waar het zich kan in toepassenn lijkt zo breed te gaan, dat het volgende omvat:
+\begin{itemize}
+    \item Beheer van toeleveringsketens
+    \item Online stemmen
+    \item Gezondheidszorg
+    \item Bankieren
+    \item Smart Cities
+    \item Toegang tot persoonlijke eigendommen en voertuigen
+    \item Drones
+    \item Netwerken
+\end{itemize}
+Het gaat dus verder dan alleen maar  cryptovaluta's zoals Bitcoin en Ethereum.
+\\
+\\
+Het universele aspect van blockchain zit geworteld in de onduidelijkheid van de term blockchain. Deze onduidelijkheid maakt het moeilijk om blockchain te definiëren aangezien het verschillende rollen kan invullen. \autocite{Ghiro2021}
 
+\subsubsection{Blockchain vs. traditionele technologieën}
+\label{sec:blockchain-vs-traditionele-techs}
+
+\begin{figure}
+    \centering
+    \includegraphics{}
+    \caption{Blockchain vs trads techs}
+    \label{fig:my_label}
+\end{figure}
+
+\subsubsection{Connotatieve betekenis van blockchain}
+\label{sec:connotatieve-betekenis-blockchain}
 
 \subsection{Wat zijn Smart Contracts of Slimme Contracten?}
 \label{sec:smart-contracts}
-Smart Contracts of slimme contracten kan beschouwd worden als een computerprogramma waarin voorafgesproken richtlijnen en instructies in gedefinieerd staan, die op hun beurt worden uitgevoerd wanneer aan een bepaalde voorwaarde is voldaan. 
+TODO
 \subsection{Wat zijn tokens?}
 \subsubsection{Wat zijn de verschillende tokenstandaarden?}
-
+TODO
 \subsubsection{Voordelen}
 \label{sec:voordelen}
-Het implementeren van blockchain oplossingen kan deelnemers helpen voor het vastleggen van prijs, datum, locatie, kwaliteit, certificering en andere relevante informatie om zo de toeleveringsketen effectiever te gaan beheren. Deze beschikbaarheid kan de traceerbaarheid van verschillende bedrijfsprocessen vergroten, verliezen door namaak producten en handel op de grijze  markt verminderen, zichtbaarheid en het naleven van uitbestede externe productie verbeteren. Door een gedecentraliseerd systeem en een digitaal grootboek dat voor elke belanghebbende toegankelijk is, is er minder papierwerk en dus lagere administratieve kosten.
-\\
-Een bedrijf krijgt meer controle over de uitbesteding van externe processen en producten. Alle partijen binnen een bedrijfsproces krijgt toegang tot dezelfde informatie waardoor communicatie- en/of overdrachtsfouten veel minder voorkomen. Er hoeft minder tijd worden gespendeerd aan het valideren van gegevens en meer focus leggen op het leveren van goederen en diensten. Met nadruk op het verbeteren van de kwaliteit en/of verminderen van de kosten. Handmatige controles van administratieve processen kunnen weken duren. Het gebruik van een digitaal grootboek dat alle relevante data bevat kan dit versnellen tot minder dan een dag werk.
-\\
-Maar niet enkel mindere kosten zijn van belang voor een bedrijf. Tegenwoordig kan één bericht op social media over bepaalde arbeidskwesties, productieprocessen, niet-goedgekeurde onderaannemer, etc. leiden tot een ramp op vlak van publieke relaties. Het opbouwen of versterken van een gezonde bedrijfsreputatie door transparant tezijn met de gebruikte materialen of bouwstenen van een product is een absulute noodzaak. Consumenten krijgen meer vertrouwen en voelen meer bertrokkenheid met het bedrijf.
+TODO
 
 \autocite{Laaper2017}
 
