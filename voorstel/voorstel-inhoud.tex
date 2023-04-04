@@ -263,13 +263,52 @@ Het universele aspect van blockchain zit geworteld in de onduidelijkheid van de 
 
 \subsubsection{Blockchain vs. traditionele technologieën}
 \label{sec:blockchain-vs-traditionele-techs}
-
-\begin{figure}
+Onderstaande figuur geeft een beeld van de technologische voor-en nadelen van de concurrerende technologieën voor het implementeren van een gedeeld grootboek. \\ \\
+\begin{figure}[h!]
     \centering
-    \includegraphics{}
+    \includegraphics[width=0.25\textwidth]{bachproef/graphics/hogent_logo.eps}
     \caption{Blockchain vs trads techs}
     \label{fig:my_label}
 \end{figure}
+De eerste twee die we bespreken zijn traditionele DB technologieën die we gaan vergelijken met het nog steeds ongedefinieerde concept van klassieke blockchains.
+\\ \\
+\textbf{Centraal beheerde databanken} is een mogelijke implementatie van een gedeeld grootboek en wordt onderhouden door een centrale administrator. Dit kan een vertrouwde werknemer of een bedrijf zijn. De opgeslagen gegevens kunnen per verzoek worden gedeeld tussen verschillende klanten. De centrale beheerder kan de toegang tot deze gegevens toestaan of weigeren. 
+
+\textbf{Voordelen}
+\begin{itemize}
+    \item Efficiënt in transactiesnelheid
+    \item Communicatie
+    \begin{itemize}
+        \item De centrale beheerder werkt autonoom. Dit vermijdt inspanningen te moeten leveren op vlak van communicatie die voorkomen bij een consensus protocol.
+        \item Een consensus protocol zou dienen om steeds meer beheerders voor de databank te coördineren
+    \end{itemize}
+    \item Energieverbruik
+    \begin{itemize}
+        \item Maximale prestaties bij een laag energieverbruik
+    \end{itemize}
+\end{itemize}
+\textbf{Nadelen}
+\begin{itemize}
+    \item Er moet volledige vertrouwen zijn in het centrale beheer
+    \begin{itemize}
+        \item Administrators kunnen gegevens van gebruikers manipuleren, censureren of doorverkopen
+    \end{itemize}
+    \item Een centrale databank is allesbehalve transparant
+    \begin{itemize}
+        \item Niemand controleert of valideert de dingen die de administrator doet
+    \end{itemize}
+    \item Niet onveranderlijk
+    \begin{itemize}
+        \item Administrators zijn vrij om gegevens van gebruikers aan te passen of te verwijderen
+    \end{itemize}
+\end{itemize}
+\\
+\\
+\textbf{Decentrale of gedistribueerde databanken} worden gezamenlijk onderhouden door een groep van beheerders. Voor de opkomst van blockchain was dit de enige manier om op een gedecentraliseerde manier een grootboek te delen. Er wordt gebruik gemaakt van redundante databank kopieën. Nodes in het netwerk zijn verantwoordelijk voor het kiezen en behouden van een consensus protocol met de bedoeling over een akkoord te komen op vlak van schrijfoperaties. In combinatie met het consensus protocol wordt een model afgedwongen voor het behouden van consistentie. 
+\\
+\\
+\textbf{Een gedistribueerde architectuur} tolereert fouten in verschillende maten afhankelijk van de sterkte van het consensus protocol en het aantal redundante kopieën er aanwezig zijn van de databank. Het gedecentraliseerde aspect vraagt een hogere nood aan coördinatie om het consensus protocol stabiel te doen draaien en daar moet een bepaalde prijs voor betaald worden. Dit wordt betaald in de vorm van transactiesnelheid.
+
 
 \subsubsection{Connotatieve betekenis van blockchain}
 \label{sec:connotatieve-betekenis-blockchain}
