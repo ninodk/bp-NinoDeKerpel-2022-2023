@@ -63,8 +63,28 @@
   year       = {2014},
 }
 
-@Article{,
-  url = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4268681},
+@Article{Priyadarsh2022,
+  author = {Priyadarsh, S and Ashutosh, K and Brindha, R},
+  date   = {2022-11-05},
+  title  = {Web3.0 E-Commerce Decentralized Application},
+  url    = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4268681},
+  file   = {:/Users/nino/Documents/HoGent/Vakken/SEM9/bachelorproef-20223/bp-literatuurstudie/blockchainXecommerce/SSRN-id4268681.pdf:PDF},
+}
+
+@Article{Ghiro2021,
+  author     = {Lorenzo Ghiro and Francesco Restuccia and Salvatore D'Oro and Stefano Basagni and Tommaso Melodia and Leonardo Maccari and Renato Lo Cigno},
+  date       = {2021-02-07},
+  title      = {What is a Blockchain? {A} Definition to Clarify the Role of the Blockchain in the Internet of Things},
+  eprint     = {2102.03750},
+  eprinttype = {arXiv},
+  url        = {https://arxiv.org/abs/2102.03750},
+  volume     = {abs/2102.03750},
+  bibsource  = {dblp computer science bibliography, https://dblp.org},
+  biburl     = {https://dblp.org/rec/journals/corr/abs-2102-03750.bib},
+  file       = {:/Users/nino/Documents/HoGent/Vakken/SEM9/bachelorproef-20223/bp-literatuurstudie/what-is-blockchain/what-is-a-blockchain.pdf:PDF},
+  journal    = {CoRR},
+  timestamp  = {Wed, 10 Feb 2021 15:24:31 +0100},
+  year       = {2021},
 }
 
 @Comment{jabref-meta: databaseType:biblatex;}
