@@ -111,78 +111,86 @@ We hebben in deze studie al gesproken over het soort netwerk waarop een Blockcha
 Hieronder een afbeelding dat een beeld geeft van hoe twee transacties die dezelfde hoeveelheid aan middelen uitgeven, in een verschillende volgorde kunnen uitgevoerd worden door verschillende validators, verspreid over het P2P netwerk.
 \begin{figure}[!]
     \centering
-    \includegraphics[width=0.25\textwidth]{}
+    \includegraphics[width=0.5\textwidth]{images/wat-is-blockchain/Double-Spending-Problem.png}
     \caption{Dubbel uitgaven probleem}
-    \label{fig:my_label}
+    \label{fig:dubbel-uitgaven-probleem}
+    \autocite{Ghiro2021}
 \end{figure}
 \\
 \\
 Wanneer er vertraging oploopt bij de communicatie in een blockchain, verwijst dit naar de tijd die nodig is om een nieuw aangemaakte transactie (of blok van transacties) uit te zenden en door heel het netwerk te verspreiden, zodat alle knooppunten op de hoogte zijn van deze informatie. Een vertraging kan voorkomen door verschillende factoren zoals een overbelast netwerk, de afstand tussen nodes en het aantal nodes die zich in het netwerk bevinden. Hoe meer nodes, hoe langer het duurt eer dat iedereen op de hoogte is. \autocite{Ghiro2021}
 \\
 \\
-Het gevolg van vertraging bij communicatie kan gevolgen hebben op de algemene prestaties en veiligheid van het blockchain netwerk. Hoe meer tijd er nodig is om informatie over een nieuwe blok of transactie door het nettwerk te verspreiden, hoe langer het duurt om de blok of transactie effectief te bevestigingen en hoe hoger het risico op het dubbele uitgaven probleem. Het vermijden of minimaliseren van deze vertragingen is noodzakelijk om de efficiëntie en veilighoud tot stand te houden in het blockchain netwerk. \autocite{Ghiro2021}
+Het gevolg van vertraging bij communicatie kan gevolgen hebben op de algemene prestaties en veiligheid van het blockchain netwerk. Hoe meer tijd er nodig is om informatie over een nieuwe blok of transactie door het netwerk te verspreiden, hoe langer het duurt om het blok of de transactie effectief te bevestigen en hoe hoger het risico op een dubbele uitgave. Het vermijden of minimaliseren van deze vertragingen is noodzakelijk om de efficiëntie en veilighoud tot stand te houden in het blockchain netwerk. 
+\autocite{Ghiro2021}
+\\
 \\
 \subsubsection{Oplossing voor een dubbele uitbesteding}
 \label{sec:oplossing-dubbele-uitbesteding}
-Op het moment dat het probleem zich voordoet, is het belangrijk dat validators overeenkomen in welke volgorde ze deze transacties gaan uitvoeren. Ze moeten bepalen welke van hen als eerste aan de beurt komt, geldig wordt verklaard, en welke als tweede komt die uiteindelijk geweigerd moet worden. \autocite{Ghiro2021}
-
+Op het moment dat het probleem zich voordoet, is het belangrijk dat validators overeenkomen in welke volgorde ze deze transacties gaan uitvoeren. Ze moeten bepalen welke van hen als eerste aan de beurt komt, geldig wordt verklaard, en welke als tweede komt die uiteindelijk geweigerd moet worden. 
+\autocite{Ghiro2021}
+\space
 \subsection{Is een historiek niet voldoende voor een correcte validatie?}
 \label{sec:historiek-niet-voldoende-validatie}
 Een gebruiker met slechte bedoelingen zou de inhoud van een blok kunnen wijzigen om een ongewenste transactie te verwerpen en zo het validatieproces te vervalsen. Om vervalsingen tegen te gaan moet een blockchain het volgende zijn:
 \begin{itemize}
     \item Onvervalsbaar
     \begin{itemize}
-        \item  Er moet op een eenvoudige manier gecontroleerd worden of transacties na de registratie gemanipuleerd zijn.
-        \item Er moet op een eenvoudige manier vastgesteld worden of er effectief informatie van  de transactie is gewijzigd. 
+        \item  Er moet op een eenvoudige manier gecontroleerd kunnen worden of transacties na de registratie gemanipuleerd zijn.
+        \item Er moet op een eenvoudige manier vastgesteld worden of er effectief informatie van de transactie is gewijzigd. 
     \end{itemize}
     \item Onveranderlijk
     \begin{itemize}
-        \item Een digitaal grootboek op basis van blockchain moet aanvallen  met aanleiding tot manipulatie kunnen weerstaan.
+        \item Een digitaal grootboek op basis van blockchain moet aanvallen met aanleiding tot manipulatie kunnen weerstaan.
     \end{itemize}
 \end{itemize}
 
-De eigenschap van onvervalsbaarheid van blockchains wordt bereikt door het integreren van Cryptografische Hash Functies (CHFs) in de datastructuur van een blockchain. Dit wordt uitgelegd in paragraaf \ref{sec:blockchain-datastructuur}. \autocite{Ghiro2021}
-
+De eigenschap van onvervalsbaarheid van een blockchain wordt bereikt door het integreren van Cryptografische Hash Functies (CHFs) in de datastructuur ervan. Dit wordt uitgelegd in paragraaf \ref{sec:blockchain-datastructuur}. 
+\autocite{Ghiro2021}
+\space
 
 \subsection{Architectuur van een blockchain}
 \label{sec:blockchain-datastructuur}
 Het integreren van Cryptografische Hash Functies (CHFs) zijn noodzakelijk om blockchains onvervalsbaar te houden. Dit bekomt men door transacties te groeperen in blokken, die op hun beurt nog wat extra informatie bevatten. Hieronder een figuur om een beeld te schetsen. \autocite{Ghiro2021}
-
+\space
 \subsubsection{Wat is Hashen?}
 \label{sec:wat-is-hashen}
-Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gegevens naar een code van een vooraf bepaalde en afgesproken grootte. Deze code noemen we een Hash(code). Een Hash is vergelijkbaar met een digitale vingerafdruk om toegang te verkrijgen tot die originele gegevens, en dient als een manier om de volledigheid en betrouwbaarheid van die gegevens te verifiëren. Je kan het vergelijken met een kluis waar (gevoelige) informatie in wordt opgeslagen, de hashcode die nodig is om deze te openen en toegang te krijgen tot die informatie.  \autocite{Ghiro2021}
-
+Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gegevens naar een code van een vooraf bepaalde en afgesproken grootte. Deze code noemen we een Hash(code). Een Hash is vergelijkbaar met een digitale vingerafdruk om toegang te verkrijgen tot die originele gegevens, en dient als een manier om de volledigheid en betrouwbaarheid van die gegevens te verifiëren. Je kan het vergelijken met een kluis waar (gevoelige) informatie in wordt opgeslagen, de hashcode die nodig is om deze te openen en toegang te krijgen tot die informatie.  
+\autocite{Ghiro2021}
+\space
 \subsubsection{Het gebruik van Hashen in blockchain}
 \label{sec:hashen-in-blockchain}
-We nemen de cryptovaluta Bitcoin als voorbeeld om inzicht te creëren in hoe zo een Cryptografische Hash Functie (CHF) tewerk gaat. \autocite{Ghiro2021}
+We nemen de cryptovaluta Bitcoin als voorbeeld om inzicht te krijgen in hoe zo een Cryptografische Hash Functie (CHF) tewerk gaat. \autocite{Ghiro2021}
 \begin{figure}[h!]
     \centering
     \includegraphics[width=0.25\textwidth]{bachproef/graphics/hogent_logo.eps}
     \caption{Structuur van een blockchain}
     \label{fig:fig2_structure_blockchain}
 \end{figure}
-In Bitcoin is een blok geldig als bij het hashen van de geegevens, de ervan geproduceerde hashwaarde (met vaste lengte) een vooraf bepaald aantal voorloopnullen bevat. Dit noemen we een Blok Hash. De Blok hash, uitgedrukt in een getal, moet lager zijn dan een bepaalde streefwaarde. Die streefwaarde kan steeds worden aangepast om de moeilijkheid te verhogen of verlagen voor het vinden van een geldige Blok Hash. \autocite{Ghiro2021}
+In Bitcoin is een blok geldig als bij het hashen van de gegevens, de ervan geproduceerde hashwaarde (met vaste lengte) een vooraf bepaald aantal voorloopnullen bevat. Dit noemen we een Blok Hash. De Blok hash, uitgedrukt in een getal, moet lager zijn dan een bepaalde streefwaarde. Die streefwaarde kan steeds worden aangepast om de moeilijkheid te verhogen of verlagen voor het vinden van een geldige Blok Hash. 
+\autocite{Ghiro2021}
 \\
 \\
-Het vinden van een Blok Hash kan een moeilijke opdracht zijn door de willekeurige aard van CHFs, en de keuze van de strategie van de node voor het aanmaken van nieuwe blokken. 
-
+Het vinden van een Blok Hash kan een moeilijke opdracht zijn door de willekeurige aard van Cryptografische Hash Functies of CHFs, en de keuze van de strategie van de node voor het aanmaken van nieuwe blokken. 
+\autocite{Ghiro2021}
+\space
 \subsection{Aanmaken van nieuwe blockchain blokken}
 \label{sec:aanmaken-nieuwe-blokken}
 Het aanmaken van nieuwe blokken verloopt als volgt:
 \begin{enumerate}
     \item Een validator groepeert een aantal recente transacties tesamen, en kent een tijdstip toe.
-    \item In de nieuwe blok wordt de hash opgeslagen van de vorige blok
+    \item In het nieuwe blok wordt de hash opgeslagen van het vorige blok
     \item Een validator raadt een willekeurige waarde (of ook wel nonce genoemd)
     \begin{enumerate}
-        \item De willekeurige waarde of  nonce wordt opgenomen in de nieuwe blok
-        \item De hashfuntie neemt de gegevens van de transactie als invoer en geeft een uniek numeriek bericht terug als resultaat. Dit noemt men ook wel de message digest.
-        \item De nieuwe "message digest" wordt een blok hash kandidaat
+        \item De willekeurige waarde of nonce wordt opgenomen in het nieuwe blok
+        \item De hashfuntie neemt de gegevens van de transactie als invoer en geeft een uniek numeriek bericht terug als resultaat. Dit noemt men ook wel een message digest.
+        \item Het nieuwe "message digest" wordt een kandidaat om een blok hash te worden
     \end{enumerate}
     \item Een node wordt gedwongen steeds stap 3 opnieuw te proberen met zoveel mogelijk verschillende willekeurige waarden of nonces totdat het een geldige Blok Hash produceert.
 \end{enumerate}
-\autocite{Ghiro2021}
-
-We verwijzen naar vorige blokken om tijdsafhankelijkheid af te dwingen tussen de aangemaakte blokken, en dus vormt een ketting van blokken, vandaar de term blockchain. \autocite{Ghiro2021}
+\\
+\\
+We verwijzen naar vorige blokken om tijdsafhankelijkheid af te dwingen tussen de aangemaakte blokken, en dus vormt een ketting van blokken, vandaar de term blockchain. 
 \\
 \\
 Als deze message digest kleiner is dan de vooropgelegde streefwaarde, dan wordt deze ongeldig verklaard. \autocite{Ghiro2021}
