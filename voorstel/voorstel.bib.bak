@@ -95,4 +95,12 @@
   file   = {:/Users/nino/Documents/HoGent/Vakken/SEM9/bachelorproef-20223/bp-literatuurstudie/what-is-blockchain/1569393941_10128-etarjome-English.pdf:PDF},
 }
 
+@Article{Colicev2022,
+  author = {Colicev, Anatoli},
+  date   = {2022-05-04},
+  title  = {How can non-fungible tokens bring value to brands},
+  url    = {https://www.sciencedirect.com/science/article/pii/S0167811622000532},
+  file   = {:/Users/nino/Documents/HoGent/Vakken/SEM9/bachelorproef-20223/bp-literatuurstudie/NFTs/xBrands/nfts-value-to-brands.pdf:PDF},
+}
+
 @Comment{jabref-meta: databaseType:biblatex;}
