@@ -151,7 +151,15 @@ De eigenschap van onvervalsbaarheid van een blockchain wordt bereikt door het in
 
 \subsection{Architectuur van een blockchain}
 \label{sec:blockchain-datastructuur}
-Het integreren van Cryptografische Hash Functies (CHFs) zijn noodzakelijk om blockchains onvervalsbaar te houden. Dit bekomt men door transacties te groeperen in blokken, die op hun beurt nog wat extra informatie bevatten. Hieronder een figuur om een beeld te schetsen. \autocite{Ghiro2021}
+Het integreren van Cryptografische Hash Functies (CHFs) zijn noodzakelijk om blockchains onvervalsbaar te houden. Dit bekomt men door transacties te groeperen in blokken, die op hun beurt nog wat extra informatie bevatten. Hieronder een figuur om een beeld te schetsen. 
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/wat-is-blockchain/Blockchain-datastructuur.png}
+    \caption{De structuur van een blockchain}
+    \label{fig:fig2_structure_blockchain}
+    \autocite{Ghiro2021}
+\end{figure}
+\autocite{Ghiro2021}
 \space
 \subsubsection{Wat is Hashen?}
 \label{sec:wat-is-hashen}
@@ -161,12 +169,7 @@ Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gege
 \subsubsection{Het gebruik van Hashen in blockchain}
 \label{sec:hashen-in-blockchain}
 We nemen de cryptovaluta Bitcoin als voorbeeld om inzicht te krijgen in hoe zo een Cryptografische Hash Functie (CHF) tewerk gaat. \autocite{Ghiro2021}
-\begin{figure}[h!]
-    \centering
-    \includegraphics[width=0.25\textwidth]{bachproef/graphics/hogent_logo.eps}
-    \caption{Structuur van een blockchain}
-    \label{fig:fig2_structure_blockchain}
-\end{figure}
+
 In Bitcoin is een blok geldig als bij het hashen van de gegevens, de ervan geproduceerde hashwaarde (met vaste lengte) een vooraf bepaald aantal voorloopnullen bevat. Dit noemen we een Blok Hash. De Blok hash, uitgedrukt in een getal, moet lager zijn dan een bepaalde streefwaarde. Die streefwaarde kan steeds worden aangepast om de moeilijkheid te verhogen of verlagen voor het vinden van een geldige Blok Hash. 
 \autocite{Ghiro2021}
 \\
@@ -193,14 +196,18 @@ Het aanmaken van nieuwe blokken verloopt als volgt:
 We verwijzen naar vorige blokken om tijdsafhankelijkheid af te dwingen tussen de aangemaakte blokken, en dus vormt een ketting van blokken, vandaar de term blockchain. 
 \\
 \\
-Als deze message digest kleiner is dan de vooropgelegde streefwaarde, dan wordt deze ongeldig verklaard. \autocite{Ghiro2021}
-
+Als deze message digest kleiner is dan de vooropgelegde streefwaarde, dan wordt deze ongeldig verklaard. 
+\autocite{Ghiro2021}
+\space
 \subsubsection{Het mechanisme als een fraudebestendige technologie}
 \label{sec:fraudebestendig-technologie}
-In blockchain wordt de "message digest" of het unieke numerieke bericht gebruikt om de gegevens van de transactie veilig te houden en onvervalsbaar te maken. De hashfunctie gaat voor elke invoer van gegevens, dat van elke type kan zijn, in dit geval een transactie, een unieke message digest genereren. Dus voor elke verandering in de gegevens van de transacite wordt er een nieuwe message digest gegenereerd. Daarom fungeert die message digest als een digitale vingerafdruk voor de gegevens en kan het worden gebruikt om elke manipulatie of wijziging van de oorspronkelijke gegevens op te sporen/ \autocite{Ghiro2021}
+In blockchain wordt een message digest of unieke numerieke bericht gebruikt om de gegevens van de transactie veilig te houden en onvervalsbaar te maken. De hashfunctie gaat voor elke invoer van gegevens, dat van elke type kan zijn, in dit geval een transactie, een unieke message digest genereren. Dus voor elke verandering in de gegevens van de transactie wordt er een nieuwe message digest gegenereerd. Daarom fungeert die message digest als een digitale vingerafdruk voor de gegevens en kan het worden gebruikt om elke manipulatie of wijziging van de oorspronkelijke gegevens op te sporen. 
+\autocite{Ghiro2021}
 \\
 \\
-Elke blok in de blockchain bevat een reeks van transacties die door de hashfunctie gekenmerkt wordt door een unieke message digest, die wordt opgeslagen in de volgende blok. Elke blok is dus gekoppeld aan de vorige met behulp van die message digest en creëert dus een ketting van blokken. Deze koppeling van blokken creëert een onbreekbare keten waarbij elke verandering in een blok een verschil veroorzaakt in de hash ervan en dus als een domino-effect alle opeenvolgende ongeldig verklaard. \autocite{Ghiro2021}
+Elk blok in de blockchain bevat een reeks van transacties die door de hashfunctie gekenmerkt wordt door een unieke message digest, die wordt opgeslagen in de volgende blok. Elke blok is dus gekoppeld aan de vorige met behulp van die message digest en creëert dus een ketting van blokken. Deze koppeling van blokken creëert een onbreekbare keten waarbij elke verandering in een blok een verschil veroorzaakt in de hash ervan en dus als een domino-effect alle opeenvolgende blokken ongeldig verklaard. 
+\autocite{Ghiro2021}
+\\
 \\
 Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie. \autocite{Ghiro2021}
 
@@ -208,54 +215,68 @@ Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie. \a
 \label{sec:consensus-protocollen}
 
 \subsubsection{Proof-of-Work (PoW)}
-Wanneer een node een geldige willekeurige waarde of none vindt, kan deze node dit doorgeven aan alle andere nodes in het netwerk als een bewijs van werk of ook wel een Proof-of-Work (PoW) genoemd binnen de context van blockchain. Dit wilt zeggen dat een node een bewijs van inspanning toont voor het vinden van een andere node in het netwerk. Deze inspanning is in de vorm van rekenkracht en uiteindelijk energie die verbruikt wordt. \autocite{Ghiro2021}
+Wanneer een node een geldige willekeurige waarde of nonce vindt, kan deze node dit doorgeven aan alle andere nodes in het netwerk als een bewijs van werk of ook wel een Proof-of-Work (PoW) genoemd binnen de context van blockchain. Dit wilt zeggen dat een node een bewijs van inspanning toont voor het vinden van een andere node in het netwerk. Deze inspanning is in de vorm van rekenkracht en uiteindelijk energie die verbruikt wordt. 
+\autocite{Ghiro2021}
 \\
 \\
-Het bitoin protocol kan een beloning geven aan de node die de geldige nonce heeft ontdekt. Die beloning is het recht krijgen een transactie op te nemen dat bitcoins oplevert en doorgestuurd wordt naar de digitale portomonnee van de node die de geldige nonce heeft ontdekt. Beloningen motiveert nodes om deze moeilijke taak voor het ontdekken van geldige nonces. Nodes die voortdurend opzoek zijn naar geldige nonces worden "miners" genoemd. Ze minen of ontginnen dus naar geldige nonces. Miners vragen een inspanning te leveren (PoW) voor het bouwen van een nieuwe blok is een mechanisme dat belangrijk is om tijd tussen het aanmaken van nieuwe blokken te controleren. \autocite{Ghiro2021}
-
-Het type van de Cryptografische Hash Functie (CHF) door het Bitcoin protocol is double-SHA256. Dit betekent dat het message digests, of een unieke berichtentekst produceert van 256 bits. De moeilijkheidsgraad van Bitcoin vereist dat de eerste 77 bits nul moeten zijn. De kans dat een willekeurige nonce geldig is kan worden berekend als een functie van het vereiste aantal verloopnullen. De verzameling van alle mogelijke message digests dat de double-SHA256 functie kan genereren heeft een kardinaliteit van 256. Enkel diegene die het juist aantal voorloopnullen heeft zijn geldig. \autocite{Ghiro2021}
-
+Het bitcoin protocol kan een beloning geven aan de node die de geldige nonce heeft ontdekt. Die beloning is het recht krijgen een transactie op te nemen dat bitcoins oplevert en doorgestuurd wordt naar de digitale portomonnee van de node die de geldige nonce heeft ontdekt. Beloningen motiveert nodes om deze moeilijke taak voor het ontdekken van geldige nonces. Nodes die voortdurend opzoek zijn naar geldige nonces worden "miners" genoemd. Ze minen of ontginnen dus naar geldige nonces. Miners vragen een inspanning te leveren voor het bouwen van een nieuw blok is een mechanisme dat belangrijk is om tijd tussen het aanmaken van nieuwe blokken te controleren. 
+\autocite{Ghiro2021}
+\\
+\\
+Het type van het Cryptografische Hash Functie (CHF) door het Bitcoin protocol is double-SHA256. Dit betekent dat er een message digest, of een uniek tekstbericht geproduceert wordt van 256 bits. De moeilijkheidsgraad van Bitcoin vereist dat de eerste 77 bits nul moeten zijn. De kans dat een willekeurige nonce geldig is kan worden berekend als een functie van het vereiste aantal verloopnullen. De verzameling van alle mogelijke message digests dat de double-SHA256 functie kan genereren heeft een kardinaliteit van 256. Enkel diegene die het juist aantal voorloopnullen heeft zijn geldig. 
+\autocite{Ghiro2021}
+\\
+\\
 \subsection{Het verschil in tijd voor het aanmaken van nieuwe blokken}
 \label{sec:verschil-tijd-aanmaken-nieuwe-blokken}
-De moeilijkheidsgraad van het Proof-of-Work mechanisme is afgestemend zodat het hele Peer-to-Peer (P2P) netwerk van miners gemiddeld om de 10 minuten een geldig blok maakt. Om een constant verschil in tijd of interval voor het aanmaken van nieuwe blokken te behouden (Bgi) moet de moeilijkheidsgraad van het Proof-of-Work mechanisme worden afgestemd op de minimale rekenkracht. Deze rekenkracht is laatste jaren toegenomenen en heeft 166 658 miljoen Terahash per seconde (TH/s) bereikt.
+De moeilijkheidsgraad van het Proof-of-Work mechanisme is afgestemd zodat het hele Peer-to-Peer (P2P) netwerk van miners gemiddeld om de 10 minuten een geldig blok maakt. Om een constant verschil in tijd of interval voor het aanmaken van nieuwe blokken te behouden (Bgi) moet de moeilijkheidsgraad van het Proof-of-Work (PoW) mechanisme worden afgestemd op de minimale rekenkracht. Deze rekenkracht is laatste jaren toegenomenen en heeft 166.658 miljoen Terahash per seconde (TH/s) bereikt.
 \\
 \\
-De waarde van Bgi of het verschil in tijd voor het aanmaken van nieuwe blokken, moet men zo hoog mogelijk proberen houden om te voorkomen dat twee blokken op hetzelfde moment worden aangemaakt. Twee blokken worden als gelijktijdig beschouwd als de tweede blok gegenereerd wordt binnen de gemiddelde tijd voor het bekendmaken van een blok, wat bij een Peer-to-Peer (P2P) netwerk gebasseerd op transacties in de orde van grootte van een second tot maximaal tientallen ligt. 
+De waarde van Bgi of het verschil in tijd voor het aanmaken van nieuwe blokken, moet men zo hoog mogelijk proberen houden om te voorkomen dat twee blokken op hetzelfde moment worden aangemaakt. Twee blokken worden als gelijktijdig beschouwd als de tweede blok gegenereerd wordt binnen de gemiddelde tijd voor het bekendmaken van een blok, wat bij een Peer-to-Peer (P2P) netwerk gebasseerd is op transacties in de orde van de grootte van een seconde tot maximaal tientallen ligt. 
 
-\subsubsection{Waarom aanmaken van gelijktijdige blokken problematisch zijn}
+\subsubsection{Waarom aanmaken van gelijktijdige blokken problematisch is}
 \label{sec:gelijktijdige-blokken-problematisch}
-Blockchain blokken die op hetzelfde moment worden aangemaakt zorgen ervoor dat nnodes in het Blockchain netwerk worden verdeeld in 2 deelnemende partijen die de twee verschillende blokken zullen toevoegen aan de blockchain en zo twee takken vormen. Dit wordt een "fork" van de blockchain genoemd. Een fork in de blockchainn wilt zeggen dat er een gebrek is aan een consensus protcol die overeenstemt over de volgorde van transacties. \autocite{Ghiro2021}
+Blockchain blokken die op hetzelfde moment worden aangemaakt zorgen ervoor dat nodes in het netwerk worden verdeeld in twee deelnemende partijen die de twee verschillende blokken zullen toevoegen aan de blockchain en zo twee takken vormen. Dit wordt een "fork" van de blockchain genoemd. Een fork in de blockchain wilt zeggen dat er een gebrek is aan een consensus protcol die overeenstemt over de volgorde van transacties. 
+\autocite{Ghiro2021}
 \\
 \\
 Geen overeenstemming betekent dat het systeem bloot ligt voor dubbele uitgaven aanvallen.
+\space
 \subsubsection{Mechanisme van de langste ketting regel}
 \label{sec:mechanisme-langste-ketting-regel}
-In het algemeen zijn forks tijdelijk en worden gewist eens een andere blok tevoorschijn koomt, wat de ene tak langer maakt (van de fork) dan de andere. Dit beschrijft het mechanisme van de langste ketting regel. Dit mechanisme is ingeworteld in de blockchain technologie en is een verplichting in het ontwerp van systemen op basis van blockchain.
+In het algemeen zijn forks tijdelijk en worden gewist eens een andere blok tevoorschijn komt, wat de ene tak langer maakt (van de fork) dan de andere. Dit beschrijft het mechanisme van de langste ketting regel. Dit mechanisme is ingeworteld in de blockchain technologie en is een verplichting in het ontwerp van systemen op basis van blockchain.
+\autocite{Ghiro2021}
 \\
 \\
-De regel van de langste ketting houdt ook in dat een "wees"-blok niet behoort tot de langste ketting, ongeldig wordt verklaard. Deze blokken worden \textit{stale blocks} genoemd. Transacties en beloningen worden dan ook op hun beurt ongelldig. Als miners merken dat ze zich op de kortste tak bevinden, veranderen ze onmiddelijk. Miners willen geen energie verspillen aan blokken die geen deel uitmaken van de langste tak. Dit verhoogd hun kansen om een eerlijkere beloning te krijgen met als resultaat dat de meerderheid va de miners op de langste tak zitten!
-
+De regel van de langste ketting houdt ook in dat een "wees"-blok niet behoort tot de langste ketting, ongeldig wordt verklaard. Deze blokken worden \textit{stale blocks} genoemd. Transacties en beloningen worden dan ook op hun beurt ongeldig verklaard. Als miners merken dat ze zich op de kortste tak bevinden, veranderen ze onmiddelijk. Miners willen geen energie verspillen aan blokken die geen deel uitmaken van de langste tak. Dit verhoogd hun kansen om een eerlijkere beloning te krijgen met als resultaat dat de meerderheid van de miners op de langste tak zullen zitten.
+\autocite{Ghiro2021}
+\space
 \subsubsection{De veiligheid van Proof-of-Work (PoW)}
 \label{sec:veiligheid-pow}
-Het hashen van blokken en het maken van kettingen is de basis voor het maken van een fraudebestendige blockchain. Aldus is het Proof-of-Work (PoW) mechanisme de sleutel naar een onveranderlijke blockchain. 
+Het hashen van blokken en het maken van kettingen is de basis voor het maken van een onvervalbare blockchain. Aldus is het Proof-of-Work (PoW) mechanisme de sleutel naar een onveranderlijke blockchain. 
+\autocite{Ghiro2021}
 \\
 \\
-Stel dat een kwaadwillende gebruiker een transactie verricht waarbij een hoog bedrag aan cryptocurrency wordt uitgegeven. De transactie wordt opgenomen in een bepaald blok. We geven deze de naam blok i. De gebruiker wenst vervolgens deze transactie ongedaan te maken. 
+Stel dat een kwaadwillende gebruiker een transactie verricht waarbij een hoog bedrag aan cryptovaluta wordt uitgegeven. De transactie wordt opgenomen in een bepaald blok. We geven deze ter voorbeeld de naam blok i. De gebruiker wenst vervolgens deze transactie ongedaan te maken. 
+\autocite{Ghiro2021}
 \\
 \\
-Een manier om dit aan te pakken kan zijn, de transactie uit de blok i te schrappen, maar dan wordt deze blok ongeldig gemaakt. Het mechanisme van "hash chaining", waarbij elke blok de hash van de vorige bevat, worden de opeenvolgende blokken ook ongeldig verklaard. De onvervalsbare eigenschap van een blockchain maakt deze soort aanvallen onmogelijk.
+Een manier om dit aan te pakken kan zijn, de transactie uit de blok i te schrappen, maar dan wordt deze blok ongeldig gemaakt. Het mechanisme van "hash chaining", waarbij elke blok de hash van de vorige bevat, maken de opeenvolgende blokken ook ongeldig. De onvervalsbare eigenschap van een blockchain maakt deze soort aanvallen onmogelijk.
+\autocite{Ghiro2021}
 \\
 \\
-Een andere strategie zou zijn gebruik te maken van de regel van de langste ketting (Longest Chain Rule), waarbij een tweede en langere ketting van blokken wordt gegenereerd die start vanaf blok i - 1. Deze ketting vervang de huidige die blok i bevat. Echter is deze aanval een ontmoedigende taak. Om het succesvol te laten lukken moet de kwaadwillende gebruiker het opnemen tegen alle andere miners in het netwerk, die op hun beurt rekenmiddelen blijven gebruiken om nieuwe blokken aan te maken en het blockchain netwerk uit te breiden. 
+Een andere strategie zou zijn gebruik te maken van de regel van de langste ketting (Longest Chain Rule), waarbij een tweede en langere ketting van blokken wordt gegenereerd die start vanaf blok i - 1. Deze ketting vervangt de huidige die blok i bevat. Echter is deze aanval een ontmoedigende taak. Om het succesvol te laten lukken moet de kwaadwillende gebruiker het opnemen tegen alle andere miners in het netwerk, die op hun beurt rekenmiddelen blijven gebruiken om nieuwe blokken aan te maken en het blockchain netwerk uit te breiden. 
+\autocite{Ghiro2021}
 \\
 \\
 In het algemeen is de gemiddelde kans om als eerste een nieuwe blok aan te maken en toe te voegen een fractie van de rekenmiddelen van een gebruiker, en het maken van een nieuwe blok kan afzonderlijk worden gedaan. Voor elke nieuwe blok, gaan miners met elkaar gaan concurreren om op hetzelfde moment een geldige nonce te vinden, wanneer dus de hashnnaam van de laatste blok bekend is en uitgezonden wordt over het P2P netwerk. Daarom kan de wedstrijd voor het maken van de volgende blok als onafhankelijk worden beschouwd.
+\autocite{Ghiro2021}
 \subsubsection{Meer rekenkracht vemogen, meer macht over het netwerk?}
 \label{sec:meer-rekenkracht-meer-macht}
 Sommige mensen geloven dat het hebben van meer rekenkracht vermogen ook meer controle geeft over het netwerk. Ook wel de **“50+1\%” aanval** genoemd. 
 \begin{figure}[h!]
     \centering
-    \includegraphics{}
+    \includegraphics{ima}
     \caption{Rekenkracht vermogen vs macht}
     \label{fig:my_label}
 \end{figure}
