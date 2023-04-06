@@ -16,7 +16,7 @@ De steeds toenemende nood aan een transparantere wereld gaat hand in hand met de
 \label{sec:wat-is-een-blockchain}
 \subsubsection{Introductie}
 \label{sec:introductie}
-Blockchain kreeg een kop in de krant met de komst van de meest succesvolle digitale munt, Bitcoin. In 2021 haalde de munt met storm en wind een nieuw record met een marktkapitalisatie van 758 miljard dollar. Velen kregen voor het eerst te maken met de term blockchain, toch bestaat het al een tijdje. In 2008 werd blockchain ontwikkeld door een mysterieuze Satoshi Nakamoto, met de bedoeling een manier te leveren om transacties en gebeurtenissen op te slaan en te verzamelen in een digitaal grootboek. De volledige geschiedenis ervan is toegankelijk voor iedereen, beschermd tegen aanvallen en de gegevens hierin opgeslagen zijn onveranderlijk. Het enthousiasme dat Bitcoin met zich mee bracht leidde tot een breder gebied waar blockchain kan worden toegepast. Samen met dat enthousiasme kwamen ook veel onduidelijkheden die het concept van blockchain vaag en verdacht deed lijken. Een oude maar toch nieuwe technnologie die gebruikt kan worden door toepassingen in verschillende domeinen, zoals gezondheidszorg, banken, toeleveringsketens, slimme steden, etc. Elk met hun vereisten voor prestaties en veiligheid. In deze literatuurstudie gaan we deze onzekerheden aanpakken door de definitie te gaan ontleden en de fundamentele eigenschappen, architectuur en veiligheid te bespreken dat de essentie vormt van deze technologie.
+Blockchain kreeg een kop in de krant met de komst van de meest succesvolle digitale munt, Bitcoin. In 2021 haalde de munt met storm en wind een nieuw record met een marktkapitalisatie van 758 miljard dollar. Toen kregen velen voor het eerst te maken met de term blockchain, toch bestaat het al een tijdje. In 2008 werd blockchain ontwikkeld door een mysterieuze Satoshi Nakamoto, met de bedoeling een manier te leveren om transacties en gebeurtenissen op te slaan en te verzamelen in een digitaal grootboek. De volledige geschiedenis ervan is toegankelijk voor iedereen, beschermd tegen aanvallen en de gegevens hierin opgeslagen zijn onveranderlijk. Het enthousiasme dat Bitcoin met zich meebracht leidde tot een breder gebied waar blockchain kan worden toegepast. Samen met dat enthousiasme kwamen ook veel onduidelijkheden die het concept van blockchain vaag en verdacht deed lijken. Een oude maar toch nieuwe technnologie die gebruikt kan worden door toepassingen in verschillende domeinen, zoals gezondheidszorg, banken, toeleveringsketens, slimme steden, etc. Elk met hun vereisten voor prestaties en veiligheid. In deze literatuurstudie gaan we deze onzekerheden aanpakken door de definitie te gaan ontleden en de fundamentele eigenschappen, architectuur en veiligheid te bespreken dat de essentie vormt van deze technologie. 
 \autocite{Ghiro2021}
 
 \subsubsection{Waarom kwam Blockchain tot stand?}
@@ -36,74 +36,82 @@ TODO
 \label{sec:wat-is-een-node}
 Als we spreken over een node in de context van blockchain technologie, dan is een node een computer of toestel dat verbonden is aan het blockchain netwerk. Een node neemt deel aan het netwerk door het te ondersteunen en de volledigheid als veiligheid te behouden. \autocite{Ghiro2021} \\
 
-Elke node of computer die aansluit aan het blockchain netwerk krijgt een kopie van het volledige digitale grootboek en kan zelf de betrouwbaarheid van elke transactie op het netwerk controleren. Nodes communiceren met elkaar om transacties en blokken te verspreiden over het hele netwerk, zodat alle nodes over de meest actuele versie van de blockchain beschikken. Dit soort netwerk noemen we een peer-to-peer netwerk (P2P), omdat deze computers (of nodes) zich als soort van collega's gaan gedragen. \autocite{Ghiro2021} \\
-
+Elke node of computer die aansluit aan het blockchain netwerk krijgt een kopie van het volledige digitale grootboek en kan zelf de betrouwbaarheid van elke transactie op het netwerk controleren. Nodes communiceren met elkaar om transacties en blokken te verspreiden over het hele netwerk, zodat alle nodes over de meest actuele versie van de blockchain beschikken. Dit soort netwerk noemen we een peer-to-peer netwerk (P2P), omdat deze computers (of nodes) zich als soort van collega's gaan gedragen. 
+\autocite{Ghiro2021} 
+\\
+\\
 Nodes zijn van cruciaal belang voor de veiligheid en het gedecentraliseerde aspect van het blockchain netwerk. Ze zorgen ervoor dat geen enkel individu of organisatie het netwerk kan controleren. Bovendien hebben nodes de mogelijkheid om instemming te krijgen bij het nemen van beslissingen. Dit kan gaan over verbeteringen of uitbreidingen van protocollen, wat een blockchain netwerk echt gedecentraliseerd en democratisch maakt. \autocite{Ghiro2021} \\
 
 \subsubsection{Verschillende types van nodes}
 \label{sec:types-van-nodes}
-Er zijn verschillende types van nodes binnen een blockchain netwerk. Zo zijn er Full Nodes, Light Nodes en Minder Nodes. Full Nodes of volledige nodes staan in voor het opslaan van een volledige kopie van de blockchain als het valideren van alle transacties en blokken. Lichte nodes houden maar een deel bij en vertrouwen op de volledige nodes om transacties te valideren. Miner nodes zijn verantwoordelijk voor het aanmaken van nieuwe blokken op de blockchain door middel van het "mining" proces. Hierover later meer. \autocite{Ghiro2021} \\
+Er zijn verschillende types van nodes binnen een blockchain netwerk. Zo zijn er Full Nodes, Light Nodes en Miner Nodes. Full Nodes of volledige nodes staan in voor het opslaan van een volledige kopie van de blockchain als het valideren van alle transacties en blokken. Lichte nodes houden maar een deel bij en vertrouwen op de Full Nodes of volledige nodes om transacties te valideren. Miner nodes zijn verantwoordelijk voor het aanmaken van nieuwe blokken op de blockchain door middel van het "mining" proces. Hierover later meer. \autocite{Ghiro2021} \\
 
 \subsubsection{Wat is een transactie?}
 \label{sec:registratie-transacties}
-Een transactie in de context van een blockchain valt te vergelijken met een banktransactie. Het duidt  een overhandeling aan van geld of (digitale) goederen tussen twee partijen dat op het blockchain netwerk wordt geregistreerd. Dit kan gaan over de overdracht van cryptovaluta of een ander type van digitale goederen. Een node is een computer dat deel uitmaakt van het blockchain netwerk. Elke deelnemer beschikt over een uniek blockchain adres dat te vergelijken is met een rekeningnummer bij een bank. \autocite{Ghiro2021} \\
-
-Elke transactie op de blockchain bevat informatie zoals de publieke sleutel van de zender en de ontvanger, het bedrag van de overgedragen waarde, en een digitale handtekening die de echtheid van de transactie controleert. Deze gegevens worden permanent opgesllagen op de blockchain en is toegankelijk voor iedereen met toegang tot het blockchain netwerk. \autocite{Ghiro2021} \\
-
+Een transactie in de context van een blockchain valt te vergelijken met een banktransactie. Het duidt een overhandeling aan van geld of digitale goederen tussen twee partijen dat op het blockchain netwerk wordt geregistreerd. Dit kan gaan over de overdracht van cryptovaluta of een ander type van digitale goederen. Elke deelnemer aan het netwerk beschikt over een uniek blockchain adres dat te vergelijken is met een rekeningnummer bij een bank. \autocite{Ghiro2021} 
+\\
+\\
+Elke transactie op de blockchain bevat informatie zoals de publieke sleutel van de zender en de ontvanger, het bedrag van de overgedragen waarde en een digitale handtekening die de echtheid van de transactie controleert. Deze gegevens worden permanent opgeslagen op de blockchain en is toegankelijk voor iedereen met toegang tot het blockchain netwerk. \autocite{Ghiro2021} 
+\\
+\\
 \subsubsection{Hoe wordt een transactie geregistreerd op de blockchain?}
 \label{sec:registratie-transacties}
-Alles begint bij een transactie die wordt aangekondigd door een node in het peer-to-peer (P2P) netwerk. Deze transactie wordt ontvangen door nodes die aan de hand van een protocol een validatie gaan uitvoeren, om te controleren of deze transactie geldig is. Dit soort protocol noemen we een consensus protocol. De transactie wordt geldig verklaard als de nodes tot een consensus of besluit komen, waarbij het toestel in kwestie, effectief de eigenaar is over de middelen die het wenst uit te geven. \autocite{Ghiro2021} \\
-
+Alles begint bij een transactie die wordt aangekondigd door een node in het Peer-to-Peer (P2P) netwerk. Deze transactie wordt ontvangen door nodes die aan de hand van een protocol een validatie gaan uitvoeren, om te controleren of deze transactie geldig is. Dit soort protocol noemen we een consensus protocol. De transactie wordt geldig verklaard als de nodes tot een consensus of besluit komen, over het toestel in kwestie, of die effectief de eigenaar is over de middelen die het wenst uit te geven. 
+\autocite{Ghiro2021} 
+\\
+\\
 Vanaf dat een transactie geldig is verklaard:
 \begin{enumerate}
     \item Transactie wordt gegroepeerd samen met alle andere transacties die ook recentelijk zijn goedgekeurd. 
     \item Na het succesvol groeperen, worden deze transacties omhult door een nieuwe blok en toegevoegd aan de blockchain. Door het toevoegen wordt het ook geregistreerd in het digitaal grootboek. 
     \item Succes van deze transactie wordt  rondgestuurd naar de gebruikers en overgebracht naar het apparaat of node binnen het netwerk.
 
-Verder in de studie praten we verder over validatie en veiligheid inzake het consensus protcol. \ref{}
+Verder in de studie praten we over validatie en veiligheid inzake het consensus protocol. Zie paragraaf \ref{sec:veiligheid-validatie}.
 \end{enumerate}
+\autocite{Ghiro2021}
 
 \subsubsection{Publieke of toestemmingsvrije blockchain}
 \label{sec:publiek-toestemmingsvrij-blockchain}
-Een blockchain of grootboek dat publieke toegang heeft en waarbij dus geen toestemming vereist is beschikt over een openbare historiek van gegevens. Iedereen in de wereld kan de echtheid van het grootboek controleren en onderzoeken. Anonieme vreemden kunnen zonder uitdrukkelijke toegang te vragen tot het netwerk, deelnemen aan het proces voor het valideren van transacties. Op voorwaarde zich te houden aan een vooropgesteld protocol die de validatie afhandeld. Dit mechanisme noemen we een consensus protocol. \autocite{Ghiro2021} \\
-
-Toegang verlenen tot een grootboek waarbij enige vorm van controle op gebruikers ontbreekt, geen nood is om verantwoordelijkheid af te leggen omdat ze anoniem zijn, zorgt voor problemen voor de veiligheid van het digitale grootboek. Daarom moet er een consensus protocol worden opgevolgd die strenge voorwaarden inzet waaraan men moet voldoen wanneer een nieuw blok transacties wordt voorgesteld. Deze zijn streng opgesteld zodat de inspanning van diegene die het voorstelt eerlijker en sterker bewezen wordt. Enkel op die manier kan men zich opzetten tegen dit gebrek aan vertrouwen en tegelijk veiligheid garanderen. \autocite{Ghiro2021} \\
-
-Bitcoin en Ethereum zijn de meest bekende publieke blockhains die geen toestemming vereisen. Hier moet de aanvrager voor het maken van een nieuw blok transacties een zogenaamde Proof-of-Work (PoW) leveren. 
-Een mechanisme dat instaat voor de beveiliging van het grootboek tegen kwaadwillende gebruikers. Het werk dat ze moeten leveren is een oplossing zoeken voor een moeilijk cryptografisch probleem. Zolang het probleem niet opgelost geraakt, wordt er geen transactie geregistreerd. Het tast dus de prestaties aan van het onderliggende systeem. \autocite{Ghiro2021} \\
-
-
+Een blockchain of grootboek dat publieke toegang heeft en waarbij dus geen toestemming vereist is beschikt over een openbare historiek van gegevens. Iedereen in de wereld kan de echtheid van het grootboek controleren en onderzoeken. Anonieme vreemden kunnen zonder uitdrukkelijke toegang te vragen tot het netwerk, deelnemen aan het proces voor het valideren van transacties. Op voorwaarde zich te houden aan een vooropgesteld protocol die de validatie afhandeld. Dit mechanisme noemen we een consensus protocol. \autocite{Ghiro2021} 
+\\
+\\
+Toegang verlenen tot een grootboek waarbij enige vorm van controle op gebruikers ontbreekt, geen nood is om verantwoordelijkheid af te leggen omdat ze anoniem zijn, zorgt voor problemen voor de veiligheid van het digitale grootboek. Daarom moet er een consensus protocol worden opgevolgd die strenge voorwaarden inzet waaraan men moet voldoen wanneer een nieuw blok van transacties wordt voorgesteld. Deze zijn streng opgesteld zodat de inspanning van diegene die het voorstelt eerlijker en sterker bewezen wordt. Enkel op die manier kan men zich opzetten tegen dit gebrek aan vertrouwen en tegelijkertijd veiligheid garanderen. \autocite{Ghiro2021} 
+\\
+\\
+Bitcoin en Ethereum zijn de meest bekende publieke blockhains die geen toestemming vereisen. Hier moet de aanvrager voor het maken van een nieuw blok van transacties een zogenaamde Proof-of-Work (PoW) leveren. Een mechanisme dat instaat voor de beveiliging van het grootboek tegen kwaadwillende gebruikers. Het werk dat ze moeten leveren is een oplossing zoeken voor een moeilijk cryptografisch probleem. Zolang het probleem niet opgelost geraakt, wordt er geen transactie geregistreerd. Het tast dus de prestaties aan van het onderliggende systeem. \autocite{Ghiro2021} 
+\\
+\\
 \subsubsection{Privé of blockchain waarbij toestemming nodig is}
 \label{sec:prive-toestemmingsvrij-blockchain}
 Private grootboeken zijn in opmars gekomen om de prestaties en beheer over de gebruikers te verbeteren. Deze worden gebruikt door grote bedrijven of banken als een gemeenschappelijk platform tussen bekende partners, waar bedrijfsinformatie met elkaar wordt gedeeld. Enkel geregistreerde entiteiten die toestemming hebben om gegevens naar de blockchain te schrijven kunnen van dit platform gebruik maken. Dit zorgt voor een gedeeld en wederzijds vertrouwen. \\
-
-De beveiliging steunt op klassieke authenticatie mechanismen tegenover wiskundige kracht zoals Proof-of-Work die bij een publiek grootboek wordt gebruikt. Blockchain managers vervangen het model van vertrouwen, met name het consensus protocol dat veel middelen vraagt, door meer traditionele, efficiënte en snellere methodes.
+\\
+De beveiliging steunt op klassieke authenticatie mechanismen tegenover wiskundige kracht zoals bij Proof-of-Work (PoW) die door een publiek grootboek wordt gebruikt. Blockchainbeheerders vervangen het model van vertrouwen, met name het consensus protocol dat veel middelen vraagt, door meer traditionele, efficiënte en snellere methodes.
 
 \subsubsection{Toestemmingsloos vs. toestemming vereist }
 In het geval dat men kritische bedrijfsoperaties moet ondersteunen, waar er geen ruimte is voor lage transactiesnelheden of hoge kans op inefficiëntie, zijn toestemmingsloze grootboeken geen optie.
 \\
 \\
-Toestemmingsloze grootboeken of blockchains maken het mogelijk om de nood aan vertrouwde tussenpersonen zoals banken te elimeneren. Het validatieproces vindt steeds  transparant in het openbaar plaats, zonder dat enige identiteit van de gebruiker wordt vrijgegegeven.
+Toestemmingsloze grootboeken of blockchains maken het mogelijk om de nood aan vertrouwde tussenpersonen zoals banken te elimeneren. Het validatieproces vindt steeds transparant in het openbaar plaats, zonder dat enige identiteit van de gebruiker wordt vrijgegegeven.
 \\
 \\
-Een blockchain zonder vereiste toestemming kan worden aanzien als iets dat vertrouwen opbouwt in een vertrouwensloos netwerk. Een netwerk met een open markt, beschermend van privacy, zonder nood aan vertrouwenspersonen.
-
+Een blockchain zonder vereiste toestemming kan worden aanzien als iets dat vertrouwen opbouwd in een vertrouwensloos netwerk. Een netwerk met een open markt, beschermend van privacy, zonder nood aan vertrouwenspersonen.
+\space
 \subsection{Veiligheid en validatie}
 \label{sec:veiligheid-validatie}
 
 \subsubsection{De nood aan een geschiedenis van transacties}
 \label{sec:nood-geschiedenis-transacties}
-Nodes die fungeren als validators hebben nood aan een geschiedenis om te bepalen wie en hoeveel middelen elke gebruiker verbruikt. Om nieuwe transacties te kunnen valideren is deze informatie onmisbaar. Het bijhouden van een geschiedenis is echter niet vanzelfsprekend en kan ingewikkeld worden in een gedistribueerd systeem. Een probleem dat zich kan voordoen is het zogenaamde 'Dubbele Bestedings Probleem'. \autocite{Ghiro2021}
+Nodes die fungeren als validators hebben nood aan een geschiedenis om te bepalen wie en hoeveel middelen elke gebruiker verbruikt. Om nieuwe transacties te kunnen valideren is deze informatie onmisbaar. Het bijhouden van een geschiedenis is echter niet vanzelfsprekend en kan ingewikkeld worden in een gedistribueerd systeem. Een probleem dat zich kan voordoen is het zogenaamde probleem van dubbele uitbesteding. \autocite{Ghiro2021}
 
 \subsubsection{Probleem van een dubbele uitbesteding}
 \label{sec:probleem-dubbele-uitbesteding}
-We hebben in deze studie al gesproken over het soort netwerk waarop een Blockchain steunt, namelijk het Peer-to-Peer netwerk (P2P), dat rekent op zijn verbonden nodes of computers om het in stand en veilig te houden door te communiceren met elkaar. Deze communicatie kan echter vertragingen oplopen. In scenario's waar er een bepaalde geldwaarde of digitale goederen worden overgedragen, mogen vertragingen geen invloed hebben op de juistheid van dit proces. Dit probleem wordt ook wel het gedistribueerd consensus probleen genoemd. Te vergelijken met een evenwaardig probleem waarbij een gedistribueerde server instaant voor het aanduiden van tijd om transacties te kunnen sorteren in een onbetwistbare chronologoische volgorde. \autocite{Ghiro2021}
+We hebben in deze studie al gesproken over het soort netwerk waarop een Blockchain steunt, namelijk het Peer-to-Peer netwerk (P2P), dat rekent op zijn verbonden nodes of computers om het in stand en veilig te houden door te communiceren met elkaar. Deze communicatie kan echter vertragingen oplopen. In scenario's waar er bepaalde geldwaarden of digitale goederen worden overgedragen, mogen vertragingen geen invloed hebben op de juistheid van dit proces. Dit probleem wordt ook wel het gedistribueerd consensus probleen genoemd. Te vergelijken met een evenwaardig probleem waarbij een gedistribueerde server instaat voor het aanduiden van tijd om transacties te kunnen sorteren in een onbetwistbare chronologoische volgorde. \autocite{Ghiro2021}
 \\
 \\
 Hieronder een afbeelding dat een beeld geeft van hoe twee transacties die dezelfde hoeveelheid aan middelen uitgeven, in een verschillende volgorde kunnen uitgevoerd worden door verschillende validators, verspreid over het P2P netwerk.
 \begin{figure}[!]
     \centering
-    \includegraphics[width=0.25\textwidth]{bachproef/graphics/hogent_logo.eps}
+    \includegraphics[width=0.25\textwidth]{}
     \caption{Dubbel uitgaven probleem}
     \label{fig:my_label}
 \end{figure}
