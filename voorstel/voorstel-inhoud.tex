@@ -323,18 +323,18 @@ Het universele aspect van blockchain zit geworteld in de onduidelijkheid van de 
 \subsubsection{Blockchain vs. traditionele technologieën}
 \label{sec:blockchain-vs-traditionele-techs}
 Onderstaande figuur geeft een beeld van de technologische voor- en nadelen van de concurrerende technologieën voor het implementeren van een gedeeld grootboek. 
-\\ 
-\\
 \begin{figure}[h!]
     \centering
-    \includegraphics[width=0.25\textwidth]{images/}
-    \caption{Blockchain vs trads techs}
-    \label{fig:my_label}
+    \includegraphics[width=0.5\textwidth]{images/wat-is-blockchain/blockchain-vs-traditional-techs.png}
+    \caption{Multidimensionale vergelijking van de blockchain met traditionele gedeelde grootboek technnologiën}
+    \label{fig:blockchains-vs-trads-techs}
+    \autocite{Ghiro2021}
 \end{figure}
 De eerste twee die we bespreken zijn traditionele DB technologieën die we gaan vergelijken met het nog steeds ongedefinieerde concept van klassieke blockchains.
 \\ 
 \\
 \textbf{Centraal beheerde databanken} is een mogelijke implementatie van een gedeeld grootboek en wordt onderhouden door een centrale administrator. Dit kan een vertrouwde werknemer of een bedrijf zijn. De opgeslagen gegevens kunnen per verzoek worden gedeeld tussen verschillende klanten. De centrale beheerder kan de toegang tot deze gegevens toestaan of weigeren. 
+\autocite{Ghiro2021}
 
 \textbf{Voordelen}
 \begin{itemize}
@@ -342,51 +342,58 @@ De eerste twee die we bespreken zijn traditionele DB technologieën die we gaan 
     \item Communicatie
     \begin{itemize}
         \item De centrale beheerder werkt autonoom. Dit vermijdt inspanningen te moeten leveren op vlak van communicatie die voorkomen bij een consensus protocol.
-        \item Een consensus protocol zou dienen om steeds meer beheerders voor de databank te coördineren
+        \item Een consensus protocol zou dienen om steeds meer beheerders voor de databank te coördineren.
     \end{itemize}
     \item Energieverbruik
     \begin{itemize}
-        \item Maximale prestaties bij een laag energieverbruik
+        \item Maximale prestaties bij een laag energieverbruik.
     \end{itemize}
 \end{itemize}
 \textbf{Nadelen}
 \begin{itemize}
-    \item Er moet volledige vertrouwen zijn in het centrale beheer
+    \item Er moet volledige vertrouwen zijn in het centrale beheer.
     \begin{itemize}
-        \item Administrators kunnen gegevens van gebruikers manipuleren, censureren of doorverkopen
+        \item Administrators kunnen gegevens van gebruikers manipuleren, censureren of doorverkopen.
     \end{itemize}
     \item Een centrale databank is allesbehalve transparant
     \begin{itemize}
-        \item Niemand controleert of valideert de dingen die de administrator doet
+        \item Niemand controleert of valideert de dingen die de administrator doet.
     \end{itemize}
     \item Niet onveranderlijk
     \begin{itemize}
-        \item Administrators zijn vrij om gegevens van gebruikers aan te passen of te verwijderen
+        \item Administrators zijn vrij om gegevens van gebruikers aan te passen of te verwijderen.
     \end{itemize}
 \end{itemize}
 \\
 \\
-\textbf{Decentrale of gedistribueerde databanken} worden gezamenlijk onderhouden door een groep van beheerders. Voor de opkomst van blockchain was dit de enige manier om op een gedecentraliseerde manier een grootboek te delen. Er wordt gebruik gemaakt van redundante databank kopieën. Nodes in het netwerk zijn verantwoordelijk voor het kiezen en behouden van een consensus protocol met de bedoeling over een akkoord te komen op vlak van schrijfoperaties. In combinatie met het consensus protocol wordt een model afgedwongen voor het behouden van consistentie. 
+\textbf{Decentrale of gedistribueerde databanken} worden gezamenlijk onderhouden door een groep van beheerders. Voor de opkomst van blockchain was dit de enige manier om gedecentraliseerd een grootboek te delen. Er wordt gebruik gemaakt van redundante databank kopieën. Nodes in het netwerk zijn verantwoordelijk voor het kiezen en behouden van een consensus protocol met de bedoeling over een akkoord te komen op vlak van schrijfoperaties. In combinatie met het consensus protocol wordt een model afgedwongen voor het behouden van consistentie. 
+\autocite{Ghiro2021}
 \\
 \\
-\textbf{Een gedistribueerde architectuur} tolereert fouten in verschillende maten afhankelijk van de sterkte van het consensus protocol en het aantal redundante kopieën er aanwezig zijn van de databank. Het gedecentraliseerde aspect vraagt een hogere nood aan coördinatie om het consensus protocol stabiel te doen draaien en daar moet een bepaalde prijs voor betaald worden. Dit wordt betaald in de vorm van transactiesnelheid.
+\textbf{Een gedistribueerde architectuur} tolereert fouten in verschillende mate afhankelijk van de sterkte van het consensus protocol en het aantal redundante kopieën er aanwezig zijn van de databank. Het gedecentraliseerde aspect vraagt een hogere nood aan coördinatie om het consensus protocol stabiel te doen draaien en daar moet een bepaalde prijs voor betaald worden. Dit wordt betaald in de vorm van transactiesnelheid.
+\autocite{Ghiro2021}
 \\
 \\
-\textbf{Een gedistribueerde databank} is moeilijker om mee te knoeien. Iemand die een aanval doet moet meer nodes aantasten of manipuleren, aangezien elke node in het netwerk een kopie heeft van de databank. Alle schrijfoperaties worden ook gevalideerd door een groep van peers. Dit mechanisme vergroot transparantie omdat er geen volledig vertrouwen meer moet zijn in één centrale beheerder. Het systeem is echter pas veilig als de meerderheid van de deelnemers ook eerlijk is.
+\textbf{Een gedistribueerde databank} is moeilijker om mee te knoeien. Iemand die een aanval doet moet meer nodes aantasten of manipuleren, aangezien elke node in het netwerk een kopie heeft van de databank. Alle schrijfoperaties worden ook gevalideerd door een groep van collega's of peers. Dit mechanisme vergroot transparantie omdat er geen volledig vertrouwen meer moet zijn in één centrale beheerder. Het systeem is echter pas veilig als de meerderheid van de deelnemers ook eerlijk is.
+\autocite{Ghiro2021}
 \\
 \\
-Beheerders zijn vrij voor het opslaan van gegevens in eender welke datastructuur op voorwaarde dat de applicaite voldoet aan de vooropgestelde vereisten in het interne consensus protocol. Deze datastructuren hoeven niet per se blockchains te zijn. 
+Beheerders zijn vrij voor het opslaan van gegevens in eender welke datastructuur op voorwaarde dat de applicatie voldoet aan de vooropgestelde vereisten in het interne consensus protocol. Deze datastructuren hoeven niet per se blockchains te zijn. 
+\autocite{Ghiro2021}
 \\
 \\
-\textbf{Klassieke blockchains} \\
-Enkele iconische blockchain platformen zoals Bitcoin en Ethereum steunt op het Proof-of-Work mechanisme, net zoals andere populaire blockchains die samen meer dan 90\% van de markt kapitaliseren van de bestaande cryptovaluta's. Publieke, toestemmingsvrije en Proof-of-Work gebasseerde blockchains worden ook wel klassieke blockchains genoemd. Dit is een bijzonder geval van gedecentraliseerde databanken waar transparantie en onveranderlijkheid tot het uiterste worden benut. De datastructuur van deze klassieke blockchains is zoals het zelf zegt, een ketting van (data)blokken. Deze datastructuur komt overeen met een gelinkte lijst die wordt gekenmerkt door cryptografische koppelingen en blokken van transacties, als items van een lijst.
+\textbf{Klassieke blockchains}
+Enkele iconische blockchain platformen zoals Bitcoin en Ethereum steunt op het Proof-of-Work (PoW) mechanisme, net zoals andere populaire blockchains die samen meer dan 90\% van de markt kapitaliseren van de bestaande cryptovaluta's. Publieke, toestemmingsvrije en Proof-of-Work (PoW) gebasseerde blockchains worden ook wel klassieke blockchains genoemd. Dit is een bijzonder geval van gedecentraliseerde databanken waar transparantie en onveranderlijkheid tot het uiterste worden benut. De datastructuur van deze klassieke blockchains is zoals het zelf zegt, een ketting van (data)blokken. Deze datastructuur komt overeen met een gelinkte lijst die wordt gekenmerkt door cryptografische koppelingen en blokken van transacties, als items in een lijst.
+\autocite{Ghiro2021}
 
 \textbf{Onveranderlijk} omdat in een blockchain enkel data kan worden toegevoegd en nooit worden verwijderd of gewijzigd.
 \textbf{Openbaar en transparant} omdat alle transacties op elk moment gevalideerd kunnen worden door elke deelnemer in het netwerk.
 \textbf{Open voor anonieme gebruikers} door een sterk consensus protocol die het digitaal grootboek veilig houdt. Dit leidt echter wel tot trage transactiesnelheden, hogere wachttijden en stroomverbruik.
+\autocite{Ghiro2021}
 \\
 \\
 Sterke consensus mechanismen die worden gebruikt in publieke blockchains zorgen inderdaad voor vertraging en vergen meer stroom. Maar hierdoor is er geen nood meer aan vertrouwde autoriteiten en is het mogelijk om transacties door te voeren tussen anonieme en onbetrouwbare gebruikers.
+\autocite{Ghiro2021}
 
 \subsubsection{Connotatieve betekenis van blockchain}
 \label{sec:connotatieve-betekenis-blockchain}
@@ -397,16 +404,19 @@ De connotatieve betekenis van een blockchain is de voorstelling die eraan is ver
 \begin{enumerate}
     \item Openheid voor anonieme gebruikers
     \begin{enumerate}
-        Het eerste en belangrijke kenmerk van een blockchain. Een blockchain heeft het vernogen om de privacy van de gebruiker meer dan ooit te beschermen in vergelijking met banken of andere gecentraliseerde implementaties van een gedeeld grootboek door open te staan voor anonimiteit van gebruikers. Dit is fundamenteel voor het maken van gedecentraliseerde blockchains.
+        Het eerste en belangrijke kenmerk van een blockchain. Een blockchain heeft het vermogen om de privacy van de gebruiker meer dan ooit te beschermen in vergelijking met banken of andere gecentraliseerde implementaties van een gedeeld grootboek door open te staan voor anonimiteit van gebruikers. Dit is fundamenteel voor het maken van gedecentraliseerde blockchains.
 \\
 \\
 Als een gebruiker identificeerbaar zou moeten zijn, zou er nood zijn aan een vertrouwde, mogelijks discriminerende partij, wat het gedecentraliseerde aspect van het grootboek in gevaar zou brengen.
+\autocite{Ghiro2021}
 \\
 \\
 Openheid voor anonieme gebruikers is dus noodzakelijk voor een blockchain, maar introduceert een nieuw probleem. Anonimiteit zorgt ervoor dat transacties niet betwist kunnen worden. Een gebruiker die anoniem is kan men niet vervolgen in geval van fraude, wat wilt zeggen dat gebruikers moeten accepteren dat transacties dus niet betwist kunnen worden. 
+\autocite{Ghiro2021}
 \\
 \\
 Het aanvaarden van onbetwistbare transacties kan alleen maar als men op eigen houtje, op elk moment, kan controleren of een transactie geldig is. Dit is het volledig tegenovergestelde van centrale vertrouwde autoriteit, bijvoorbeeld een bank. Een gebruiker zou hierbij kunnen vertrouwen op een privaat, niet-transparant en intern grootboek van deze bank om transacties te beheren.
+\autocite{Ghiro2021}
 \\
 \\
 Het verwijderen van vertrouwde tussenpersonen vereist een openbaar grootboek van transacties. Anders wordt gedistribueerde validatie onmogelijk.
@@ -420,26 +430,29 @@ Ondanks de beschikbaarheid van een openbaar grootboek kan de validatie van een t
 \\
 \\
 Daarom moet het grootboek, in dit geval de blockchain, worden beveiligd door een sterk gedistribueerd consensus protocol. Zo komen we bij het derde kenmerk waaraan een blockchain moet voldoen.
+\autocite{Ghiro2021}
 \end{enumerate}
     \item Een sterk gedistribueerd consensus protocol
-Indien er geen sterk gedistribueerd consensus protocol aanwezig is kan er geen vertrouwen zijn in het systeem. Het Proof-of-Work mechanisme komt hier hand in hand. Het maakt en plaatst onveranderlijke blokken van transacties in een historiek die mathematisch veilig zijn ongeacht van de hoeveelheid vertrouwen men heeft in de gebruikers in kwestie. Dit is een kenmerkend element  van blockchain.
+Indien er geen sterk gedistribueerd consensus protocol aanwezig is kan er geen vertrouwen zijn in het systeem. Het Proof-of-Work (PoW) mechanisme komt hier hand in hand. Het maakt en plaatst onveranderlijke blokken van transacties in een historiek die mathematisch veilig zijn ongeacht van de hoeveelheid vertrouwen men heeft in de gebruikers in kwestie. Dit is een kenmerkend element van een blockchain.
 \\
 \\
 Onveranderlijkheid is zo van een fundamenteel belang voor het concept van blockchains dat voor voorstanders van cryptovaluta's en blockchains zelfs het in vraag stellen van de onveranderlijke aard ervan overkomst als ketterij. 
 \end{enumerate}
+\autocite{Ghiro2021}
+\space
 \subsubsection{Vergelijken met andere definities}
 \label{sec:vergelijken-andere-definities}
-Een definitie voor een blockchain in de computerwetenschap kan simpelweg worden beperkt tot een eenvoudige datastructuur van blokken die informatie bevatten en aan elkaar worden gekoppeld door koppelingen op basis van hashwaarden, die al sinds de jaren '70 bekend is.
+Een definitie voor een blockchain in de computerwetenschap die al sinds de jaren '70 bekend is kan simpelweg worden beperkt tot een eenvoudige datastructuur van blokken die informatie bevatten en aan elkaar worden gekoppeld op basis van hashwaarden.
 \\
 \\
 De introductie van Bitcoin en Ethereum heeft de betekenis vergroot. Een blockchain is een openbaar, gedistribueerd grootboek die transacties kan opnemen tussen twee partijen op een efficiënte, controleerbare en permanente manier. \autocite{Iansiti2017}
 \\
 \\
 Onze definitie benadrukt dezelfde kenmerken maar legt nog iets meer de nadruk op de fundamentele aspecten dat een blockchain kenmerkt als een openbare, controleerbare en onveranderlijke grootboek technologie.
-\textbf{Open} omdat het openstaat voor anonieme gebruikers. \textbf{Controleerbaar} dankzij de volledige en openbare registratie van alle transacties. \textbf{Onveranderlijk} door het sterk gedistribueerd protocol. Deze definitie is niet assymmetrisch in vergelijke met die  van Iansiti en Lakhani. Blockchain wordt herkent als een technologie die deze eigenschappen ontleent aan de drie verbonden elementen die onafscheidelijk zijn van elkaar en die samen de essentie vormen van een blockchain. Onze definitie is dus strenger. We geven een platform de benaming "blockchain" als het weerspiegellt aan de drie eigenschappen. Blockchain is ook geen universele technologie, het heeft karakteristieken die voordelig zijn voor een beperkt aantal toepassingen
+\textbf{Open} omdat het openstaat voor anonieme gebruikers. \textbf{Controleerbaar} dankzij de volledige en openbare registratie van alle transacties. \textbf{Onveranderlijk} door het sterk gedistribueerd consensus protocol. Deze definitie is niet assymmetrisch in vergelijke met die van Iansiti en Lakhani \autocite{Iansiti2017}. Blockchain wordt herkent als een technologie die deze eigenschappen ontleent aan de drie verbonden elementen die onafscheidelijk zijn van elkaar en die samen de essentie vormen van een blockchain. Onze definitie is dus strenger. We geven een platform de benaming blockchain als het weerspiegelt aan de drie eigenschappen. Blockchain is ook geen universele technologie, het heeft karakteristieken die voordelig zijn voor een beperkt aantal toepassingen.
+\autocite{Ghiro2021}
 \\
 \\
-
 \subsection{Wat zijn Smart Contracts of Slimme Contracten?}
 \label{sec:smart-contracts}
 TODO
