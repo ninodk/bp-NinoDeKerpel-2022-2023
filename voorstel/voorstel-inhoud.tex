@@ -21,22 +21,6 @@ Blockchain kreeg een kop in de krant met de komst van de meest succesvolle digit
 
 \subsubsection{Waarom kwam Blockchain tot stand?}
 TODO
-\subsubsection{Architectuur}
-\label{sec:architectuur}
-Een blockchain is zoals het woord het zelf zegt een ketting van blokken. Deze blokken bevatten en bewaren informatie zoals transacties die gemaakt zijn, hoeveelheden en de betrokken partijen. Het is mogelijk toegang te krijgen tot alle vorige blokken die in de ketting aan elkaar zijn verbonden. Op die manier bewaart het digitale grootboek de volledige geschiedenis van activa en instructies, van de eerste tot de laatste.
-\autocite{Laaper2017}
-
-\subsubsection{Veiligheid en validatie}
-\label{sec:veiligheid-validatie}
-Blockchain vergemakkelijkt authenticiteit door bij verschillende gebruikers te gaan controleren dat hun kopie van de blockchain overeenkomst alle anderen. 
-
-Validatie transacties gebeurt volgens het Proof-of-Work model waarbij elke transactie wordt gevalideerd door een netwerk van gebruikers. Deze gebruikers worden "miners" genoemd. De taak van miners is het uitvoeren van grote berekeningen om hun "werk" aan te tonen en moeten dit telkens doen voordat ze het recht krijgen een nieuze blok toe te voegen aan de ketting. 
-\\
-De hoeveelheid werk dat nodig is om elke blok te creëren zou (in theorie) iemand met kwaadwillige bedoelingen moeten ontmoedigen om de hele blockchain te creërenmet gemanipuleerde gegevens om de authentieke kopieën te vervangen. 
-\\
-De technologie wordt omschreven als een middel tot "vertrouwenloos vertrouwen" waarbij partijen elkaar niet te hoeven kennen of te vertrouwen om deel te kunnen nemen aan uitwisselingen of enige communicatie. Alle deelnemers hebben een kopie van het grootboek, wat duurzamer is dan een gecentraliseerd systeem. 
-\autocite{Laaper2017}
-
 \subsection{Fundamentele aspecten van een blockchain}
 \label{sec:fundamentele-aspecten-blockchain}
 We bespreken enkele belangrijke aspecten waarop een blockchain functioneert. 
@@ -155,6 +139,7 @@ De eigenschap van onvervalsbaarheid van blockchains wordt bereikt door het integ
 \subsection{Architectuur van een blockchain}
 \label{sec:blockchain-datastructuur}
 Het integreren van Cryptografische Hash Functies (CHFs) zijn noodzakelijk om blockchains onvervalsbaar te houden. Dit bekomt men door transacties te groeperen in blokken, die op hun beurt nog wat extra informatie bevatten. Hieronder een figuur om een beeld te schetsen. \autocite{Ghiro2021}
+
 \subsubsection{Wat is Hashen?}
 \label{sec:wat-is-hashen}
 Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gegevens naar een code van een vooraf bepaalde en afgesproken grootte. Deze code noemen we een Hash(code). Een Hash is vergelijkbaar met een digitale vingerafdruk om toegang te verkrijgen tot die originele gegevens, en dient als een manier om de volledigheid en betrouwbaarheid van die gegevens te verifiëren. Je kan het vergelijken met een kluis waar (gevoelige) informatie in wordt opgeslagen, de hashcode die nodig is om deze te openen en toegang te krijgen tot die informatie.  \autocite{Ghiro2021}
@@ -234,7 +219,39 @@ In het algemeen zijn forks tijdelijk en worden gewist eens een andere blok tevoo
 \\
 De regel van de langste ketting houdt ook in dat een "wees"-blok niet behoort tot de langste ketting, ongeldig wordt verklaard. Deze blokken worden \textit{stale blocks} genoemd. Transacties en beloningen worden dan ook op hun beurt ongelldig. Als miners merken dat ze zich op de kortste tak bevinden, veranderen ze onmiddelijk. Miners willen geen energie verspillen aan blokken die geen deel uitmaken van de langste tak. Dit verhoogd hun kansen om een eerlijkere beloning te krijgen met als resultaat dat de meerderheid va de miners op de langste tak zitten!
 
-
+\subsubsection{De veiligheid van Proof-of-Work (PoW)}
+\label{sec:veiligheid-pow}
+Het hashen van blokken en het maken van kettingen is de basis voor het maken van een fraudebestendige blockchain. Aldus is het Proof-of-Work (PoW) mechanisme de sleutel naar een onveranderlijke blockchain. 
+\\
+\\
+Stel dat een kwaadwillende gebruiker een transactie verricht waarbij een hoog bedrag aan cryptocurrency wordt uitgegeven. De transactie wordt opgenomen in een bepaald blok. We geven deze de naam blok i. De gebruiker wenst vervolgens deze transactie ongedaan te maken. 
+\\
+\\
+Een manier om dit aan te pakken kan zijn, de transactie uit de blok i te schrappen, maar dan wordt deze blok ongeldig gemaakt. Het mechanisme van "hash chaining", waarbij elke blok de hash van de vorige bevat, worden de opeenvolgende blokken ook ongeldig verklaard. De onvervalsbare eigenschap van een blockchain maakt deze soort aanvallen onmogelijk.
+\\
+\\
+Een andere strategie zou zijn gebruik te maken van de regel van de langste ketting (Longest Chain Rule), waarbij een tweede en langere ketting van blokken wordt gegenereerd die start vanaf blok i - 1. Deze ketting vervang de huidige die blok i bevat. Echter is deze aanval een ontmoedigende taak. Om het succesvol te laten lukken moet de kwaadwillende gebruiker het opnemen tegen alle andere miners in het netwerk, die op hun beurt rekenmiddelen blijven gebruiken om nieuwe blokken aan te maken en het blockchain netwerk uit te breiden. 
+\\
+\\
+In het algemeen is de gemiddelde kans om als eerste een nieuwe blok aan te maken en toe te voegen een fractie van de rekenmiddelen van een gebruiker, en het maken van een nieuwe blok kan afzonderlijk worden gedaan. Voor elke nieuwe blok, gaan miners met elkaar gaan concurreren om op hetzelfde moment een geldige nonce te vinden, wanneer dus de hashnnaam van de laatste blok bekend is en uitgezonden wordt over het P2P netwerk. Daarom kan de wedstrijd voor het maken van de volgende blok als onafhankelijk worden beschouwd.
+\subsubsection{Meer rekenkracht vemogen, meer macht over het netwerk?}
+\label{sec:meer-rekenkracht-meer-macht}
+Sommige mensen geloven dat het hebben van meer rekenkracht vermogen ook meer controle geeft over het netwerk. Ook wel de **“50+1\%” aanval** genoemd. 
+\begin{figure}[h!]
+    \centering
+    \includegraphics{}
+    \caption{Rekenkracht vermogen vs macht}
+    \label{fig:my_label}
+\end{figure}
+\\
+\\
+De figuur hierboven toont duidelijk aan dat dit niet voldoende is om een willekeurige blok in de geschiedenis van transacties te manipuleren.
+\\
+\\
+Het bestaan van een zeer machtige gebruiker kan echter wel leiden tot een systeem dat bevoordeeld wordt door die gebruiker en in de toekomst kan beslissen welke transacties geregistreerd of genegeerd worden. Maar de mogelijkheid tot verandering van de blokken op het diepste niveau blijft nog steeds niet mogelijk.
+\\
+\\
+Bitcoin gebruikt diepte als bevestiging en raadt gebruikers aan om transacties pas als definitief te beschouwen als het bevestigd is door 6 opeenvolgende blokken. Een getal dat garandeert dat ze bijna onaantastbaar zijn
 
 \subsection{Stroomverbruik}
 \label{sec:stroomverbruik}
