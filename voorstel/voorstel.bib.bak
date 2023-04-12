@@ -110,7 +110,7 @@
   year     = {2023},
 }
 
-@Article{PERES20231,
+@Article{Peres2023,
   author   = {Renana Peres and Martin Schreier and David A. Schweidel and Alina Sorescu},
   title    = {Blockchain meets marketing: Opportunities, threats, and avenues for future research},
   doi      = {https://doi.org/10.1016/j.ijresmar.2022.08.001},
@@ -122,6 +122,14 @@
   abstract = {Blockchain technology is having an increasingly profound impact on the business landscape. Blockchain—a means for storing information and transactions in secure, decentralized manner—has many potential applications for marketing. However, marketing research and practice are still tentative about the use of blockchain and are yet to fully understand it and embrace it. The goal of this editorial is to advance in this direction and offer a path toward incorporating blockchain technology into our scholarly marketing thinking. We review the basic terminology and principles of the blockchain process, provide a comprehensive overview of the potential impact of blockchain on several core marketing areas and propose research questions that can help advance both research and practice as this technology develops. This editorial is accompanied by five research notes written by leading marketing scholars, which explore applications of blockchain to the following marketing topics: Advertising (Joo et al., 2022), Branding (Colicev, 2022), Creative Industries (Malik et al., 2022), Pricing (Zhang, 2022), and Privacy (Marthews & Tucker, 2022).},
   journal  = {International Journal of Research in Marketing},
   year     = {2023},
+}
+
+@Article{taulli2022create,
+  author    = {Taulli, Tom and others},
+  title     = {How to Create a Web3 Startup},
+  journal   = {Springer Books},
+  publisher = {Springer},
+  year      = {2022},
 }
 
 @Comment{jabref-meta: databaseType:biblatex;}
