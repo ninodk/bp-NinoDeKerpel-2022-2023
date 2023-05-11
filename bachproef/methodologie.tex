@@ -10,6 +10,175 @@
 %% op deze manier te werk gegaan bent. Je moet kunnen aantonen dat je de best
 %% mogelijke manier toegepast hebt om een antwoord te vinden op de
 %% onderzoeksvraag.
+\paragraph{}
+Er wordt een technische handleiding gemaakt in de vorm van een gedecentraliseerde applicatie (dApp) waar de facetten van Web3 marketing voor merken wordt aangetoond.
+\section{De Web3 Technologie Stack}
+\label{sec:web3-tech-stack}
+Met een tech stack bedoelen we de hulpmiddelen die we gaan gebruiken voor het ontwikkelen van de applicatie. Dit zijn bibliotheken met beschikbare raamwerken, databanken, webdiensten, etc. In deze handleiding maken we gebruik van:
+\begin{itemize}
+    \item MongoDb
+    \begin{itemize}
+        \item Een document-georiënteerde NoSQL-database
+    \end{itemize}
+    \item Express
+    \begin{itemize}
+        \item Dit is een Node.js web framework dat helpt bij activiteiten die zich afspelen op de server. Onder andere het omleiden van URLs en het versturen als ontvangen van HTTP verzoeken en antwoorden.
+    \end{itemize}
+    \item React
+    \begin{itemize}
+        \item Hiermee kun je dynamische front-end interfaces maken met behulp van JavaScript.
+    \end{itemize}
+    \item Node
+    \begin{itemize}
+        \item Dit is een JavaScript webserver om de applicaties te draaien.
+    \end{itemize}
+\end{itemize}
+\autocite{Taulli2022}
+Deze technologische stack wordt ook wel de MERN (\textbf{M}ongoDb, \textbf{E}xpress, \textbf{R}eact, \textbf{N}ode) stack genoemd, waarmee je zeer complexe web applicaties kan ontwikkelen, die door welbekende bedrijven zoals UberEats, Instagram en Walmart wordt gebruikt. Deze stapel van technologieën is steeds aan het evolueren en daarom heersen er risico's bij het gebruik ervan. De eerste stap is het kijken naar het type blockchain waarop de applicatie moet draaien. Eens dit geweten is kan men kijken naar de tools die uw doelstellingen kunnen verwezenlijken. 
+\\
+\\
+Uit een interview met Jennifer Hinkel, directeur van The Data Economics Company, schreef \textcite{Taulli2022} dat specifieke projecten nood hebben aan specifieke tools of programmeertalen, maar dit niet het eerste is waar je moet aan denken. Hinkel moedigt aan om de principes van architectuur en encryptie protocollen binnen gedistribueerde systemen beter te gaan begrijpen. Ontwikkelaars die zich bezig houden met de front-end van een applicatie of grafische ontwerpers moeten kennis vergaren door te visualiseren van wat er zich in de achtergrond afspeelt, om zo een beeld te kunnen scheppen aan de gebruiker van de toegevoegde waarde van een gedistribueerd systeem. Ze vind het belangrijk om hierin tijd te investeren en het in de vingers krijgen van het gedistribueerd architectuur-model. Als we dit vergelijken met Web2 platformen en toepassingen, kan dit in vele gevallen een volledige verandering zijn. Afhankelijk van wat men wilt bouwen, zal je op verschillende niveaus van de technologie stack moeten vertrouwen. Daarom is het belangrijk om jezelf af te vragen wat je precies wilt maken. Probeer je een applicatie, platform of een tool voor infrastructuur te ontwikkelen? Op basis daarvan maak je keuzes waarop je gaat bouwen en met wat het compatibel moet zijn.
+\\
+\\
+De verschillende onderdelen van de Web3 technologie stack zijn onderverdeeld in lagen. 
+\subsection{Layer 1}
+\label{sec:layer-1}
+Layer 1 of de eerste laag is de fundering van de onderliggende blockchain. Dit is wat de technologie doet werken, en wat Bitcoin, Ethereum en altcoins mogelijk maakt. 
+\\
+\\
+Layer 1 is een low-level technologie, wat wilt zeggen dat het een technologie is die zich heel dicht bij de hardware en netwerkinfrastructuur bevindt en verbindingen opzet. Het vergemakkelijkt transacties en het opzetten en het uitvoeren van Smart Contracts. Layer 1 is ook de woonplaats van de consensus algoritmen Proof-of-Work (PoW), Proof-of-Stake (PoS) en Proof-of-Reputable, die we al eerder in deze studie hebben besproken. Naast ten huize consensus vindt ook de encryptie en de Ethereum Virtual Machine (EVM) plaats.
+\\
+\\
+Voor het bouwen van een infrastructuur-tool, het opzetten van uw eigen tokens of cryptovaluta's, moet er in Layer 1 gewerkt worden. Wenst u enkel een applicatie te ontwikkelen, dan is het begrijpen van de basisprincipes van deze technologie voldoende.
+\\
+\autocite{Taulli2022}
 
-\lipsum[21-25]
+\subsection{Layer 2}
+\label{sec:layer-2}
+Layer 2 of de tweede laag van de technologie zorgt voor het bieden van steun en oplossingen aan de prestaties en efficiëntie van onderliggende Layer 1-protocollen. Alsook deze laag is eerder bedoeld voor start-ups, bedrijven, ontwikkelaars, personen, etc. die zich bezig houden met het ontwikkelen van toepassingen voor infrastructuur. 
+\\
+\\
+Layer 2 in Web3 is net zoals in de beginfase van Web1 enorm gegroeid en geëvolueerd om steeds een betrouwbare en stabiele technologische infrastructuur te bieden waar toepassingen voor bedrijven en consumenten op konden draaien. Enkele innovaties die Layer 2 heeft ondergaan om het netwerk te verbeteren zijn Proof-of-Stake (PoS), Sharding en de blokgrootte.
+\\
+\\
+Het consensus protocol Proof-of-Stake (PoS) werkt veel sneller en is meer milieubewust in vergelijking met het oorspronkelijke protocol Proof-of-Work (PoW), waar enorme rekenkracht nodig was om een cryptografische puzzel op te lossen. Sharding was een manier om schaalbaarheid te vergroten door transacties in verschillende stukken of shards uit te voeren in plaats van een sequentieel mechanisme. De innovatie nam de noodzaak voor het bijhouden van een volledige kopie van de blockchain weg bij de nodes of computers in het netwerk. De grootte van een blok bepaald het aantal transacties die hierin verwerkt kunnen worden. SegWit is een voorbeeld van een systeem die draait binnen Layer 2 van Bitcoin, die geen digitale handtekening gegevens meer gaat bijhouden, wat voor meer ruimte binnen de blok zorgt. Hoe groter de blok, hoe meer transacties.
+\\
+\\
+\autocite{Taulli2022}
+
+\subsubsection{De wet van macht}
+\label{sec:de-wet-van-macht}
+Verbeteringen doorvoeren verloopt niet zonder risico's en kan voor onenigheid binnen een gemeenschap van gebruikers zorgen als het gaat over platformen binnen Layer 2. Dit kan leiden tot het creëren van 'Hard Forks'. Dit betekent een permanente aftakking in een blockchain protocol die een nieuwe blockchain vormt. Die nieuwe blockchain is niet compatibel met de originele omdat onderliggende regels van de blockchain veranderen die niet wederom compatibel zijn. 
+\\
+\\ 
+Layer 2 biedt veel mogelijkheden tot verbetering, wat een uitdaging vormt voor ondernemers. Een platform loopt het risico verwaarloosd te worden of te verouderen wat voor meer prikkels bij investeringen. De kern infrastructuur ondergaat de wet van de macht, een concept uit de statistiek waarbij een verandering in een grootheid leidt tot ee grotere verandering in een andere grootheid. Een simpel voorbeeld is wanneer men de lengte van een zijde van een vierkant gaat verdubbelen, de grootte van een vierkant viervoudig wordt vergroot. Dit simpel voorbeeld is kenbaar in de context van technologie, kijk maar naar wat er gebeurd is met besturingssystemen zoals Android, iOS of Windows. Er duikt één op, en die domineert.
+\\
+\\
+De wet van de macht zal alsook invloed hebben op blockchain platformen waar er onvoldoende middelen zijn om platformen te blijven ontwikkelen. De dag van vandaag zijn er nog geen bedrijven zoals Apple, Google of Microsoft in het Web3-ecosysteem, maar de vraag is hoelang dit nog zal duren. 
+\autocite{Taulli2022}
+
+\subsubsection{Herhaalt geschiedenis zich?}
+\label{sec:herhaalt-geschiedenis-zich}
+Het vergoten van schaalbaarheid zorgt voor financiële prikkers bij bedrijven binnen Layer 2. Dit betreft het betalen van derde partijen die applicaties en oplossingen ontwikkelen op hun platformen, waarbij vele ondernemers snel geld beginnen ruiken. Microsoft rook hetzelfde toen ze met hun besturingssysteem voor mobiele telefoons op de markt kwamen. Echter verdween deze geur toen de dominantie spelers van Google en Apple zich in deze categorie ging mengen. Daarom is het belangrijk om uzelf af te vragen of dit de juiste aanpak is op lange termijn.
+\\
+\\
+Als we opnieuw de geschiedenisboeken induiken, en kijken naar hoe het bij Web1 is verlopen, dan werd er enorm veel geïnvesteerd in de telecominfrastructuur van het internet. Een te grote zeepbel van middelen die het begaf en leidde tot onaanzienlijke faillissementen. Dit kan ongetwijfeld opnieuw gebeuren in de Layer 2 sector. Ten tijde van Web1 waren niet de spelers van infrastructuur de grote winnaars, maar het team van de applicaties, zoals Amazon.
+\\
+\\
+Dit ter zijde, is er nog veel werk aan de winkel op vlak van infrastructuur binnen Web3.
+De snelheid naar de vraag voor het schalen van transacties is een consistente uitdaging voor het Web3-ecosysteem. De succes van de industrie en de snelheid waarmee toepassingen groeien vraagt een steeds betrouwbare en een meer dynamische infrastructuur. De programmeerbaarheid van een blockchain is één van de belangrijkste voordelen. Maar talen voor het schrijven van Smart Contracts kunnen ongewilde achterpoortjes blootstellen die de samenwerking en veiligheid van diensten en activa van gebruikers zoals NFTs belemmeren.
+Een blik uit het oogpunt van Andressen Horowitz, geschreven in \textcite{Taulli2022}.
+
+\subsubsection{Het blockchain trilemma}
+\label{sec:blockchain-trilemma}
+Om verwarring tussen Layer 2 en Layer 1 tegen te gaan besproken we de blockchain trilemma. Het trilemma weegt veiligheid, decentralisatie en schaalbaarheid tussen elkaar af. 
+\\
+\\
+Veiligheid is een probleem dat zich bij elke technologie voordoet, maar bij blockchain is dit iets ernstiger omdat het vaak steunt op het gebruik van financiële middelen.
+\\
+\\
+Decentralisatie is één van de belangrijkste steunpilaren van blockchain wat eenvoudige en anonieme peer-to-peer (P2P) transacties mogelijk maakt. 
+\\
+\\
+De schaalbaarheid van het netwerk is een consistente uitdaging dat cruciaal is voor een systeem als Web3 die op globaal niveau aan het uitbreiden is. Problemen zoals overbelasting en netwerkkosten werken de prestaties ervan tegen waardoor het invoeren van Web3-technologieën minder gebeurd.
+\\
+\\
+De Ethereum blockchain heeft twee onderdelen van het trilemma goed aangepakt, maar opnieuw is schaalbaarheid het grootste probleem.
+\autocite{Taulli2022}
+
+\subsubsection{De essentie van Layer 2}
+\label{sec:de-essentie-van-layer-2}
+Layer 2 gaat over de toepassingen die op het Web3 platform heersen. Toepassingen die bedoeld zijn om technologieën te ontwerpen die helpen bij het probleem van schalen aan te pakken, maar dan zonder de veiligheid en decentralisatie ervan op te offeren. Het gaat over manieren vinden om de snelheid en doorvoer van transacties te verhogen. De doorvoer van transacties duidt op het aantal transacties per seconde. Hedendaags zijn heel veel start-ups naar oplossingen opzoek en vinden grote investeringen plaats.
+\\
+\\
+\autocite{Taulli2022}
+Hieronder bespreken we een paar start-ups die hierin actief zijn.
+\subsubsection{IoTeX}
+\subsubsection{Mina Ecosystem}
+\subsubsection{Mysten Labs}
+\subsubsection{Matter Labs}
+\subsubsection{Optimism}
+\subsubsection{Offchain Labs}
+
+\subsection{Layer 3}
+\label{sec:layer-3}
+De applicatielaag of Layer 3 is waar de ontwikkeling plaatsvindt van gedecentraliseerde applicaties (dApps) en de protocollen die hun draaiend houden. Een groot deel van de ontwikkeling gaat naar NFTs, games en gedecentraliseerde financiën (DeFi). Maar deze dApps kunnen eender wat zijn.
+\\
+\\
+De twee belangrijkste onderdelen van Layer 3 zijn de applicaties waarmee de gebruiker in contact komt en de uitvoering ervan. De uitvoering van deze applicaties omvat het beheer van de regels en voorwaarden die door Smart Contracts zijn opgesteld. De acties tussen de applicatie en de uitvoering, ook wel de onderliggende code, wordt dus steeds afgestemd.
+\autocite{Taulli2022}
+
+\subsection{Web3 Frameworks en Libraries }
+\label{sec:web3-frameworks-libraries}
+Een "library" is verschillend van een "framework". Beide termen omvatten het beschikken over een basis aan reeds bestaande code, die vaak gebruikte functies voor onder andere andere authenticatie, user-interface of beveiliging beschikken. Het grootste deel zijn geschreven in JavaScript of TypeScript. Het voordeel of het makkelijke er aan is dat het ontwikkelen van projecten kan versnellen. Echter biedt een "library" of bibliotheek meer controle over de manier van werken tijdens het schrijven van het programma. Terwijl een "framework" of een raamwerk minder flexibel is en zijn eigen manier van werken al reeds gestroomlijnd heeft. Het enige wat men kan doen is overnemen en accepteren hoe het werkt, en dit implementeren. Dit valt te vergelijken met het gebruiken van een API of Application Programming Interface.
+\autocite{Taulli2022}
+\\
+\\
+Hieronder bespreken we de bibliotheken en raamwerken die ter beschikking zijn voor Web3.
+\subsubsection{Web3.js Library}
+\label{sec:web3-js-library}
+Web3.js biedt een reeks van functies voor transacties en componenten op een blockchain netwerk, voor nodes of computers die deelnemen aan het Ethereum blockchain netwerk. Het gebruiken van het JSON RPC-mechanisme dat dient voor de overdacht van gegevens wordt hierdoor makkelijker, met behulp van JavaScript-code. De bibliotheek werkt probleemloos samen met webapplicaties op basis van Node.js en desktop programma's op basis van Electron. 
+\\
+\\
+Het gebruik van deze bibliotheek gaat hand in hand met de Metamask browserextensie, die een digitale portemonnee aanbiedt, die standaard in verbinding staat met het Ethereum blockchain netwerk.
+\autocite{Taulli2022}
+
+\subsubsection{Ethers.js Library}
+\label{sec:ethers-js-library}
+Deze bibliotheek gebruikt JavaScript en TypeScript die de vier voornaamste modules biedt voor het verkrijgen van interactie met het Ethereum blockchain netwerk. 
+\\
+\\
+De module \textit{ethers.provide} zorgt voor transacties; \\
+De module \textit{ethers.contract} helpt bij het implementeren en beheren van Smart Contracts; \\
+De module \textit{ethers.utils} zorgt voor het opmaken en verwerken van gegevens door dApps; \\
+De module \textit{ethers.wallet} zorgt voor het opzetten van verbindingen met Ethereum-adressen; \\
+\autocite{Taulli2022}
+
+\subsubsection{oo7.js Library}
+\label{sec:oo7-js-library}
+Een bibliotheek vernoemd naar James Bond staat in voor het gebruik van responsieve expressies of verbanden, wat het mogelijk maakt om te begrijpen wanneer waarden in een Smart Contract (voor Ethereum) worden getriggered. 
+\autocite{Taulli2022}
+
+\subsubsection{Truffle Framework}
+\label{sec:truffle-framework}
+Een uitgebreid raamwerk gemaakt door Consensys in 2017 dat gebruiksvriendelijke tools biedt voor het maken, debuggen en implementeren van Smart Contracts voor het Ethereum blockchain netwerk. Het kan zich ook integreren met populaire webframeworks zoals React, Angular en Vue. Het kan netwerkartefacten gaan beheren en bevat ook Ganache, een rijke collectie van grafische user-interface (GUI) componenten. De code wordt geschreven in Solidity of JavaScript.
+\\
+\\
+\autocite{Taulli2022}
+
+\subsubsection{Hardhat Framework}
+\label{sec:hardhat-framework}
+Het raamwerk van Hardhat laat u toe om met weinig werk een marktplaats op te zetten. Het neemt alle complexe kwesties voor het beheren van digitale goederen op zich, en bevat sterke debugmogelijkheden voor Solidity dat aanvult wordt door een rijk ecosysteem van plugins. Het ondersteunt ook enkele bekende webframeworks zoals Django en Ruby on Rails.
+\autocite{Taulli2022}
+
+\subsubsection{OpenZeppelin SDK Framework}
+\label{sec:opennzeppelin-sdk-framework}
+Het raamwerk gelanceerd in 2018 is gebouwd op basis van de programmeertaal Python en biedt componenten voor NFTs en andere tokens. Een groot voordeel van OpenZeppelin SDK is dat het beschikt over sterke ingebouwde beveiligingsfuncties en het een eigen ontwikkelomgeving bevat, met name Jesta. Het introduceert ook een mogelijkheid om bestaande Smart Contracts te upgraden.
+\autocite{Taulli2022}
+
+\subsubsection{Brownie Framework}
+\label{sec:brownie-framework}
+Op basis van de programmeertaal Python biedt het raamwerk de mogelijkheid Smart Contracts te creëren op het Ethereum blockchain netwerk. Het ontwikkelen ervan kan gebeuren in Solidity of Vyper. Brownie maakt gebruik van de web3.py bibliotheek en heeft zich bewezen te werken binnen intensieve omgevingen.
+\autocite{Taulli2022}
+
 
