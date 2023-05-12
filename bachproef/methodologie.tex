@@ -257,6 +257,53 @@ Volg volgende stappen om van start te gaan:
 \end{enumerate}
 Let op: Bewaar je wachtwoord en seed phrase op een veilige plek en deel deze informatie nooit met iemand anders.
 
+\section{Creëren van uw gedecentraliseerde applicatie (dApp)}
+\label{sec:opzetten-dapp}
+\subsection{Opzetten van het project}
+\label{sec:opzetten-project}
+Als eerste gaan we een commando uitvoeren voor het opzetten van een React applicatie dat samenwerkt met Next.js. 
+\\
+\\
+Kies een geschikte locatie op je computer, open uw terminal en voer het volgende commando uit:
+\begin{lstlisting}
+    npx create-next-app <naam-project>
+\end{lstlisting}
+
+\subsection{Installeren van de nodige afhankelijkheden (dependencies)}
+\label{sec:installeren-dependencies}
+We hebben nood aan enkele afhankelijkheden om van start te kunnen gaan met onze gedecentraliseerde applicatie.
+\\
+\\
+Volg volgende stappen:
+\begin{enumerate}
+    \item Verander van map met het commando \textbf{\lstinline{cd}} \textit{<naam-project>} in te geven in de terminal.
+    \item Installeer volgende dependencies met het commando
+\end{enumerate}
+\begin{lstlisting}
+npm install ethers hardhat @nomiclabs/hardhat-waffle \
+ethereum-waffle chai @nomiclabs/hardhat-ethers \
+web3modal @openzeppelin/contracts ipfs-http-client@50.1.2 \
+axios
+\end{lstlisting}
+\subsection{Configureren van de lokale Hardhat Smart Contract omgeving}
+\label{sec:hardhat-configueren}
+Voor het initialiseren van een nieuwe Hardhat ontwikkelomgeving volgen we volgende stappen:
+\begin{enumerate}
+    \item Navigeer naar de root van uw project en op de terminal
+    \item Voer volgende commando uit: \lstinline{npx hardhat}
+    \item Volgende  uitvoer verwacht u te krijgen: 
+        \begin{lstlisting}
+? What do you want to do? 
+> Create a JavaScript project
+> Create a TypeScript project
+> Create an emptry hardhat.config.js
+? Hardhat project root: <Choose default path>
+        \end{lstlisting}
+        \item Kies voor de eerste optie: \lstinline{> Create a JavaScript project}
+\end{enumerate}
+Eens de installatie voltooid is, merk je op dat er bestanden zijn toegevoegd aan het project. Volgende projectstructuur zou u moeten hebben:
+
+\label{sec:opzetten-project}
 \section{Stijlen van de applicatie}
 \label{sec:stijlen-van-de-applicatie}
 
