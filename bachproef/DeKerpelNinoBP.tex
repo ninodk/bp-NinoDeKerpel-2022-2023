@@ -45,7 +45,19 @@
     showtabs =false,
     texcl=false,
 }
-
+\lstnewenvironment{solidity}[1][]{
+  \lstset{
+    language=Solidity,
+    basicstyle=\ttfamily,
+    keywordstyle=\bfseries,
+    commentstyle=\itshape,
+    stringstyle=\itshape,
+    showstringspaces=false,
+    breaklines=true,
+    frame=single,
+    #1
+  }
+}{}
 % Other packages not already included can be imported here
 
 %%---------- Document metadata -------------------------------------------------
