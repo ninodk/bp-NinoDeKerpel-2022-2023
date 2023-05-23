@@ -154,4 +154,11 @@
   year    = {2022},
 }
 
+@Article{Zheng2023,
+  author = {Zheng, Jincheng and Lee, David Kuo Chuen},
+  date   = {2023-04-28},
+  title  = {Understanding the Evolution of the Internet: Web1.0 to Web3.0, Web3 and Web 3 plus},
+  url    = {https://ssrn.com/abstract=4431284},
+}
+
 @Comment{jabref-meta: databaseType:biblatex;}
