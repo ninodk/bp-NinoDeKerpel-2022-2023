@@ -134,7 +134,6 @@ Elke transactie op de blockchain bevat informatie zoals de publieke sleutel van 
 \paragraph{Hoe wordt een transactie geregistreerd op de blockchain?}
 \label{sec:registratie-transacties}
 Alles begint bij een transactie die wordt aangekondigd door een node in het Peer-to-Peer (P2P) netwerk. Deze transactie wordt ontvangen door nodes die aan de hand van een protocol een validatie gaan uitvoeren, om te controleren of deze transactie geldig is. Dit soort protocol noemen we een consensus protocol. De transactie wordt geldig verklaard als de nodes tot een consensus of besluit komen, over het toestel in kwestie, of die effectief de eigenaar is over de middelen die het wenst uit te geven. 
-\autocite{Ghiro2021} 
 \newline\\
 
 Vanaf dat een transactie geldig is verklaard:
@@ -144,39 +143,36 @@ Vanaf dat een transactie geldig is verklaard:
     \item Succes van deze transactie wordt rondgestuurd naar de gebruikers en overgebracht naar het apparaat of node binnen het netwerk.
 \end{enumerate}
 Verder in de studie praten we over validatie en veiligheid inzake het consensus protocol. Zie paragraaf \ref{sec:veiligheid-validatie}.
+\newline
 \autocite{Ghiro2021}
 
-\subsection{Public of Permissionless Ledger}
-\label{sec:public-permissionless-ledger}
-Een blockchain of grootboek dat publieke toegang heeft en waarbij dus geen toestemming vereist is beschikt over een openbare historiek van gegevens. Iedereen in de wereld kan de echtheid van het grootboek controleren en onderzoeken. Anonieme vreemden kunnen zonder uitdrukkelijke toegang te vragen tot het netwerk, deelnemen aan het proces voor het valideren van transacties. Op voorwaarde zich te houden aan een vooropgesteld protocol die de validatie afgehandeld. Dit mechanisme noemen we een consensus protocol. 
-\newline
-\autocite{Ghiro2021} 
+\subsection{Openbaar of Permissionless Ledger}
+\label{sec:openbaar-permissionless-ledger}
+Een blockchain of digitaal grootboek dat publieke toegang heeft en waarbij dus geen toestemming vereist is beschikt over een openbare historiek van gegevens. Iedereen in de wereld kan de echtheid van het grootboek controleren en onderzoeken. Anonieme vreemden kunnen zonder uitdrukkelijke toegang te vragen tot het netwerk, deelnemen aan het proces voor het valideren van transacties. Op voorwaarde zich te houden aan een vooropgesteld protocol die de validatie afgehandeld. Dit mechanisme noemen we een consensus protocol. 
 \newline\\
 Toegang verlenen tot een grootboek waarbij enige vorm van controle op gebruikers ontbreekt, geen nood is om verantwoordelijkheid af te leggen omdat ze anoniem zijn, zorgt voor problemen voor de veiligheid van het digitale grootboek. Daarom moet er een consensus protocol worden opgevolgd die strenge voorwaarden inzet waaraan men moet voldoen wanneer een nieuw blok van transacties wordt voorgesteld. Deze zijn streng opgesteld zodat de inspanning van diegene die het voorstelt eerlijker en sterker bewezen wordt. Enkel op die manier kan men zich opzetten tegen het gebrek aan vertrouwen en tegelijkertijd veiligheid garanderen. 
-\newline
-\autocite{Ghiro2021} 
 \newline\\
 Bitcoin en Ethereum zijn de meest bekende publieke blockhains die geen toestemming vereisen. Binnen het Bitcoin netwerk moet iemand die een nieuwe blok van transacties wenst te maken, een zogenaamde Proof-of-Work (PoW) leveren. Een mechanisme dat instaat voor de beveiliging van het grootboek tegen kwaadwillende gebruikers. Het werk dat ze moeten leveren is een oplossing zoeken voor een moeilijk cryptografisch probleem. Zolang het probleem niet opgelost geraakt, wordt er geen transactie geregistreerd. Het tast dus de prestaties aan van het onderliggende systeem. Op het Ethereum netwerk geldt het Proof-of-Stake mechanisme, die de nood aan computerkracht voor het valideren van transacties sterk vermindert. In plaats van een cryptografische puzzel op te lossen, worden gebruikers gevraagd cryptovaluta's ter beschikking te stellen als onderpand voor het mogen controleren van blokken van transacties. Dit wordt "staken" genoemd.
 \newline
 \autocite{Ghiro2021, Taulli2022} 
 \newline\\
-\subsection{Privé of blockchain waarbij toestemming nodig is}
-\label{sec:prive-toestemmingsvrij-blockchain}
-Private grootboeken zijn in opmars gekomen om de prestaties en beheer over de gebruikers te verbeteren. Deze worden gebruikt door grote bedrijven of banken als een gemeenschappelijk platform tussen bekende partners, waar bedrijfsinformatie met elkaar wordt gedeeld. Enkel geregistreerde entiteiten die toestemming hebben om gegevens naar de blockchain te schrijven kunnen van dit platform gebruik maken. Dit zorgt voor een gedeeld en wederzijds vertrouwen. \\
-\\
-De beveiliging steunt op klassieke authenticatie mechanismen tegenover wiskundige kracht zoals bij Proof-of-Work (PoW) die door een publiek grootboek wordt gebruikt. Blockchainbeheerders vervangen het model van vertrouwen, met name het consensus protocol dat veel middelen vraagt, door meer traditionele, efficiënte en snellere methodes.
+\subsection{Privé of Permissioned Ledger}
+\label{sec:prive-permissioned-legder}
+Privé grootboeken zijn in opmars gekomen om de prestaties en beheer over de gebruikers te verbeteren. Deze worden gebruikt door grote bedrijven of banken als een gemeenschappelijk platform tussen bekende partners, waar bedrijfsinformatie met elkaar wordt gedeeld. Enkel geregistreerde entiteiten die toestemming hebben om gegevens naar de blockchain te schrijven kunnen van dit platform gebruik maken. Dit zorgt voor een gedeeld en wederzijds vertrouwen. 
+\newline\\
+De beveiliging steunt op klassieke authenticatie mechanismen tegenover wiskundige kracht zoals bij Proof-of-Work (PoW) of het ter beschikking stellen van onderpand zoals bij Proof-of-Stake (Pos), die door een publiek grootboek wordt gebruikt. Beheerders van een blockchain vervangen het model van vertrouwen, met name het consensus protocol dat veel middelen vraagt, door meer traditionele, efficiënte en snellere methodes.
 
-\subsection{Toestemmingsloos vs. toestemming vereist }
-In het geval dat men kritische bedrijfsoperaties moet ondersteunen, waar er geen ruimte is voor lage transactiesnelheden of hoge kans op inefficiëntie, zijn toestemmingsloze grootboeken geen optie.
-\\
-\\
-Toestemmingsloze grootboeken of blockchains maken het mogelijk om de nood aan vertrouwde tussenpersonen zoals banken te elimeneren. Het validatieproces vindt steeds transparant in het openbaar plaats, zonder dat enige identiteit van de gebruiker wordt vrijgegegeven.
-\\
-\\
-Een blockchain zonder vereiste toestemming kan worden aanzien als iets dat vertrouwen opbouwd in een vertrouwensloos netwerk. Een netwerk met een open markt, beschermend van privacy, zonder nood aan vertrouwenspersonen.
-\space
+\subsection{Permissionless vs. Permissioned }
+In het geval dat men kritische bedrijfsoperaties moet ondersteunen, waar er geen ruimte is voor lage transactiesnelheden of hoge kans op inefficiëntie, zijn digitale grootboeken met publieke toegang geen optie.
+\newline\\
+Openbare digitale grootboeken of blockchains maken het mogelijk om de nood aan vertrouwde tussenpersonen zoals banken te elimineren. Het validatie proces vindt steeds transparant in het openbaar plaats, zonder dat enige identiteit van de gebruiker wordt vrijgegeven.
+\newline\\
+Een blockchain waar geen uitdrukkelijke toestemming nodig is kan worden aanzien als iets dat vertrouwen opbouwt in een vertrouwenloos netwerk. Een netwerk met een open markt, dat privacy beschermd, zonder nood aan vertrouwenspersonen.
 
-\subsection{Wat is een digitale portemonnee?}
+\section{Beheer van digitale valuta en goederen}
+\subsection{Wat is een Crypto Exchange?}
+\label{sec:wat-is-een-crypto-exchange}
+\subsection{Wat is een Wallet?}
 \label{sec:digitale portemonnee}
 Wanneer men cryptovaluta's en NFTs gaat aankopen houden we deze bij in een digitale portemonnee. Een eerste soort digitale portemonnee is een \textbf{Hot Wallet}, waar cryptovaluta's gemakkelijk worden opgeslaan op een crypto platform of exchange. Dit is niet zonder risico's als er een probleem zich voordoet. Als uw cryptovaluta's verloren gaat, dan is dit niet omkeerbaar, wat bij traditionele banken wel het geval is die stortingen dekt met een verzekering. Een \textbf{Cold Wallet} daarentegen is een fysiek apparaat, vergelijkbaar met een USB-stick, dat vrij veilig is omdat er weinig tot geen verbinding is met het internet. Het nadeel is dan wel dat het uitvoeren van transacties moeilijker is. Enkele bekende zijn CoolWallet Pro, Ledger, Safepal S1, en Trezor Model T met een prijs variatie van 50 tot 200 dollar.
 \newline
@@ -195,36 +191,11 @@ TODO
 \label{sec:veiligheid-validatie}
 \subsection{De nood aan een geschiedenis van transacties}
 \label{sec:nood-geschiedenis-transacties}
-Nodes die fungeren als validators hebben nood aan een geschiedenis om te bepalen wie en hoeveel middelen elke gebruiker verbruikt. Om nieuwe transacties te kunnen valideren is deze informatie onmisbaar. Het bijhouden van een geschiedenis is echter niet vanzelfsprekend en kan ingewikkeld worden in een gedistribueerd systeem. Een probleem dat zich kan voordoen is het zogenaamde probleem van dubbele uitbesteding. \autocite{Ghiro2021}
+Nodes die fungeren als validators hebben nood aan een geschiedenis om te bepalen wie en hoeveel middelen elke gebruiker verbruikt. Om nieuwe transacties te kunnen valideren is deze informatie onmisbaar. Het bijhouden van een geschiedenis is echter niet vanzelfsprekend en kan ingewikkeld worden in een gedistribueerd systeem. Een probleem dat zich kan voordoen is het zogenaamde probleem van dubbele uitbesteding. 
+\newline
+\autocite{Ghiro2021}
 
-\subsection{Probleem van een dubbele uitbesteding}
-\label{sec:probleem-dubbele-uitbesteding}
-We hebben in deze studie al gesproken over het soort netwerk waarop een Blockchain steunt, namelijk het Peer-to-Peer netwerk (P2P), dat rekent op zijn verbonden nodes of computers om het in stand en veilig te houden door te communiceren met elkaar. Deze communicatie kan echter vertragingen oplopen. In scenario's waar er bepaalde geldwaarden of digitale goederen worden overgedragen, mogen vertragingen geen invloed hebben op de juistheid van dit proces. Dit probleem wordt ook wel het gedistribueerd consensus probleen genoemd. Te vergelijken met een evenwaardig probleem waarbij een gedistribueerde server instaat voor het aanduiden van tijd om transacties te kunnen sorteren in een onbetwistbare chronologoische volgorde. \autocite{Ghiro2021}
-\\
-\\
-Hieronder een afbeelding dat een beeld geeft van hoe twee transacties die dezelfde hoeveelheid aan middelen uitgeven, in een verschillende volgorde kunnen uitgevoerd worden door verschillende validators, verspreid over het P2P netwerk.
-\begin{figure}[!]
-    \centering
-    \includegraphics[width=0.5\textwidth]{images/wat-is-blockchain/Double-Spending-Problem.png}
-    \caption{Dubbel uitgaven probleem}
-    \label{fig:dubbel-uitgaven-probleem}
-    \autocite{Ghiro2021}
-\end{figure}
-\\
-\\
-Wanneer er vertraging oploopt bij de communicatie in een blockchain, verwijst dit naar de tijd die nodig is om een nieuw aangemaakte transactie (of blok van transacties) uit te zenden en door heel het netwerk te verspreiden, zodat alle knooppunten op de hoogte zijn van deze informatie. Een vertraging kan voorkomen door verschillende factoren zoals een overbelast netwerk, de afstand tussen nodes en het aantal nodes die zich in het netwerk bevinden. Hoe meer nodes, hoe langer het duurt eer dat iedereen op de hoogte is. \autocite{Ghiro2021}
-\\
-\\
-Het gevolg van vertraging bij communicatie kan gevolgen hebben op de algemene prestaties en veiligheid van het blockchain netwerk. Hoe meer tijd er nodig is om informatie over een nieuwe blok of transactie door het netwerk te verspreiden, hoe langer het duurt om het blok of de transactie effectief te bevestigen en hoe hoger het risico op een dubbele uitgave. Het vermijden of minimaliseren van deze vertragingen is noodzakelijk om de efficiëntie en veilighoud tot stand te houden in het blockchain netwerk. 
-\autocite{Ghiro2021}
-\\
-\\
-\subsection{Oplossing voor een dubbele uitbesteding}
-\label{sec:oplossing-dubbele-uitbesteding}
-Op het moment dat het probleem zich voordoet, is het belangrijk dat validators overeenkomen in welke volgorde ze deze transacties gaan uitvoeren. Ze moeten bepalen welke van hen als eerste aan de beurt komt, geldig wordt verklaard, en welke als tweede komt die uiteindelijk geweigerd moet worden. 
-\autocite{Ghiro2021}
-\space
-\section{Is een historiek niet voldoende voor een correcte validatie?}
+\subsection{Is een historiek niet voldoende voor een correcte validatie?}
 \label{sec:historiek-niet-voldoende-validatie}
 Een gebruiker met slechte bedoelingen zou de inhoud van een blok kunnen wijzigen om een ongewenste transactie te verwerpen en zo het validatieproces te vervalsen. Om vervalsingen tegen te gaan moet een blockchain het volgende zijn:
 \begin{itemize}
@@ -311,8 +282,7 @@ Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie. \a
 
 \subsection{Consensus protocollen}
 \label{sec:consensus-protocollen}
-
-\subsection{Proof-of-Work (PoW)}
+\subsubsection{Proof-of-Work (PoW)}
 Wanneer een node een geldige willekeurige waarde of nonce vindt, kan deze node dit doorgeven aan alle andere nodes in het netwerk als een bewijs van werk of ook wel een Proof-of-Work (PoW) genoemd binnen de context van blockchain. Dit wilt zeggen dat een node een bewijs van inspanning toont voor het vinden van een andere node in het netwerk. Deze inspanning is in de vorm van rekenkracht en uiteindelijk energie die verbruikt wordt. 
 \autocite{Ghiro2021}
 \\
@@ -325,31 +295,7 @@ Het type van het Cryptografische Hash Functie (CHF) door het Bitcoin protocol is
 \autocite{Ghiro2021}
 \\
 \\
-\section{Het verschil in tijd voor het aanmaken van nieuwe blokken}
-\label{sec:verschil-tijd-aanmaken-nieuwe-blokken}
-De moeilijkheidsgraad van het Proof-of-Work mechanisme is afgestemd zodat het hele Peer-to-Peer (P2P) netwerk van miners gemiddeld om de 10 minuten een geldig blok maakt. Om een constant verschil in tijd of interval voor het aanmaken van nieuwe blokken te behouden (Bgi) moet de moeilijkheidsgraad van het Proof-of-Work (PoW) mechanisme worden afgestemd op de minimale rekenkracht. Deze rekenkracht is laatste jaren toegenomenen en heeft 166.658 miljoen Terahash per seconde (TH/s) bereikt.
-\\
-\\
-De waarde van Bgi of het verschil in tijd voor het aanmaken van nieuwe blokken, moet men zo hoog mogelijk proberen houden om te voorkomen dat twee blokken op hetzelfde moment worden aangemaakt. Twee blokken worden als gelijktijdig beschouwd als de tweede blok gegenereerd wordt binnen de gemiddelde tijd voor het bekendmaken van een blok, wat bij een Peer-to-Peer (P2P) netwerk gebasseerd is op transacties in de orde van de grootte van een seconde tot maximaal tientallen ligt. 
-
-\subsection{Waarom aanmaken van gelijktijdige blokken problematisch is}
-\label{sec:gelijktijdige-blokken-problematisch}
-Blockchain blokken die op hetzelfde moment worden aangemaakt zorgen ervoor dat nodes in het netwerk worden verdeeld in twee deelnemende partijen die de twee verschillende blokken zullen toevoegen aan de blockchain en zo twee takken vormen. Dit wordt een "fork" van de blockchain genoemd. Een fork in de blockchain wilt zeggen dat er een gebrek is aan een consensus protcol die overeenstemt over de volgorde van transacties. 
-\autocite{Ghiro2021}
-\\
-\\
-Geen overeenstemming betekent dat het systeem bloot ligt voor dubbele uitgaven aanvallen.
-\space
-\subsection{Mechanisme van de langste ketting regel}
-\label{sec:mechanisme-langste-ketting-regel}
-In het algemeen zijn forks tijdelijk en worden gewist eens een andere blok tevoorschijn komt, wat de ene tak langer maakt (van de fork) dan de andere. Dit beschrijft het mechanisme van de langste ketting regel. Dit mechanisme is ingeworteld in de blockchain technologie en is een verplichting in het ontwerp van systemen op basis van blockchain.
-\autocite{Ghiro2021}
-\\
-\\
-De regel van de langste ketting houdt ook in dat een "wees"-blok niet behoort tot de langste ketting, ongeldig wordt verklaard. Deze blokken worden \textit{stale blocks} genoemd. Transacties en beloningen worden dan ook op hun beurt ongeldig verklaard. Als miners merken dat ze zich op de kortste tak bevinden, veranderen ze onmiddelijk. Miners willen geen energie verspillen aan blokken die geen deel uitmaken van de langste tak. Dit verhoogd hun kansen om een eerlijkere beloning te krijgen met als resultaat dat de meerderheid van de miners op de langste tak zullen zitten.
-\autocite{Ghiro2021}
-\space
-\subsection{De veiligheid van Proof-of-Work (PoW)}
+\subsubsection{De veiligheid van Proof-of-Work (PoW)}
 \label{sec:veiligheid-pow}
 Het hashen van blokken en het maken van kettingen is de basis voor het maken van een onvervalbare blockchain. Aldus is het Proof-of-Work (PoW) mechanisme de sleutel naar een onveranderlijke blockchain. 
 \autocite{Ghiro2021}
@@ -466,7 +412,7 @@ De eerste twee die we bespreken zijn traditionele DB technologieën die we gaan 
     \end{itemize}
 \end{itemize}
 \\
-\\
+
 \textbf{Decentrale of gedistribueerde databanken} worden gezamenlijk onderhouden door een groep van beheerders. Voor de opkomst van blockchain was dit de enige manier om gedecentraliseerd een grootboek te delen. Er wordt gebruik gemaakt van redundante databank kopieën. Nodes in het netwerk zijn verantwoordelijk voor het kiezen en behouden van een consensus protocol met de bedoeling over een akkoord te komen op vlak van schrijfoperaties. In combinatie met het consensus protocol wordt een model afgedwongen voor het behouden van consistentie. 
 \autocite{Ghiro2021}
 \\
