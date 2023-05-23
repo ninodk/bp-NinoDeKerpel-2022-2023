@@ -83,22 +83,16 @@ TODO
 \subsection{Basis principes binnen een blockchain}
 \label{sec:fundamentele-aspecten-blockchain}
 We bespreken enkele belangrijke aspecten waarop een blockchain functioneert. 
-
-\subsubsection{Wat is een blockchain adres?}
-\label{sec:wat-is-een-blockchain-adres}
-TODO
-\subsubsection{Wat is een publieke en private sleutel?}
-\label{sec:wat-is-een-publieke-private-sleutel}
-TODO
 \subsubsection{Wat is een blok?}
 \label{sec:wat-is-een-blok}
-Het blockchain netwerk is zoals de term het zelf zegt, opgebouwd uit een ketting van blokken. Vergelijkbaar met een gelinkte lijst als datastructuur. Elke blok bevat data. Dit kan informatie zijn over een transactie van een aankoop betaald met een bepaalde digitale cryptovaluta, overdracht van een digitaal goed, etc. Wanneer een blok in het netwerk wordt aangemaakt, maakt het onderliggende systeem een zogenaamde "nonce" aan. Een getal van 32-bits dat gebruikt wordt voor het genereren van nog een nieuw getal, deze keer van 256-bits, bedoeld om op het hoofding van de blok te plakken. Dit maakt deel uit van de magie van de cryptografie om data op de blockchain uiterst te beveiligen.
+Het blockchain netwerk is zoals de term het zelf zegt, opgebouwd uit een ketting van blokken. Vergelijkbaar met een gelinkte lijst als datastructuur. Elke blok bevat data. Dit kan informatie zijn over een transactie van een aankoop betaald met een bepaalde digitale cryptovaluta, overdracht van een digitaal goed, of gewoonweg elke interactie die gebeurd met het netwerk. Wanneer een blok in het netwerk wordt aangemaakt, maakt het onderliggende systeem een zogenaamde "nonce" aan. Een getal van 32-bits dat gebruikt wordt voor het genereren van nog een nieuw getal, deze keer van 256-bits, bedoeld om op het hoofding van de blok te plakken. Dit maakt deel uit van de magie van de cryptografie om data op de blockchain uiterst te beveiligen.
 \autocite{Taulli2022}
+
 \subsubsection{Wat is een node?}
 \label{sec:wat-is-een-node}
 Als we spreken over een node in de context van blockchain technologie, dan is een node een computer of toestel dat verbonden is aan het blockchain netwerk. Nodes zijn van cruciaal belang voor de veiligheid en het gedecentraliseerde aspect van het blockchain netwerk. Ze zorgen ervoor dat het beheer van het netwerk niet bij één enkele individu of organisatie kan terecht komen. Bovendien krijgen nodes instemming bij het nemen van beslissingen. Dit kan gaan over verbeteringen of uitbreidingen van protocollen, wat een blockchain netwerk echt gedecentraliseerd en democratisch maakt. Het systeem blijft ook functioneren wanneer er een node zou wegvallen, wat het duurzaam maakt. 
 \newline\\
-Elke node of computer die aansluit aan het blockchain netwerk krijgt een kopie van het volledige digitale grootboek en kan zelf de betrouwbaarheid van elke transactie op het netwerk controleren. Nodes communiceren met elkaar om transacties en blokken te verspreiden over het hele netwerk, zodat alle nodes over de meest actuele versie van de blockchain beschikken. Dit soort netwerk noemen we een peer-to-peer netwerk (P2P), omdat deze computers (of nodes) zich als soort van collega's gaan gedragen. 
+Elke node of computer die aansluit aan het blockchain netwerk krijgt een kopie van het volledige digitale grootboek en kan zelf de betrouwbaarheid van elke transactie op het netwerk controleren. Nodes communiceren met elkaar om (nieuwe) transacties en blokken te verspreiden over het hele netwerk, zodat alle nodes over de meest actuele versie van de blockchain beschikt. Dit soort netwerk noemen we een peer-to-peer netwerk (P2P), omdat deze computers (of nodes) zich als soort van collega's gaan gedragen. 
 \newline\\
 \autocite{Ghiro2021, Taulli2022}
 
@@ -110,31 +104,24 @@ Er zijn verschillende types van nodes binnen een blockchain netwerk. Zo zijn er 
 
 \subsubsection{Wat is een miner?}
 \label{sec:wat-is-een-minder}
-Een miner is een node of computer die instaat voor het maken van nieuwe blokken in de ketting, op het netwerk. Het kopiëren van data op computers lijkt iets zeer eenvoudig. Echter maakt het ontwerp van blockchain dit (bijna) onmogelijk. Miners hanteren complexe algoritmen om wiskundige problemen op te lossen, om de "golden nonce" te bekomen. Dit wilt zeggen dat de cryptografische puzzel is opgelost en hun toegang geeft tot de correcte hashcode, die de transactie valideert, en hun digitale munten oplevert. Miners kunnen gebruik maken van onder andere Proof-of-Work (PoW) of Proof-of-Stake (Pos) mechanismen. 
+Een miner is een node of computer die instaat voor het maken van nieuwe blokken in de ketting, op het netwerk. Het kopiëren van data op computers lijkt iets zeer eenvoudig. Echter maakt het ontwerp van blockchain dit (bijna) onmogelijk. Miners hanteren complexe algoritmen om wiskundige problemen op te lossen, om de "golden nonce" te bekomen. Wanneer men dit bekomtt betekenthet dat de cryptografische puzzel is opgelost, wat hun toegang geeft tot de correcte hashcode, die de transactie valideert, en de minier iets oplevert. Miners kunnen gebruik maken van onder andere Proof-of-Work (PoW) of Proof-of-Stake (Pos) consensus mechanismen voor het minen van nieuwe blokken.
 \newline\\
-Hoe groter het netwerk wordt, hoe moeilijker het wordt om het probleem op te lossen. Aangezien de berekening moet rekening houden met alle blokken in het netwerk. Het is dus enorm moeilijk om een blockchain te kraken. De meerderheid van de nodes zouden akkoord moeten gaan om fraude te plegen en alle blokken te veranderen.
+Hoe groter het netwerk, hoe moeilijker het wordt om het probleem op te lossen. Aangezien de berekening met alle blokken in het netwerk rekening houdt, wat de blockchain moeilijk te kraken maakt. De meerderheid van de nodes zouden akkoord moeten gaan om fraude te plegen en alle blokken te veranderen om effectief data op de blockchain te gaan wijzigen
 \newline
 \autocite{Taulli2022}
 
 \subsubsection{Wat is een transactie?}
 \label{sec:wat-is-een-transactie}
-Een transactie in een blockchain komt overeen met elke vorm van interactie met het netwerk. Het publiceren van data op het netwerk, iets kopen of verkopen en iets te koop stellen zijn hiervan enkele voorbeelden. Elke transactie wordt uniek gekenmerkt aan de hand van een hashcode. 
+Een transactie in een blockchain komt overeen met elke vorm van interactie met het netwerk. Het publiceren van data op het netwerk, iets kopen of verkopen en iets te koop stellen zijn hiervan enkele voorbeelden. Elke transactie wordt gekenmerkt aan de hand van een unieke code, ook wel een hascode genoemd. 
 \newline\\
-Wanneer er een aan- of verkoop zich op het netwerk voordoet, vindt een overhandiging tussen twee partijen plaats dat te vergelijken is met een banktransactie. Elk van hen wordt geïdentificeerd door een uniek blockchain adres dat bestaat uit een reeks alfanumerieke tekens. Het verschil is dat de overhandiging hier gebeurd door een reeks van regels in de vorm van computer code, ook wel een Smart Contract genoemd. In een traditioneel gecentraliseerd systeem gebeurd deze overdracht door een centrale autoriteit, met name een bank. Afhankelijk van de transactie, kan de overdracht in de vorm zijn van digitale munten van een bepaalde cryptovaluta, een digitaal goed zoals een NFT, of een combinatie van de twee.
+Wanneer er iets op het netwerk wordt gekocht of verkocht, vindt een overhandiging tussen twee partijen plaats dat te vergelijken is met een banktransactie. Elk van hen wordt geïdentificeerd door een uniek blockchain adres dat bestaat uit een reeks alfanumerieke tekens. Het verschil is dat de overhandiging hier gebeurd door een reeks van regels in de vorm van computer code, ook wel een Smart Contract genoemd. In een traditioneel gecentraliseerd systeem gebeurd deze overdracht door een centrale autoriteit, met name een bank. Afhankelijk van de transactie, kan de overdracht in de vorm zijn van digitale munten van een bepaalde cryptovaluta, een digitaal goed zoals een Non-Fungible Token (NFT), of een combinatie van de twee.
 \newline\\
 Elke transactie op de blockchain bevat informatie zoals de publieke sleutel van de zender en de ontvanger, het bedrag van de overgedragen waarde en een digitale handtekening die de echtheid van de transactie controleert. Deze gegevens worden permanent opgeslagen op de blockchain en is toegankelijk voor iedereen met toegang tot het netwerk. \autocite{Ghiro2021} 
-
-\begin{figure}[h!]
-    \centering
-    \includegraphics[width=0.8\textwidth]{images/wat-is-blockchain/registratie-transactie.png}
-    \caption{Een visueel beeld van hoe een transactie verwerkt wordt alvorens het op de blockchain wordt opgeslagen \newline Source: \textcite{Ghiro2021}}
-    \label{fig:visueel-beeld-registratie-transactie}
-\end{figure}
 
 \paragraph{Hoe wordt een transactie geregistreerd op de blockchain?}
 \label{sec:registratie-transacties}
 Alles begint bij een transactie die wordt aangekondigd door een node in het Peer-to-Peer (P2P) netwerk. Deze transactie wordt ontvangen door nodes die aan de hand van een protocol een validatie gaan uitvoeren, om te controleren of deze transactie geldig is. Dit soort protocol noemen we een consensus protocol. De transactie wordt geldig verklaard als de nodes tot een consensus of besluit komen, over het toestel in kwestie, of die effectief de eigenaar is over de middelen die het wenst uit te geven. 
-\newline\\
+
 
 Vanaf dat een transactie geldig is verklaard:
 \begin{enumerate}
@@ -142,62 +129,59 @@ Vanaf dat een transactie geldig is verklaard:
     \item Na het succesvol groeperen, worden deze transacties omhult door een nieuwe blok en toegevoegd aan de blockchain. Door het toevoegen wordt het ook geregistreerd in het digitaal grootboek. 
     \item Succes van deze transactie wordt rondgestuurd naar de gebruikers en overgebracht naar het apparaat of node binnen het netwerk.
 \end{enumerate}
-Verder in de studie praten we over validatie en veiligheid inzake het consensus protocol. Zie paragraaf \ref{sec:veiligheid-validatie}.
+Verder in de studie praten we over validatie en veiligheid inzake consensus protocollen. Zie paragraaf \ref{sec:veiligheid-validatie}.
 \newline
 \autocite{Ghiro2021}
 
-\subsection{Openbaar of Permissionless Ledger}
-\label{sec:openbaar-permissionless-ledger}
-Een blockchain of digitaal grootboek dat publieke toegang heeft en waarbij dus geen toestemming vereist is beschikt over een openbare historiek van gegevens. Iedereen in de wereld kan de echtheid van het grootboek controleren en onderzoeken. Anonieme vreemden kunnen zonder uitdrukkelijke toegang te vragen tot het netwerk, deelnemen aan het proces voor het valideren van transacties. Op voorwaarde zich te houden aan een vooropgesteld protocol die de validatie afgehandeld. Dit mechanisme noemen we een consensus protocol. 
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/wat-is-blockchain/registratie-transactie.png}
+    \caption{Een visueel beeld van hoe een transactie verwerkt wordt alvorens het op de blockchain wordt opgeslagen \newline Source: \textcite{Ghiro2021}}
+    \label{fig:visueel-beeld-registratie-transactie}
+\end{figure}
+\subsubsection{Wat is een blockchain adres?}
+\label{sec:wat-is-een-blockchain-adres}
+TODO
+\subsubsection{Wat is een publieke en private sleutel?}
+\label{sec:wat-is-een-publieke-private-sleutel}
+TODO
+
+\subsection{Openbare en privé blockchains}
+\label{sec:openbare-prive-blockchains}
+\subsubsection{Openbare blockchains}
+\label{sec:openbare-blockchains}
+Een blockchain of digitaal grootboek dat publieke toegang heeft en waarbij dus geen toestemming vereist is beschikt over een openbare historiek van gegevens. Iedereen in de wereld kan de echtheid van het grootboek controleren en onderzoeken. Anonieme vreemden kunnen zonder uitdrukkelijke toegang te vragen tot het netwerk, deelnemen aan het proces voor het valideren van transacties. Op voorwaarde zich te houden aan een vooropgesteld protocol die de validatie afhandelt. Dit mechanisme noemen we een consensus protocol. 
 \newline\\
 Toegang verlenen tot een grootboek waarbij enige vorm van controle op gebruikers ontbreekt, geen nood is om verantwoordelijkheid af te leggen omdat ze anoniem zijn, zorgt voor problemen voor de veiligheid van het digitale grootboek. Daarom moet er een consensus protocol worden opgevolgd die strenge voorwaarden inzet waaraan men moet voldoen wanneer een nieuw blok van transacties wordt voorgesteld. Deze zijn streng opgesteld zodat de inspanning van diegene die het voorstelt eerlijker en sterker bewezen wordt. Enkel op die manier kan men zich opzetten tegen het gebrek aan vertrouwen en tegelijkertijd veiligheid garanderen. 
 \newline\\
-Bitcoin en Ethereum zijn de meest bekende publieke blockhains die geen toestemming vereisen. Binnen het Bitcoin netwerk moet iemand die een nieuwe blok van transacties wenst te maken, een zogenaamde Proof-of-Work (PoW) leveren. Een mechanisme dat instaat voor de beveiliging van het grootboek tegen kwaadwillende gebruikers. Het werk dat ze moeten leveren is een oplossing zoeken voor een moeilijk cryptografisch probleem. Zolang het probleem niet opgelost geraakt, wordt er geen transactie geregistreerd. Het tast dus de prestaties aan van het onderliggende systeem. Op het Ethereum netwerk geldt het Proof-of-Stake mechanisme, die de nood aan computerkracht voor het valideren van transacties sterk vermindert. In plaats van een cryptografische puzzel op te lossen, worden gebruikers gevraagd cryptovaluta's ter beschikking te stellen als onderpand voor het mogen controleren van blokken van transacties. Dit wordt "staken" genoemd.
+\textbf{Bitcoin} en \textbf{Ethereum} zijn de meest bekende publieke blockhains die geen toestemming vereisen. Binnen het \textbf{Bitcoin netwerk} moet iemand die een nieuwe blok van transacties wenst te maken, een zogenaamde \textbf{Proof-of-Work (PoW)} leveren. Een mechanisme dat instaat voor de beveiliging van het grootboek tegen kwaadwillende gebruikers. Het werk dat ze moeten leveren is een oplossing zoeken voor een moeilijk cryptografisch probleem. Zolang het probleem niet opgelost geraakt, wordt er geen transactie geregistreerd. Het tast dus de prestaties aan van het onderliggende systeem. Op het \textbf{Ethereum netwerk} geldt het \textbf{Proof-of-Stake (PoS)} mechanisme, die de nood aan computerkracht voor het valideren van transacties sterk vermindert. In plaats van een cryptografische puzzel op te lossen, worden gebruikers gevraagd cryptovaluta's ter beschikking te stellen als onderpand voor het aanmaken van een nieuwe blok van transacties. Dit wordt "staken" genoemd.
 \newline
 \autocite{Ghiro2021, Taulli2022} 
-\newline\\
-\subsection{Privé of Permissioned Ledger}
-\label{sec:prive-permissioned-legder}
-Privé grootboeken zijn in opmars gekomen om de prestaties en beheer over de gebruikers te verbeteren. Deze worden gebruikt door grote bedrijven of banken als een gemeenschappelijk platform tussen bekende partners, waar bedrijfsinformatie met elkaar wordt gedeeld. Enkel geregistreerde entiteiten die toestemming hebben om gegevens naar de blockchain te schrijven kunnen van dit platform gebruik maken. Dit zorgt voor een gedeeld en wederzijds vertrouwen. 
-\newline\\
-De beveiliging steunt op klassieke authenticatie mechanismen tegenover wiskundige kracht zoals bij Proof-of-Work (PoW) of het ter beschikking stellen van onderpand zoals bij Proof-of-Stake (Pos), die door een publiek grootboek wordt gebruikt. Beheerders van een blockchain vervangen het model van vertrouwen, met name het consensus protocol dat veel middelen vraagt, door meer traditionele, efficiënte en snellere methodes.
 
-\subsection{Permissionless vs. Permissioned }
-In het geval dat men kritische bedrijfsoperaties moet ondersteunen, waar er geen ruimte is voor lage transactiesnelheden of hoge kans op inefficiëntie, zijn digitale grootboeken met publieke toegang geen optie.
+\subsubsection{Privé blockchains}
+\label{sec:prive-bloockchains}
+Privé grootboeken zijn in opmars gekomen om de prestaties van het netwerk en beheer over de gebruikers te verbeteren. Deze worden gebruikt door grote bedrijven of banken als een gemeenschappelijk platform tussen bekende partners, waar bedrijfsinformatie met elkaar wordt gedeeld. Enkel geregistreerde entiteiten die toestemming hebben om gegevens naar de blockchain te schrijven kunnen van dit platform gebruik maken. Dit zorgt voor een gedeeld en wederzijds vertrouwen. 
 \newline\\
-Openbare digitale grootboeken of blockchains maken het mogelijk om de nood aan vertrouwde tussenpersonen zoals banken te elimineren. Het validatie proces vindt steeds transparant in het openbaar plaats, zonder dat enige identiteit van de gebruiker wordt vrijgegeven.
+De beveiliging steunt op \textbf{klassieke authenticatie mechanismen} tegenover wiskundige kracht zoals bij Proof-of-Work (PoW) en Proof-of-Stake (PoS), die door publieke blockchains wordt gebruikt. Beheerders van een blockchain vervangen het consensus model van vertrouwen door meer traditionele, efficiënte en snellere methodes.
+
+\subsubsection{Openbaar vs. privé blockchains}
+In het geval dat men kritische bedrijfsoperaties moet ondersteunen, waar er geen ruimte is voor lage transactiesnelheden of hoge kans op inefficiëntie, zijn publieke blockchais geen optie.
 \newline\\
-Een blockchain waar geen uitdrukkelijke toestemming nodig is kan worden aanzien als iets dat vertrouwen opbouwt in een vertrouwenloos netwerk. Een netwerk met een open markt, dat privacy beschermd, zonder nood aan vertrouwenspersonen.
+Openbare digitale grootboeken of publieke blockchains maken het mogelijk om de nood aan vertrouwde tussenpersonen zoals banken te elimineren. Het validatieproces vindt steeds transparant in het openbaar plaats, zonder dat enige identiteit van de gebruiker wordt vrijgegeven.
+\newline\\
+Een blockchain waar geen uitdrukkelijke toestemming nodig is kan worden aanzien als iets dat vertrouwen opbouwt in een vertrouwenloos netwerk. Een netwerk met een vrije markt, dat privacy beschermd is, zonder nood aan vertrouwenspersonen.
 
-\section{Beheer van digitale valuta en goederen}
-\subsection{Wat is een Crypto Exchange?}
-\label{sec:wat-is-een-crypto-exchange}
-\subsection{Wat is een Wallet?}
-\label{sec:digitale portemonnee}
-Wanneer men cryptovaluta's en NFTs gaat aankopen houden we deze bij in een digitale portemonnee. Een eerste soort digitale portemonnee is een \textbf{Hot Wallet}, waar cryptovaluta's gemakkelijk worden opgeslaan op een crypto platform of exchange. Dit is niet zonder risico's als er een probleem zich voordoet. Als uw cryptovaluta's verloren gaat, dan is dit niet omkeerbaar, wat bij traditionele banken wel het geval is die stortingen dekt met een verzekering. Een \textbf{Cold Wallet} daarentegen is een fysiek apparaat, vergelijkbaar met een USB-stick, dat vrij veilig is omdat er weinig tot geen verbinding is met het internet. Het nadeel is dan wel dat het uitvoeren van transacties moeilijker is. Enkele bekende zijn CoolWallet Pro, Ledger, Safepal S1, en Trezor Model T met een prijs variatie van 50 tot 200 dollar.
-\newline
-\autocite{Taulli2022}
-\section{Bitcoin}
-\label{sec:bitcoin}
-TODO
-\section{Ethereum}
-\label{sec:ethereum}
-TODO
-\subsection{Smart Contracts}
-\label{sec:smart-contracts}
-TODO
-
-\section{Veiligheid en validatie}
+\subsection{Veiligheid en validatie}
 \label{sec:veiligheid-validatie}
-\subsection{De nood aan een geschiedenis van transacties}
+\subsubsection{De nood aan een geschiedenis van transacties}
 \label{sec:nood-geschiedenis-transacties}
-Nodes die fungeren als validators hebben nood aan een geschiedenis om te bepalen wie en hoeveel middelen elke gebruiker verbruikt. Om nieuwe transacties te kunnen valideren is deze informatie onmisbaar. Het bijhouden van een geschiedenis is echter niet vanzelfsprekend en kan ingewikkeld worden in een gedistribueerd systeem. Een probleem dat zich kan voordoen is het zogenaamde probleem van dubbele uitbesteding. 
+Nodes of computers die transacties willen valideren hebben nood aan een geschiedenis of historiek om te bepalen wie en hoeveel middelen elke gebruiker verbruikt. Om nieuwe transacties te kunnen valideren is deze informatie onmisbaar. Het bijhouden van een geschiedenis is echter niet vanzelfsprekend en kan ingewikkeld worden in een gedistribueerd systeem.
 \newline
 \autocite{Ghiro2021}
 
-\subsection{Is een historiek niet voldoende voor een correcte validatie?}
-\label{sec:historiek-niet-voldoende-validatie}
-Een gebruiker met slechte bedoelingen zou de inhoud van een blok kunnen wijzigen om een ongewenste transactie te verwerpen en zo het validatieproces te vervalsen. Om vervalsingen tegen te gaan moet een blockchain het volgende zijn:
+\subsubsection{Is een historiek voldoende?}
+\label{sec:historiek-voldoende-validatie}
+Een gebruiker met slechte bedoelingen zou de inhoud van een blok kunnen wijzigen om een ongewenste transactie te verwerpen en zo het validatieproces te vervalsen. Om vervalsingen tegen te gaan moet een blockchain ontworpen zijn op basis van volgende kenmerken:
 \begin{itemize}
     \item Onvervalsbaar
     \begin{itemize}
@@ -206,146 +190,146 @@ Een gebruiker met slechte bedoelingen zou de inhoud van een blok kunnen wijzigen
     \end{itemize}
     \item Onveranderlijk
     \begin{itemize}
-        \item Een digitaal grootboek op basis van blockchain moet aanvallen met aanleiding tot manipulatie kunnen weerstaan.
+        \item Een digitaal grootboek op basis van blockchain moet aanvallen kunnen tegenhouden die de bedoeling hebben gegevens te manipuleren.
     \end{itemize}
 \end{itemize}
 
-De eigenschap van onvervalsbaarheid van een blockchain wordt bereikt door het integreren van Cryptografische Hash Functies (CHFs) in de datastructuur ervan. Dit wordt uitgelegd in paragraaf \ref{sec:blockchain-datastructuur}. 
+De eigenschap van onvervalsbaarheid van een blockchain wordt bereikt door het integreren van Cryptografische Hash Functies (CHFs) in de datastructuur. Dit wordt uitgelegd in paragraaf \ref{sec:blockchain-architectuur}.
+\newline
 \autocite{Ghiro2021}
-\space
 
-\section{Architectuur van een blockchain}
-\label{sec:blockchain-datastructuur}
-Het integreren van Cryptografische Hash Functies (CHFs) zijn noodzakelijk om blockchains onvervalsbaar te houden. Dit bekomt men door transacties te groeperen in blokken, die op hun beurt nog wat extra informatie bevatten. Hieronder een figuur om een beeld te schetsen. 
+\subsubsection{Probleem van een dubbele uitbesteding}
+\label{sec:probleem-dubbele-uitbesteding}
+We hebben in deze studie al gesproken over het soort netwerk waarop een Blockchain steunt, namelijk het Peer-to-Peer netwerk (P2P), dat rekent op zijn verbonden nodes of computers om het in stand en veilig te houden door te communiceren met elkaar. Deze communicatie kan echter vertragingen oplopen. In scenario's waar er bepaalde geldwaarden of digitale goederen worden overgedragen, mogen vertragingen geen invloed hebben op de juistheid van dit proces. Dit probleem wordt ook wel het gedistribueerd consensus probleen genoemd. Te vergelijken met een evenwaardig probleem waarbij een gedistribueerde server instaat voor het aanduiden van tijd om transacties te kunnen sorteren in een onbetwistbare chronologoische volgorde. \autocite{Ghiro2021}
+\newline\\
+Hieronder een afbeelding dat een beeld geeft van hoe twee transacties die dezelfde hoeveelheid aan middelen uitgeven, in een verschillende volgorde kunnen uitgevoerd worden door verschillende validators, verspreid over het P2P netwerk.
 \begin{figure}[h!]
     \centering
-    \includegraphics[width=0.5\textwidth]{images/wat-is-blockchain/Blockchain-datastructuur.png}
-    \caption{De structuur van een blockchain}
+    \includegraphics[width=0.8\textwidth]{images/wat-is-blockchain/Double-Spending-Problem.png}
+    \caption{Dubbel uitgaven probleem \newline Source: \textcite{Ghiro2021}}
+    \label{fig:dubbel-uitgaven-probleem}
+\end{figure}
+
+Wanneer er vertraging oploopt bij de communicatie in een blockchain, verwijst dit naar de tijd die nodig is om een nieuw aangemaakte transactie (of blok van transacties) uit te zenden en door heel het netwerk te verspreiden, zodat alle knooppunten op de hoogte zijn van deze informatie. Een vertraging kan voorkomen door verschillende factoren zoals een overbelast netwerk, de afstand tussen nodes en het aantal nodes die zich in het netwerk bevinden. Hoe meer nodes, hoe langer het duurt eer dat iedereen op de hoogte is. \autocite{Ghiro2021}
+\newline\\
+Het gevolg van vertraging bij communicatie kan gevolgen hebben op de algemene prestaties en veiligheid van het blockchain netwerk. Hoe meer tijd er nodig is om informatie over een nieuwe blok of transactie door het netwerk te verspreiden, hoe langer het duurt om het blok of de transactie effectief te bevestigen en hoe hoger het risico op een dubbele uitgave. Het vermijden of minimaliseren van deze vertragingen is noodzakelijk om de efficiëntie en veilighoud tot stand te houden in het blockchain netwerk. 
+\autocite{Ghiro2021}
+
+\subsubsection{Oplossing voor een dubbele uitbesteding}
+\label{sec:oplossing-dubbele-uitbesteding}
+Op het moment dat het probleem zich voordoet, is het belangrijk dat validators overeenkomen in welke volgorde ze deze transacties gaan uitvoeren. Ze moeten bepalen welke van hen als eerste aan de beurt komt, geldig wordt verklaard, en welke als tweede komt die uiteindelijk geweigerd moet worden.
+
+\subsection{Architectuur}
+\label{sec:blockchain-architectuur}
+Het integreren van Cryptografische Hash Functies (CHFs) zijn noodzakelijk om blockchains onvervalsbaar te houden. De eerste stap om dit te bereiken is het groeperen van transacties in blokken. Elke blok houdt nog extra informatie bij. Hieronder een figuur om een beeld te schetsen. 
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/wat-is-blockchain/Blockchain-datastructuur.png}
+    \caption{De structuur van een blockchain \newline Source: \textcite{Ghiro2021}}
     \label{fig:fig2_structure_blockchain}
-    \autocite{Ghiro2021}
 \end{figure}
 \autocite{Ghiro2021}
-\space
 
-\subsection{Wat is Hashen?}
+\subsubsection{Wat is Hashen?}
 \label{sec:wat-is-hashen}
 Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gegevens naar een code van een vooraf bepaalde en afgesproken grootte. Deze code noemen we een Hash(code). Een Hash is vergelijkbaar met een digitale vingerafdruk om toegang te verkrijgen tot die originele gegevens, en dient als een manier om de volledigheid en betrouwbaarheid van die gegevens te verifiëren. Je kan het vergelijken met een kluis waar (gevoelige) informatie in wordt opgeslagen, de hashcode die nodig is om deze te openen en toegang te krijgen tot die informatie.  
+\newline
 \autocite{Ghiro2021}
-\space
 
-\subsection{Het gebruik van Hashen in blockchain}
+\subsubsection{Het gebruik van Hashen in blockchain}
 \label{sec:hashen-in-blockchain}
-We nemen de cryptovaluta Bitcoin als voorbeeld om inzicht te krijgen in hoe zo een Cryptografische Hash Functie (CHF) tewerk gaat. \autocite{Ghiro2021}
+Er bestaan verschillende soorten hashfuncties. Binnen de context van blockchain wordt de \textit{One-Way Hashing} gebruikt. Die wiskundige functie neemt een invoer aan gegevens, genereert een hashcode, vergelijkbaar met een vingerafdruk, maar waar er geen terugweg is naar de originele data. Zolang de invoer van de gegevens hetzelfde blijven, produceert het steeds dezelfde hashcode. Één verschil, al is het maar een letter, genereert een volledig andere uitkomst. Deze soort hash kan gebruikt worden om te controleren of twee vingerafdrukken overeenkomen met elkaar maar kan niet gebruikt worden om de initiële invoer te achterhalen aan de hand van de gekregen uitvoer. Wat bij andere wiskundige functies wel mogelijk is, zoals bijvoorbeeld encryptie.
+\newline\\
+De hashcode als resultaat van een One-Way hashfunctie is heeft steeds dezelfde lengte. De lengte bepaald de veiligheid van het algoritme, en hoe groot de kans is om een "collision attack" te bekomen. Een cillision attack is waarbij twee verschillende invoer van gegevens dezelfde hashcode genereren. De populaire SHA-256 hashfunctie wordt gebruikt in blockchain technologie en verwijst naar de hashcode dat een lengte krijgt van 256-bits. De kans dat zo een collision attack dus voorkomt, is zeer klein.
+\newline\\
+Deze soort hashfunctie wordt ook gebruikt voor het bijhouden van wachtwoorden in een database. Indien een database gekraakt wordt, krijgt de kraker alleen maar toegang tot een reeks van wachtwoorden in de vorm van hashcodes, waar de originele waarde niet mogelijk is te verkrijgen.
+\newline
+\autocite{Hawthorne2019}
 
-In Bitcoin is een blok geldig als bij het hashen van de gegevens, de ervan geproduceerde hashwaarde (met vaste lengte) een vooraf bepaald aantal voorloopnullen bevat. Dit noemen we een Blok Hash. De Blok hash, uitgedrukt in een getal, moet lager zijn dan een bepaalde streefwaarde. Die streefwaarde kan steeds worden aangepast om de moeilijkheid te verhogen of verlagen voor het vinden van een geldige Blok Hash. 
-\autocite{Ghiro2021}
-\\
-\\
-Het vinden van een Blok Hash kan een moeilijke opdracht zijn door de willekeurige aard van Cryptografische Hash Functies of CHFs, en de keuze van de strategie van de node voor het aanmaken van nieuwe blokken. 
-\autocite{Ghiro2021}
-\space
-
-\section{Aanmaken van nieuwe blockchain blokken}
-\label{sec:aanmaken-nieuwe-blokken}
-Het aanmaken van nieuwe blokken verloopt als volgt:
-\begin{enumerate}
-    \item Een validator groepeert een aantal recente transacties tesamen, en kent een tijdstip toe.
-    \item In het nieuwe blok wordt de hash opgeslagen van het vorige blok
-    \item Een validator raadt een willekeurige waarde (of ook wel nonce genoemd)
-    \begin{enumerate}
-        \item De willekeurige waarde of nonce wordt opgenomen in het nieuwe blok
-        \item De hashfuntie neemt de gegevens van de transactie als invoer en geeft een uniek numeriek bericht terug als resultaat. Dit noemt men ook wel een message digest.
-        \item Het nieuwe "message digest" wordt een kandidaat om een blok hash te worden
-    \end{enumerate}
-    \item Een node wordt gedwongen steeds stap 3 opnieuw te proberen met zoveel mogelijk verschillende willekeurige waarden of nonces totdat het een geldige Blok Hash produceert.
-\end{enumerate}
-\\
-
-We verwijzen naar vorige blokken om tijdsafhankelijkheid af te dwingen tussen de aangemaakte blokken, en dus vormt een ketting van blokken, vandaar de term blockchain. 
-\\
-\\
-Als deze message digest kleiner is dan de vooropgelegde streefwaarde, dan wordt deze ongeldig verklaard. 
-\autocite{Ghiro2021}
-\space
-
-\subsection{Het mechanisme als een fraudebestendige technologie}
+\subsubsection{Het mechanisme als een fraudebestendige technologie}
 \label{sec:fraudebestendig-technologie}
-In blockchain wordt een message digest of unieke numerieke bericht gebruikt om de gegevens van de transactie veilig te houden en onvervalsbaar te maken. De hashfunctie gaat voor elke invoer van gegevens, dat van elke type kan zijn, in dit geval een transactie, een unieke message digest genereren. Dus voor elke verandering in de gegevens van de transactie wordt er een nieuwe message digest gegenereerd. Daarom fungeert die message digest als een digitale vingerafdruk voor de gegevens en kan het worden gebruikt om elke manipulatie of wijziging van de oorspronkelijke gegevens op te sporen. 
-\autocite{Ghiro2021}
-\\
-\\
-Elk blok in de blockchain bevat een reeks van transacties die door de hashfunctie gekenmerkt wordt door een unieke message digest, die wordt opgeslagen in de volgende blok. Elke blok is dus gekoppeld aan de vorige met behulp van die message digest en creëert dus een ketting van blokken. Deze koppeling van blokken creëert een onbreekbare keten waarbij elke verandering in een blok een verschil veroorzaakt in de hash ervan en dus als een domino-effect alle opeenvolgende blokken ongeldig verklaard. 
-\autocite{Ghiro2021}
-\\
-\\
+In blockchain wordt de hashcode, gegenereert door de SHA-256 hashfunctie, gebruikt om de gege veilig te houden en onvervalsbaar te maken. De hashfunctie gaat voor elke invoer van gegevens, dat van elke type kan zijn, in dit geval een transactie, een unieke hashcode genereren. Dus voor elke verandering in de gegevens van de transactie wordt er een nieuwe hashcode gegenereerd. Daarom fungeert die hashcode als een digitale vingerafdruk voor de gegevens en kan het worden gebruikt om elke manipulatie of wijziging van de oorspronkelijke gegevens op te sporen. 
+\newline\\
+Elk blok in de blockchain bevat een reeks van transacties die door de hashfunctie gekenmerkt wordt door een unieke hashcode, die wordt opgeslagen in de volgende blok. Elke blok is dus gekoppeld aan de vorige met behulp van die hashcode en creëert dus een ketting van blokken. \textit{Vandaar de term blockchain}. Deze koppeling van blokken creëert een onbreekbare keten waarbij elke verandering in een blok een verschil veroorzaakt in de hash ervan, en dus als een domino-effect alle opeenvolgende blokken ongeldig verklaard. 
+\newline\\
 Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie. \autocite{Ghiro2021}
 
 \subsection{Consensus protocollen}
 \label{sec:consensus-protocollen}
+In deze studie is al eerder sprake geweest van consensus protocollen. Deze soort protocollen staan in voor de veiligheid, beheerbaarheid en schaalbaarheid van een blockchain netwerk. Er bestaan verschillende consensus mechanismen voor het valideren van transacties en het belonen van diegene die de inspanning levert. We bespreken er enkele verder in detail.
 \subsubsection{Proof-of-Work (PoW)}
-Wanneer een node een geldige willekeurige waarde of nonce vindt, kan deze node dit doorgeven aan alle andere nodes in het netwerk als een bewijs van werk of ook wel een Proof-of-Work (PoW) genoemd binnen de context van blockchain. Dit wilt zeggen dat een node een bewijs van inspanning toont voor het vinden van een andere node in het netwerk. Deze inspanning is in de vorm van rekenkracht en uiteindelijk energie die verbruikt wordt. 
+\label{sec:proof-of-work}
+Het Proof-of-Work (PoW) mechanisme maakt een soort loterij voor het valideren van een blok van transacties. Het vinden van de nonce is het winnende lot voor miners \textcite{Ghiro2021}. Als bewijs van hun inspanning om de nonce te vinden, moet de node dit doorgeven aan alle andere nodes in het netwerk. Vandaar de term proof-of-work. Deze inspanning is in de vorm van rekenkracht en uiteindelijk energie die verbruikt wordt.
+\newline
 \autocite{Ghiro2021}
-\\
-\\
+\newline\\
 Het bitcoin protocol kan een beloning geven aan de node die de geldige nonce heeft ontdekt. Die beloning is het recht krijgen een transactie op te nemen dat bitcoins oplevert en doorgestuurd wordt naar de digitale portomonnee van de node die de geldige nonce heeft ontdekt. Beloningen motiveert nodes om deze moeilijke taak voor het ontdekken van geldige nonces. Nodes die voortdurend opzoek zijn naar geldige nonces worden "miners" genoemd. Ze minen of ontginnen dus naar geldige nonces. Miners vragen een inspanning te leveren voor het bouwen van een nieuw blok is een mechanisme dat belangrijk is om tijd tussen het aanmaken van nieuwe blokken te controleren. 
 \autocite{Ghiro2021}
-\\
-\\
+\newline\\
 Het type van het Cryptografische Hash Functie (CHF) door het Bitcoin protocol is double-SHA256. Dit betekent dat er een message digest, of een uniek tekstbericht geproduceert wordt van 256 bits. De moeilijkheidsgraad van Bitcoin vereist dat de eerste 77 bits nul moeten zijn. De kans dat een willekeurige nonce geldig is kan worden berekend als een functie van het vereiste aantal verloopnullen. De verzameling van alle mogelijke message digests dat de double-SHA256 functie kan genereren heeft een kardinaliteit van 256. Enkel diegene die het juist aantal voorloopnullen heeft zijn geldig. 
+\newline
 \autocite{Ghiro2021}
-\\
-\\
-\subsubsection{De veiligheid van Proof-of-Work (PoW)}
+
+\paragraph{De veiligheid van Proof-of-Work (PoW)}
 \label{sec:veiligheid-pow}
 Het hashen van blokken en het maken van kettingen is de basis voor het maken van een onvervalbare blockchain. Aldus is het Proof-of-Work (PoW) mechanisme de sleutel naar een onveranderlijke blockchain. 
+\newline
 \autocite{Ghiro2021}
-\\
-\\
+\newline\\
 Stel dat een kwaadwillende gebruiker een transactie verricht waarbij een hoog bedrag aan cryptovaluta wordt uitgegeven. De transactie wordt opgenomen in een bepaald blok. We geven deze ter voorbeeld de naam blok i. De gebruiker wenst vervolgens deze transactie ongedaan te maken. 
+\newline
 \autocite{Ghiro2021}
-\\
-\\
+\newline\\
 Een manier om dit aan te pakken kan zijn, de transactie uit de blok i te schrappen, maar dan wordt deze blok ongeldig gemaakt. Het mechanisme van "hash chaining", waarbij elke blok de hash van de vorige bevat, maken de opeenvolgende blokken ook ongeldig. De onvervalsbare eigenschap van een blockchain maakt deze soort aanvallen onmogelijk.
+\newline
 \autocite{Ghiro2021}
-\\
-\\
+\newline\\
 Een andere strategie zou zijn gebruik te maken van de regel van de langste ketting (Longest Chain Rule), waarbij een tweede en langere ketting van blokken wordt gegenereerd die start vanaf blok i - 1. Deze ketting vervangt de huidige die blok i bevat. Echter is deze aanval een ontmoedigende taak. Om het succesvol te laten lukken moet de kwaadwillende gebruiker het opnemen tegen alle andere miners in het netwerk, die op hun beurt rekenmiddelen blijven gebruiken om nieuwe blokken aan te maken en het blockchain netwerk uit te breiden. 
+\newline
 \autocite{Ghiro2021}
-\\
-\\
+\newline\\
 In het algemeen is de gemiddelde kans om als eerste een nieuwe blok aan te maken en toe te voegen een fractie van de rekenmiddelen van een gebruiker, en het maken van een nieuwe blok kan afzonderlijk worden gedaan. Voor elke nieuwe blok, gaan miners met elkaar gaan concurreren om op hetzelfde moment een geldige nonce te vinden, wanneer dus de hashnnaam van de laatste blok bekend is en uitgezonden wordt over het P2P netwerk. Daarom kan de wedstrijd voor het maken van de volgende blok als onafhankelijk worden beschouwd.
+\newline
 \autocite{Ghiro2021}
-\subsection{Meer rekenkracht vemogen, meer macht over het netwerk?}
-\label{sec:meer-rekenkracht-meer-macht}
-Sommige mensen geloven dat het hebben van meer rekenkracht vermogen ook meer controle geeft over het netwerk. Ook wel de **“50+1\%” aanval** genoemd. 
-\begin{figure}[h!]
-    \centering
-    \includegraphics[width=0.5\textwidth]{images/wat-is-blockchain/rekenkrachtvermogen-vs-macht.png}
-    \caption{Rekenkracht vermogen vs macht}
-    \label{fig:rekenkrachtvermogen-vs-macht}
-    \autocite{Ghiro2021}
-\end{figure}
-\\
-\\
-De figuur hierboven toont duidelijk aan dat dit niet voldoende is om een willekeurige blok in de geschiedenis van transacties te manipuleren.
-\\
-\\
-Het bestaan van een zeer machtige gebruiker kan echter wel leiden tot een systeem dat bevoordeeld wordt door die gebruiker en in de toekomst kan beslissen welke transacties geregistreerd of genegeerd worden. Maar de mogelijkheid tot verandering van de blokken op het diepste niveau blijft nog steeds niet mogelijk.
-\\
-\\
-Bitcoin gebruikt diepte als bevestiging en raadt gebruikers aan om transacties pas als definitief te beschouwen als het bevestigd is door 6 opeenvolgende blokken. Een getal dat garandeert dat ze bijna onaantastbaar zijn.
-\autocite{Ghiro2021}
-\space
 
-\section{Stroomverbruik}
+\subsubsection{Proof-of-Stake (PoS)}
+\label{sec:proof-of-stake}
+Het blockchain netwerk Ethereum nam de overstap van Proof-of-Work (PoW) naar Proof-of-Stake (PoS) en maakte dit duidelijk met de komst van Ethereum 2.0. Dit mechanisme zou veel sneller zijn en 99\% minder energie moeten verbruiken. Het bracht een verandering in de structuur van de blockchain en introduceerde "sharding" om de schaalbaarheid te vergroten. Transacties worden in verschillende stukken uitgevoerd of "shards" uitgevoerd in plaats van in sequentiële volgorde. Nodes of computers hoeven hierdoor geen volledige kopie meer bij te houden van de blockchain. Ethereum 2.0 vergroot de netwerkcapaciteit van 30 transacties per seconde naar maximaal 100 duizend per seconde. Verschillende andere projecten zoals Polygon of Arbitrum zijn steeds opzoek naar manieren om Ethereum te verbeteren in efficiëntie, prestaties en duurzaamheid.
+\newline\\
+Er is minder nood aan computerkracht om blokken van transacties te valideren op het netwerk. Een blok van transacties wordt goedgekeurd en toegevoegd aan de blockchain wanneer er een minimum aan validators het blok hebben gecontroleerd. Om een kans te maken als validator te werk te gaan wordt er gevraagd een hoeveelheid cryptovaluta als onderpand te geven. De bedoeling hiervan is om de inzet af te wegen met de insteek van "hoeveel zet je in het spel om gekozen te worden". De keuze wordt willekeurig gemaakt en er is geen strijd der computerkracht aan de gang voor het oplossen van wiskundige problemen. Hier spreekt men van een strijd der rijkste. Wie meer inzet, wordt meer bevoordeeld. Iemand die meer inzet, heeft er meer belang aan dat het netwerk goed en correct blijft werken. 
+\newline\\
+\autocite{Taulli2022, Ghiro2021}
+
+\subsection{Stroomverbruik}
 \label{sec:stroomverbruik}
 In paragraaf \ref{sec:veiligheid-validatie} wordt er aangetoond hoe de veiligheid van blockchain kan verhoogd worden door de Block Generation Interval (Bgi) uit te breiden. Uitbreiden van de Bgi kan onmiddelijk gebeuren door de moeilijkheidsgraad voor een blok te maken te verhogen. De cryptografische puzzel die opgelost moet worden voor het produceren van een geldige blok wordt moeilijker, vraagt dus meer tijd, en dus meer energie.
 \autocite{Ghiro2021}
-\\
-\\
+\newline\\
 De inspanning om de blockchain zo veilig mogelijk te maken en te houden zorgde ervoor dat in bitcoin het Proof-of-Work (PoW) mechanisme enorm veel energie vraagt. Het energie verbruik van het Bitcoin netwerk in 2018 werd geschat 2.55GW te zijn en zou in de toekomst stijgen naar 7.67GW. Dit is vergelijkbaar met de hoeveelheid energie die nodig is om Ierland te voorzien van stroom. 
+\newline
 \autocite{Ghiro2021}
-\space
+
+\section{Beheer van digitale valuta en goederen}
+\subsection{Wat is een Crypto Exchange?}
+\label{sec:wat-is-een-crypto-exchange}
+\subsection{Wat is een Wallet?}
+\label{sec:digitale portemonnee}
+Wanneer men cryptovaluta's en NFTs gaat aankopen houden we deze bij in een digitale portemonnee. Een eerste soort digitale portemonnee is een \textbf{Hot Wallet}, waar cryptovaluta's gemakkelijk worden opgeslaan op een crypto platform of exchange. Dit is niet zonder risico's als er een probleem zich voordoet. Als uw cryptovaluta's verloren gaan, dan is dit niet omkeerbaar, wat bij traditionele banken wel het geval is die stortingen dekt met een verzekering. Een \textbf{Cold Wallet} daarentegen is een fysiek apparaat, vergelijkbaar met een USB-stick, dat vrij veilig is omdat er weinig tot geen verbinding is met het internet. Het nadeel is dan wel dat het uitvoeren van transacties moeilijker is.
+\newline
+\autocite{Taulli2022}
+\section{Bitcoin}
+\label{sec:bitcoin}
+TODO
+\section{Ethereum}
+\label{sec:ethereum}
+TODO
+\section{Smart Contracts}
+\label{sec:smart-contracts}
+\subsection{IERC721 Contract}
+\label{sec:IERC721-contract}
+\subsection{ERC-20 Contract}
+\label{sec:ERC20-contract}
+TODO
 
 \section{Op weg naar een definitie van een blockchain}
 \label{sec:definitie-blockchain}
