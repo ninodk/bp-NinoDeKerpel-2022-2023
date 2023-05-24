@@ -161,4 +161,27 @@
   url    = {https://ssrn.com/abstract=4431284},
 }
 
+@Article{Hawthorne2019,
+  author       = {Hawthorne, Mel},
+  date         = {2019-10-16},
+  journaltitle = {Technipages},
+  title        = {One-Way Hash Function},
+  url          = {https://www.technipages.com/definition/one-way-hash-function/#:~:text=A one-way hash function,output hash is completely different.},
+}
+
+@Article{Nakamoto2008,
+  author  = {Nakamoto, Satoshi},
+  title   = {Bitcoin: A peer-to-peer electronic cash system},
+  pages   = {21260},
+  journal = {Decentralized business review},
+  year    = {2008},
+}
+
+@Article{gilbert2022crypto,
+  author  = {Gilbert, Sam},
+  title   = {Crypto, web3, and the Metaverse},
+  journal = {Bennett Institute for Puplic Policy, Cambridge University, March},
+  year    = {2022},
+}
+
 @Comment{jabref-meta: databaseType:biblatex;}

@@ -228,7 +228,6 @@ Het integreren van Cryptografische Hash Functies (CHFs) zijn noodzakelijk om blo
     \caption{De structuur van een blockchain \newline Source: \textcite{Ghiro2021}}
     \label{fig:fig2_structure_blockchain}
 \end{figure}
-\autocite{Ghiro2021}
 
 \subsubsection{Wat is Hashen?}
 \label{sec:wat-is-hashen}
@@ -240,7 +239,7 @@ Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gege
 \label{sec:hashen-in-blockchain}
 Er bestaan verschillende soorten hashfuncties. Binnen de context van blockchain wordt de \textit{One-Way Hashing} gebruikt. Die wiskundige functie neemt een invoer aan gegevens, genereert een hashcode, vergelijkbaar met een vingerafdruk, maar waar er geen terugweg is naar de originele data. Zolang de invoer van de gegevens hetzelfde blijven, produceert het steeds dezelfde hashcode. Één verschil, al is het maar een letter, genereert een volledig andere uitkomst. Deze soort hash kan gebruikt worden om te controleren of twee vingerafdrukken overeenkomen met elkaar maar kan niet gebruikt worden om de initiële invoer te achterhalen aan de hand van de gekregen uitvoer. Wat bij andere wiskundige functies wel mogelijk is, zoals bijvoorbeeld encryptie.
 \newline\\
-De hashcode als resultaat van een One-Way hashfunctie is heeft steeds dezelfde lengte. De lengte bepaald de veiligheid van het algoritme, en hoe groot de kans is om een "collision attack" te bekomen. Een cillision attack is waarbij twee verschillende invoer van gegevens dezelfde hashcode genereren. De populaire SHA-256 hashfunctie wordt gebruikt in blockchain technologie en verwijst naar de hashcode dat een lengte krijgt van 256-bits. De kans dat zo een collision attack dus voorkomt, is zeer klein.
+De hashcode als resultaat van een One-Way hashfunctie is heeft steeds dezelfde lengte. De lengte bepaald de veiligheid van het algoritme, en hoe groot de kans is om een "collision attack" te bekomen. Een cillision attack is waarbij twee verschillende invoer van gegevens dezelfde hashcode genereren.
 \newline\\
 Deze soort hashfunctie wordt ook gebruikt voor het bijhouden van wachtwoorden in een database. Indien een database gekraakt wordt, krijgt de kraker alleen maar toegang tot een reeks van wachtwoorden in de vorm van hashcodes, waar de originele waarde niet mogelijk is te verkrijgen.
 \newline
@@ -259,14 +258,21 @@ Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie. \a
 In deze studie is al eerder sprake geweest van consensus protocollen. Deze soort protocollen staan in voor de veiligheid, beheerbaarheid en schaalbaarheid van een blockchain netwerk. Er bestaan verschillende consensus mechanismen voor het valideren van transacties en het belonen van diegene die de inspanning levert. We bespreken er enkele verder in detail.
 \subsubsection{Proof-of-Work (PoW)}
 \label{sec:proof-of-work}
-Het Proof-of-Work (PoW) mechanisme maakt een soort loterij voor het valideren van een blok van transacties. Het vinden van de nonce is het winnende lot voor miners \textcite{Ghiro2021}. Als bewijs van hun inspanning om de nonce te vinden, moet de node dit doorgeven aan alle andere nodes in het netwerk. Vandaar de term proof-of-work. Deze inspanning is in de vorm van rekenkracht en uiteindelijk energie die verbruikt wordt.
-\newline
-\autocite{Ghiro2021}
+Voor dit onderdeel halen we de uitvinder zelve, de publicatie zelve, die de blockchain technologie voor eerst naar het publiek bracht. \textcite{Nakamoto2008} De uitvinder Satoshi Nakamoto schreef dat het Proof-of-Work (PoS) mechanisme draait om het inlezen van een bepaalde waarde, dat wanneer het uit de hashfunctie komt, aan een gevraagd aantal voorloopnullen moet bevatten. Totdat deze waarde is gevonden, wordt een zogenaamde \textbf{"nonce"} in het blok steeds incrementeel verhoogd. Om dit even visueel voor te stellen, halen we er een afbeelding bij van de mysterieuze man:
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/wat-is-blockchain/proof-of-work-block-nonce.png}
+    \caption{Een andere inkijk in de architectuur van een datablok met de nadruk op de nonce die zich binnen bevindt. \newline Source: \textcite{Nakamoto2008}}
+    \label{fig:fig2_structure_blockchain}
+\end{figure}
 \newline\\
-Het bitcoin protocol kan een beloning geven aan de node die de geldige nonce heeft ontdekt. Die beloning is het recht krijgen een transactie op te nemen dat bitcoins oplevert en doorgestuurd wordt naar de digitale portomonnee van de node die de geldige nonce heeft ontdekt. Beloningen motiveert nodes om deze moeilijke taak voor het ontdekken van geldige nonces. Nodes die voortdurend opzoek zijn naar geldige nonces worden "miners" genoemd. Ze minen of ontginnen dus naar geldige nonces. Miners vragen een inspanning te leveren voor het bouwen van een nieuw blok is een mechanisme dat belangrijk is om tijd tussen het aanmaken van nieuwe blokken te controleren. 
-\autocite{Ghiro2021}
+De moeilijkheidsgraad van deze taak wordt berekend als een exponentiële functie van het vereiste aantal voorloop nullen. Het Bitcoin protocol verwacht dat de eerste 77 bits nul moeten zijn. Het type van de One-Way hashfunctie die onder andere gebruikt wordt in de cryptografie is de SHA-256 hashfunctie. Dit wilt zeggen dat de hashcode die uit de hashfunctie komt, een lengte krijgt van 256-bits. De verzameling van alle mogelijks hashcodes, is opnieuw te berekenen met een exponentiële functie, waarvan de kardinaliteit 256 is. Enkel diegene die het juist aantal voorloopnullen heeft zijn geldig.
 \newline\\
-Het type van het Cryptografische Hash Functie (CHF) door het Bitcoin protocol is double-SHA256. Dit betekent dat er een message digest, of een uniek tekstbericht geproduceert wordt van 256 bits. De moeilijkheidsgraad van Bitcoin vereist dat de eerste 77 bits nul moeten zijn. De kans dat een willekeurige nonce geldig is kan worden berekend als een functie van het vereiste aantal verloopnullen. De verzameling van alle mogelijke message digests dat de double-SHA256 functie kan genereren heeft een kardinaliteit van 256. Enkel diegene die het juist aantal voorloopnullen heeft zijn geldig. 
+Het Proof-of-Work (PoW) mechanisme maakt er een soort loterij van. Het vinden van de nonce is het winnende lot voor miners \textcite{Ghiro2021}. Als bewijs van hun vondst en inspanning moet de node dit doorvertellen aan alle andere nodes in het netwerk. Vandaar de term proof-of-work. Deze inspanning vraagt rekenkracht, die energie verbruikt. Hiervoor kan het Bitcoin protocol een beloning uitdelen aan de winnaar. De winnende node krijgt het recht een transactie op te nemen dat bitcoins uitbetaald. Beloningen motiveert nodes om deze moeilijke taak voor het ontdekken van geldige nonces uit te voeren. 
+\newline\\
+Het minen of ontginnnen naar nonces is ook belangrijk om de tijd tussen de creatie van blokken te controleren. \textcite{Nakamoto2008} ging een 
+\newline\\
+\textcite{Gilbert2022} schreef in 2022 dat Bitcoin meer energie verbruikt dan wat Zweden op dat moment verbruikt. Aan de ecologische voetafdruk van het Proof-of-Work consensus mechanisme is nog een hoop werk. Hoe hoger de prijs wordt per bitcoin, hoe meer energie het vraagt om een blok te kunnen minen.
 \newline
 \autocite{Ghiro2021}
 
