@@ -177,11 +177,22 @@
   year    = {2008},
 }
 
-@Article{gilbert2022crypto,
+@Article{Gilbert2022,
   author  = {Gilbert, Sam},
   title   = {Crypto, web3, and the Metaverse},
   journal = {Bennett Institute for Puplic Policy, Cambridge University, March},
   year    = {2022},
+}
+
+@Misc{Wang2021,
+  author        = {Qin Wang and Rujia Li and Qi Wang and Shiping Chen},
+  date          = {2021-05-16},
+  title         = {Non-Fungible Token (NFT): Overview, Evaluation, Opportunities and Challenges},
+  eprint        = {2105.07447},
+  url           = {https://arxiv.org/abs/2105.07447},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.CR},
+  year          = {2021},
 }
 
 @Comment{jabref-meta: databaseType:biblatex;}

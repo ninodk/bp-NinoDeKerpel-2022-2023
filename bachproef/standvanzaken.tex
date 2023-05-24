@@ -78,7 +78,7 @@ Blockchain kreeg een kop in de krant met de komst van de meest succesvolle digit
 
 \subsection{Herkomst}
 \label{sec:herkomst}
-Blockhain technologie werd voor het eerst geïntroduceerd door 
+Blockhain technologie werd voor het eerst geïntroduceerd als een nieuw elektronisch geldsysteem dat online betalingen rechtstreeks van de ene partij naar de andere kon overdragen zonder tussenkomst van een financiële instelling, op basis van een peer-to-peer versie. 
 \subsection{Karakteristieken}
 \label{sec:karakteristieken}
 Een blockchain onderscheid zich van andere gedistribueerde technologieën door volgende karakteristieken:
@@ -146,7 +146,7 @@ Hoe groter het netwerk, hoe moeilijker het wordt om het probleem op te lossen. A
 
 \subsubsection{Wat is een transactie?}
 \label{sec:wat-is-een-transactie}
-Een transactie in een blockchain komt overeen met elke vorm van interactie met het netwerk. Het publiceren van data op het netwerk, iets kopen of verkopen en iets te koop stellen zijn hiervan enkele voorbeelden. Elke transactie wordt gekenmerkt aan de hand van een unieke code, ook wel een hascode genoemd. 
+Een transactie in een blockchain komt overeen met elke vorm van interactie met het netwerk. Het publiceren van data op het netwerk, een NFT kopen of verkopen zijn hiervan enkele voorbeelden. Elke transactie wordt gekenmerkt aan de hand van een unieke code, ook wel een hascode genoemd. 
 \newline\\
 Wanneer er iets op het netwerk wordt gekocht of verkocht, vindt een overhandiging tussen twee partijen plaats dat te vergelijken is met een banktransactie. Elk van hen wordt geïdentificeerd door een uniek blockchain adres dat bestaat uit een reeks alfanumerieke tekens. Het verschil is dat de overhandiging hier gebeurd door een reeks van regels in de vorm van computer code, ook wel een Smart Contract genoemd. In een traditioneel gecentraliseerd systeem gebeurd deze overdracht door een centrale autoriteit, met name een bank. Afhankelijk van de transactie, kan de overdracht in de vorm zijn van digitale munten van een bepaalde cryptovaluta, een digitaal goed zoals een Non-Fungible Token (NFT), of een combinatie van de twee.
 \newline\\
@@ -175,11 +175,21 @@ Verder in de studie praten we over validatie en veiligheid inzake consensus prot
 \end{figure}
 \subsubsection{Wat is een blockchain adres?}
 \label{sec:wat-is-een-blockchain-adres}
-TODO
+Een blockchain adres is te vergelijken met een bankrekeningnummer. Het is een unieke identificatiecode die een gebruiker toelaat digitale bezittingen of tokens te verzenden en te ontvangen. Een adres is opgebouwd uit een vast aantal letters en cijfers, gegenereerd op basis van een publieke- en private sleutel. 
+\newline
+\autocite{Taulli2022}
 \subsubsection{Wat is een publieke en private sleutel?}
 \label{sec:wat-is-een-publieke-private-sleutel}
-TODO
-
+Een publieke sleutel kan men vergelijken met een e-mailadres, dat gebruikt wordt voor het versturen van crytpovaluta of digitale bezittingen naar een ander adres. Om een transactie te kunnen versturen moet de eigenaar een handtekening plaatsen onder de hashcode van de vorige transactie en de publieke sleutel van de nieuwe eigenaar, en deze toevoegen aan de nieuwe transactie. \textcite{Nakamoto2008}
+\newline\\
+Om iets te kunnen versturen moet men beschikken over een private sleutel, dat te vergelijken is met een wachtwoord die u toegang geeft tot uw bezittingen.\textcite{Taulli2022}
+\newline
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/wat-is-blockchain/registratie-transactie.png}
+    \caption{Een visueel beeld van hoe een transactie verwerkt wordt alvorens het op de blockchain wordt opgeslagen \newline Source: \textcite{Ghiro2021}}
+    \label{fig:visueel-beeld-registratie-transactie}
+\end{figure}
 \subsection{Openbare en privé blockchains}
 \label{sec:openbare-prive-blockchains}
 \subsubsection{Openbare blockchains}
@@ -334,179 +344,56 @@ TODO
 TODO
 \section{Smart Contracts}
 \label{sec:smart-contracts}
+Het idee van Smart Contracts kwam er om digitale onderhandelingen te versnellen, te controleren en uit te voeren. Ethereum heeft gezorgd voor de verdere ontwikkeling in het blockchain systeem. 
+\subsection{Wat is een Smart Contract?}
+\label{subsec:wat-is-een-smart-contract}
+Een smart contract is een computerprogramma dat is ontworpen om automatisch, transparant en veilig te werken zonder tussenkomst van een derde partij. Het is gebaseerd op blockchain-technologie en maakt gebruik van cryptografie om de uitvoering van contractuele afspraken tussen partijen te waarborgen. Smart Contracts zijn geprogrammeerd om te reageren op specifieke gebeurtenissen en om automatisch acties uit te voeren op basis van vooraf bepaalde regels en voorwaarden. Ze worden vaak gebruikt in gedecentraliseerde applicaties (dApps) en zijn een belangrijk onderdeel van de blockchain-technologie.
+\newline
+\autocite{Wang2021}
+
 \subsection{IERC721 Contract}
 \label{sec:IERC721-contract}
+IERC721 verwijst naar de interface van het ERC-721 standaardcontract op de Ethereum blockchain. ERC staat voor Ethereum Request for Comment en is de standaard voor het creëren en beheren van NFTs.  Het bevat de vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-721 standaard. Deze functies omvatten onder andere het maken van unieke tokens of NFTs, het toewijzen van de juiste eigenaar aan deze tokens, het overdragen van tokens tussen adressen, het opvragen van tokengegevens en het controleren van eigendomsrechten. 
+\newline\\
+Door het IERC721-interfacecontract te volgen, kan een ontwikkelaar een NFT Smart Contract maken dat compatibel is met andere applicaties en platforms die de ERC-721-standaard ondersteunen. Hierdoor kunnen NFTs naadloos worden uitgewisseld en gebruikt binnen het bredere ecosysteem van Ethereum.
 \subsection{ERC-20 Contract}
 \label{sec:ERC20-contract}
-TODO
+Het ERC-20 contract (of Ethereum Request for Comment 20) is een technische stadaard voor het creëren en beheren voor Fungibe tokens op de Ethereum blockchain. Fungible tokens zijn tokens die onderling uitwisselbaar zijn, wat betekent dat elke eenheid van de token gelijkwaardig is aan elke andere eenheid van dezelfde token.
+\newline\\
+Het contract specificeert de vereiste functies en gebeurtenissen die een smart contract moet implementeren om te voldoen aan de ERC-20-standaard. Deze functies omvatten onder andere het beheren van de balans van tokenns, het overdragen van tokens tussen adressen, het controleren van de voorraad van de token en het goedkeuren van andere adressen om tokens namens de eigenaar uit te geven. Dit contract laar ontwikkelaars toe compatibele tokens te maken die kunnen gebruikt worden in verschillende Ethereum-applicaties en platformen. Deze standaard heeft bijgedragen aan de adoptie van tokens en de ontwikkeling van een steeds bredere gedecentraliseerde economie. 
+\section{NFTs of Non-Fungible Tokens}
+\label{sec:non-fungble-tokens}
+\subsection{Introductie}
+\label{sec:introductie-NFT}
+Net als blockchain haalde het concept van Non-Fungible Tokens of NFTs de krantenkoppen op de voorpagina en nieuwsfeiten op de televisie. Er ontstond ook opnieuw misconceptie over de technologie en waarvoor het allemaal gebruikt kan worden. Echter zijn NFTs veel meer dan alleen maar digitale apen waar onder andere bekende voetballer Neymar Jr. en artiest Justin Bieber ontelbaar veel geld voor neertelde. Toch nemen we deze digitale apen, uit de NFT-collectie de Bored Ape Yacht Club (BAYC) verder onder de loep. Het project dat binnen de NFT-wereld aanzien wordt als één van de authentieke grondleggers van NFTs die een stempel drukte in de geschiedenis. 
+\newline\\
+Het concept van NFTs barste uit in een nieuwe markt vol mogelijkheden met als doel om elke token van elkaar te kunnen onderscheiden op een gedecentraliseerd netwerk of platform. Een type token dat gekoppeld kan worden aan virtuele of digitale bezittingen, vrij verhandeld kan worden, en unieke eigenschappen kan hebben met een bepaalde zeldzaamheid of geldigheid. Die uitbarsting vloeide uit tot een aandrijfkracht voor de ontwikkeling van gedecentraliseerde applicaties of dApps. Het ecosysteem staat net zoals Web3 nog steeds in zijn kinderschoenen. Er valt nog veel te ontdekken en een creatieve geest kan op iets komen dat nog nooit eerder gedaan is.
+\newline
+\autocite{Wang2021}
 
-\section{Op weg naar een definitie van een blockchain}
-\label{sec:definitie-blockchain}
-Blockchain lijkt een bijna universele technologie zonder grenzen. Het gebied waar het zich kan in toepassen lijkt zo breed te gaan, dat het volgende omvat:
-\begin{itemize}
-    \item Beheer van toeleveringsketens
-    \item Online stemmen
-    \item Gezondheidszorg
-    \item Bankieren
-    \item Smart Cities
-    \item Toegang tot persoonlijke eigendommen en voertuigen
-    \item Drones
-    \item Netwerken
-\end{itemize}
-Het gaat dus verder dan alleen maar cryptovaluta's zoals Bitcoin en Ethereum.
-\\
-\\
-Het universele aspect van blockchain zit geworteld in de onduidelijkheid van de term blockchain. Deze onduidelijkheid maakt het moeilijk om blockchain te definiëren aangezien het verschillende rollen kan invullen. 
-\autocite{Ghiro2021}
-\space
+\subsection{Herkomst}
+\label{subsec:herkomst}
+Een NFT is een type van een cryptovaluta dat afgeleid is van Smart Contracts van het Ethereum netwerk. Het werd voor het eerst voorgesteld in het EIP-721 of het Ethereum Improvement Proposols, waar richtlijnen en specificaties werden neergeschreven voor ontwikkelaars over hoe een NFT ontworpen kon worden. Het werd verder in ontwikkeling gezet in het voorstel EIP-1155. In tegenstelling tot klassieke cryptovaluta's zoals Bitcoin, zijn NFTs uniek en niet uitwisselbaar, waardoor ze geschikt zijn om iets of iemand op een unieke manier te identificeren.
+\newline
+\autocite{Wang2021}
 
-\subsection{Blockchain vs. traditionele technologieën}
-\label{sec:blockchain-vs-traditionele-techs}
-Onderstaande figuur geeft een beeld van de technologische voor- en nadelen van de concurrerende technologieën voor het implementeren van een gedeeld grootboek. 
-\begin{figure}[h!]
-    \centering
-    \includegraphics[width=0.5\textwidth]{images/wat-is-blockchain/blockchain-vs-traditional-techs.png}
-    \caption{Multidimensionale vergelijking van de blockchain met traditionele gedeelde grootboek technnologiën}
-    \label{fig:blockchains-vs-trads-techs}
-    \autocite{Ghiro2021}
-\end{figure}
-De eerste twee die we bespreken zijn traditionele DB technologieën die we gaan vergelijken met het nog steeds ongedefinieerde concept van klassieke blockchains.
-\\ 
-\\
-\textbf{Centraal beheerde databanken} is een mogelijke implementatie van een gedeeld grootboek en wordt onderhouden door een centrale administrator. Dit kan een vertrouwde werknemer of een bedrijf zijn. De opgeslagen gegevens kunnen per verzoek worden gedeeld tussen verschillende klanten. De centrale beheerder kan de toegang tot deze gegevens toestaan of weigeren. 
-\autocite{Ghiro2021}
+\subsection{Definitie}
+\label{subsec:definitie-NFT}
+Een NFT is een representatie van een unieke token die zich op een blockchain netwerk begeeft, die niet valt uit te wisselen met andere tokens. NFTs worden gebruikt op Smart Contracts (in Ethereum), om een maker, eigenaar of merk de mogelijkheid te bieden om op een gemakkelijke manier het bestaan en eigendom van digitale bezittingen te bewijzen. Een NFT kan verschillende vormen aannemen. Van video's, afbeeldingen, kunstwerken, tickets voor concerten of (exclusieve) evenementen, tot misschien later in de toekomst toegang tot je persoonlijke wagen. Een maker van een NFT kan door de geprogrammeerde code in een Smart Contract een stuk van de taart verdiene van zogenaamde "royalty's". Wanneer de NFT op eender welke markt wordt doorverkocht of door een peer-to-peer (P2P) wordt uitgewisseld kan de effectieve maker hierop een percentage verdienen. NFTs maken volledige vrije handel mogelijk, en biedt een manier om een oplossing te bieden voor het beschermen van intellectueel eigendom (IP) van ideeën, producten of merken.
+\autocite{Wang2021}
 
-\textbf{Voordelen}
-\begin{itemize}
-    \item Efficiënt in transactiesnelheid
-    \item Communicatie
-    \begin{itemize}
-        \item De centrale beheerder werkt autonoom. Dit vermijdt inspanningen te moeten leveren op vlak van communicatie die voorkomen bij een consensus protocol.
-        \item Een consensus protocol zou dienen om steeds meer beheerders voor de databank te coördineren.
-    \end{itemize}
-    \item Energieverbruik
-    \begin{itemize}
-        \item Maximale prestaties bij een laag energieverbruik.
-    \end{itemize}
-\end{itemize}
-\textbf{Nadelen}
-\begin{itemize}
-    \item Er moet volledige vertrouwen zijn in het centrale beheer.
-    \begin{itemize}
-        \item Administrators kunnen gegevens van gebruikers manipuleren, censureren of doorverkopen.
-    \end{itemize}
-    \item Een centrale databank is allesbehalve transparant
-    \begin{itemize}
-        \item Niemand controleert of valideert de dingen die de administrator doet.
-    \end{itemize}
-    \item Niet onveranderlijk
-    \begin{itemize}
-        \item Administrators zijn vrij om gegevens van gebruikers aan te passen of te verwijderen.
-    \end{itemize}
-\end{itemize}
-\\
-
-\textbf{Decentrale of gedistribueerde databanken} worden gezamenlijk onderhouden door een groep van beheerders. Voor de opkomst van blockchain was dit de enige manier om gedecentraliseerd een grootboek te delen. Er wordt gebruik gemaakt van redundante databank kopieën. Nodes in het netwerk zijn verantwoordelijk voor het kiezen en behouden van een consensus protocol met de bedoeling over een akkoord te komen op vlak van schrijfoperaties. In combinatie met het consensus protocol wordt een model afgedwongen voor het behouden van consistentie. 
-\autocite{Ghiro2021}
-\\
-\\
-\textbf{Een gedistribueerde architectuur} tolereert fouten in verschillende mate afhankelijk van de sterkte van het consensus protocol en het aantal redundante kopieën er aanwezig zijn van de databank. Het gedecentraliseerde aspect vraagt een hogere nood aan coördinatie om het consensus protocol stabiel te doen draaien en daar moet een bepaalde prijs voor betaald worden. Dit wordt betaald in de vorm van transactiesnelheid.
-\autocite{Ghiro2021}
-\\
-\\
-\textbf{Een gedistribueerde databank} is moeilijker om mee te knoeien. Iemand die een aanval doet moet meer nodes aantasten of manipuleren, aangezien elke node in het netwerk een kopie heeft van de databank. Alle schrijfoperaties worden ook gevalideerd door een groep van collega's of peers. Dit mechanisme vergroot transparantie omdat er geen volledig vertrouwen meer moet zijn in één centrale beheerder. Het systeem is echter pas veilig als de meerderheid van de deelnemers ook eerlijk is.
-\autocite{Ghiro2021}
-\\
-\\
-Beheerders zijn vrij voor het opslaan van gegevens in eender welke datastructuur op voorwaarde dat de applicatie voldoet aan de vooropgestelde vereisten in het interne consensus protocol. Deze datastructuren hoeven niet per se blockchains te zijn. 
-\autocite{Ghiro2021}
-\\
-\\
-\textbf{Klassieke blockchains}
-Enkele iconische blockchain platformen zoals Bitcoin en Ethereum steunt op het Proof-of-Work (PoW) mechanisme, net zoals andere populaire blockchains die samen meer dan 90\% van de markt kapitaliseren van de bestaande cryptovaluta's. Publieke, toestemmingsvrije en Proof-of-Work (PoW) gebasseerde blockchains worden ook wel klassieke blockchains genoemd. Dit is een bijzonder geval van gedecentraliseerde databanken waar transparantie en onveranderlijkheid tot het uiterste worden benut. De datastructuur van deze klassieke blockchains is zoals het zelf zegt, een ketting van (data)blokken. Deze datastructuur komt overeen met een gelinkte lijst die wordt gekenmerkt door cryptografische koppelingen en blokken van transacties, als items in een lijst.
-\autocite{Ghiro2021}
-
-\textbf{Onveranderlijk} omdat in een blockchain enkel data kan worden toegevoegd en nooit worden verwijderd of gewijzigd.
-\textbf{Openbaar en transparant} omdat alle transacties op elk moment gevalideerd kunnen worden door elke deelnemer in het netwerk.
-\textbf{Open voor anonieme gebruikers} door een sterk consensus protocol die het digitaal grootboek veilig houdt. Dit leidt echter wel tot trage transactiesnelheden, hogere wachttijden en stroomverbruik.
-\autocite{Ghiro2021}
-\\
-\\
-Sterke consensus mechanismen die worden gebruikt in publieke blockchains zorgen inderdaad voor vertraging en vergen meer stroom. Maar hierdoor is er geen nood meer aan vertrouwde autoriteiten en is het mogelijk om transacties door te voeren tussen anonieme en onbetrouwbare gebruikers.
-\autocite{Ghiro2021}
-
-\subsection{Connotatieve betekenis van blockchain}
-\label{sec:connotatieve-betekenis-blockchain}
-De connotatieve betekenis van een blockchain is de voorstelling die eraan is verbonden, de emotionele aard dat het met zich meebrengt bovenop de eigenlijke betekenis. 
-\\
-\\
-\textbf{Verschillende karakteristieken} van een blockchain onderscheiden het van alle andere gedistribueerde grootboek technologiën.
-\begin{enumerate}
-    \item Openheid voor anonieme gebruikers
-    \begin{enumerate}
-        Het eerste en belangrijke kenmerk van een blockchain. Een blockchain heeft het vermogen om de privacy van de gebruiker meer dan ooit te beschermen in vergelijking met banken of andere gecentraliseerde implementaties van een gedeeld grootboek door open te staan voor anonimiteit van gebruikers. Dit is fundamenteel voor het maken van gedecentraliseerde blockchains.
-\\
-\\
-Als een gebruiker identificeerbaar zou moeten zijn, zou er nood zijn aan een vertrouwde, mogelijks discriminerende partij, wat het gedecentraliseerde aspect van het grootboek in gevaar zou brengen.
-\autocite{Ghiro2021}
-\\
-\\
-Openheid voor anonieme gebruikers is dus noodzakelijk voor een blockchain, maar introduceert een nieuw probleem. Anonimiteit zorgt ervoor dat transacties niet betwist kunnen worden. Een gebruiker die anoniem is kan men niet vervolgen in geval van fraude, wat wilt zeggen dat gebruikers moeten accepteren dat transacties dus niet betwist kunnen worden. 
-\autocite{Ghiro2021}
-\\
-\\
-Het aanvaarden van onbetwistbare transacties kan alleen maar als men op eigen houtje, op elk moment, kan controleren of een transactie geldig is. Dit is het volledig tegenovergestelde van centrale vertrouwde autoriteit, bijvoorbeeld een bank. Een gebruiker zou hierbij kunnen vertrouwen op een privaat, niet-transparant en intern grootboek van deze bank om transacties te beheren.
-\autocite{Ghiro2021}
-\\
-\\
-Het verwijderen van vertrouwde tussenpersonen vereist een openbaar grootboek van transacties. Anders wordt gedistribueerde validatie onmogelijk.
-    \end{enumerate}
-    \item Openbare en volledige geschiedenis van transacties
-\begin{enumerate}
-    Iedereen kan nagaan in de volledige historiek of er geen eerdere transacties zijn geweest die de middelen die worden verhandeld al reeds hebben uitgegeven. 
-\\
-\\
-Ondanks de beschikbaarheid van een openbaar grootboek kan de validatie van een transactie nog steeds worden vervalst door een gebruiker met kwaadwillende bedoelingen, die de geschiedenis van deze transactie probeert te manipuleren, en zo dus de blockchain manipuleert om er een eigen voordeel uit te halen. 
-\\
-\\
-Daarom moet het grootboek, in dit geval de blockchain, worden beveiligd door een sterk gedistribueerd consensus protocol. Zo komen we bij het derde kenmerk waaraan een blockchain moet voldoen.
-\autocite{Ghiro2021}
-\end{enumerate}
-    \item Een sterk gedistribueerd consensus protocol
-Indien er geen sterk gedistribueerd consensus protocol aanwezig is kan er geen vertrouwen zijn in het systeem. Het Proof-of-Work (PoW) mechanisme komt hier hand in hand. Het maakt en plaatst onveranderlijke blokken van transacties in een historiek die mathematisch veilig zijn ongeacht van de hoeveelheid vertrouwen men heeft in de gebruikers in kwestie. Dit is een kenmerkend element van een blockchain.
-\\
-\\
-Onveranderlijkheid is zo van een fundamenteel belang voor het concept van blockchains dat voor voorstanders van cryptovaluta's en blockchains zelfs het in vraag stellen van de onveranderlijke aard ervan overkomst als ketterij. 
-\end{enumerate}
-\autocite{Ghiro2021}
-\space
-
-\subsection{Vergelijken met andere definities}
-\label{sec:vergelijken-andere-definities}
-Een definitie voor een blockchain in de computerwetenschap die al sinds de jaren '70 bekend is kan simpelweg worden beperkt tot een eenvoudige datastructuur van blokken die informatie bevatten en aan elkaar worden gekoppeld op basis van hashwaarden.
-\\
-\\
-De introductie van Bitcoin en Ethereum heeft de betekenis vergroot. Een blockchain is een openbaar, gedistribueerd grootboek die transacties kan opnemen tussen twee partijen op een efficiënte, controleerbare en permanente manier. \autocite{Iansiti2017}
-\\
-\\
-Onze definitie benadrukt dezelfde kenmerken maar legt nog iets meer de nadruk op de fundamentele aspecten dat een blockchain kenmerkt als een openbare, controleerbare en onveranderlijke grootboek technologie.
-\textbf{Open} omdat het openstaat voor anonieme gebruikers. \textbf{Controleerbaar} dankzij de volledige en openbare registratie van alle transacties. \textbf{Onveranderlijk} door het sterk gedistribueerd consensus protocol. Deze definitie is niet assymmetrisch in vergelijke met die van Iansiti en Lakhani \autocite{Iansiti2017}. Blockchain wordt herkent als een technologie die deze eigenschappen ontleent aan de drie verbonden elementen die onafscheidelijk zijn van elkaar en die samen de essentie vormen van een blockchain. Onze definitie is dus strenger. We geven een platform de benaming blockchain als het weerspiegelt aan de drie eigenschappen. Blockchain is ook geen universele technologie, het heeft karakteristieken die voordelig zijn voor een beperkt aantal toepassingen.
-\autocite{Ghiro2021}
-\\
-\\
-\section{Wat is een NFT?}
-\label{sec:wat-is-een-NFT}
-Een definitie vanuit een merkperspectief. Een NFT of Non-Fungible Token is een cryptografische bezitting op een blokchcain met unieke identificatiecodes en metadata die hen van elkaar onderscheiden. \autocite{Peres2023}
-\\
-\\
-Een NFT of Non-Fungible Token kan vanuit het perspectief van een merk of bedrijf vertegenwoordigd worden als een merkcomponent. Dit kan bijvoorbeeld een (nieuw) product of logo zijn. Non-Fungible Tokens (NFTs) hebben het potentieel om aparte of alleenstaande bezittingen te worden van een merk. Merken kunnen hun fysieke producten zoals schoenen, kunst, omzetten naar iets digitaal, in de vorm van NFTs. Om op die manier meer merkbekendheid op te bouwen, mogelijkheden te creëren voor cross-selling en gevoel van eigendom van bepaalde bezittingen van een merk te versterken. Om de haalbaarheid hiervan te bepalen koppelen we later in deze studie enkele NFT-strategieën aan de verschillende niveaus van de marketingtrechter. 
+\subsection{Vanuit een merkperspectief}
+\label{sec:merkperspectief-NFT}
+Een NFT kan vanuit het perspectief van een merk of bedrijf vertegenwoordigd worden als een merkcomponent. Dit kan bijvoorbeeld een (nieuw) product of logo zijn. NFTs hebben het potentieel om aparte of alleenstaande bezittingen te worden van een merk. Merken kunnen hun fysieke producten zoals schoenen, kunst, omzetten naar iets digitaal, in de vorm van NFTs. Het merk krijgt de mogelijkheid nieuwe manieren te creëren om zich te onderscheiden van de concurrentie, meer merkbekendheid op te bouwen, een betere band te ontwikkelen met uw klanten, verkoop van digitale als fysieke producten te combineren en gevoel van eigendom van bepaalde bezittingen van een merk te versterken. Het genereert een nieuwe stroom aan inkomsten door het verkopen van exclusieve verzamelobjecten die aansluiten bij de identiteit van het merk. 
+\newline\\
+Om de haalbaarheid hiervan te bepalen koppelen we later in deze studie enkele NFT-strategieën aan de verschillende niveaus van de marketingtrechter. Het is echter belangrijk om kwaliteitsvolle en relevante NFTs uit te brengen, die aansluit aan de juiste doelgroep.
+\newline
 \autocite{Colicev2023}
-\\
-\\
+\newline\\
 NFTs kunnen merken instaat stellen om een hogere merkgemeenschap of community op te bouwen dat het merk kan ondersteunen, producteigendom zowel online als offline kan combineren en mogelijk een band te creëren tussen het merk en component. 
+\newline
 \autocite{Colicev2023}
-\\
-\\
+
 \section{Een NFT als onderdeel van een merk}
 \label{sec:nft-onderdeel-merk}
 Een NFT of Non-Fungible Token kan fungeren als een onderdeel van een merk. Dit kan in de vorm zijn van een productontwerp, logo, beeld van het merk of waarvoor het staat, nieuwe producten, etc. 
