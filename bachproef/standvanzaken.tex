@@ -68,17 +68,51 @@ De visie van Web3 lijkt sterk op die van Web1, waar er ook door een gemeenschap 
 \newline
 \autocite{Taulli2022}
 
-\section{Blockchain: Definitie en Fundamentele Aspecten}
-\label{sec:blockchain-definitie-fundamentele-aspecten}
+\section{Blockchain. De technologie die het mogelijk maakt. }
+\label{sec:blockchain-definitie-architectuur-fundamentele-aspecten}
 \subsection{Introductie}
 \label{sec:introductie}
 Blockchain kreeg een kop in de krant met de komst van de meest succesvolle digitale munt, Bitcoin. In 2021 haalde de munt met storm en wind een nieuw record met een marktkapitalisatie van 758 miljard dollar. Toen kregen velen voor het eerst te maken met de term blockchain, toch bestaat het al een tijdje. In 2008 werd blockchain ontwikkeld door een mysterieuze Satoshi Nakamoto, met de bedoeling een manier te leveren om transacties en gebeurtenissen op te slaan en te verzamelen in een digitaal grootboek. De volledige geschiedenis ervan is toegankelijk voor iedereen, beschermd tegen aanvallen en de gegevens hierin opgeslagen zijn onveranderlijk. Het enthousiasme dat Bitcoin met zich meebracht leidde tot een breder gebied waar blockchain kan worden toegepast. Samen met dat enthousiasme kwamen ook veel onduidelijkheden die het concept van blockchain vaag en verdacht deed lijken. Een oude maar toch nieuwe technologie die gebruikt kan worden door toepassingen in verschillende domeinen, zoals gezondheidszorg, banken, toeleveringsketens, slimme steden, etc. Elk met hun vereisten voor prestaties en veiligheid.
 \newline
 \autocite{Ghiro2021}
 
-\subsection{Definitie}
-\label{sec:definitie}
-TODO
+\subsection{Herkomst}
+\label{sec:herkomst}
+Blockhain technologie werd voor het eerst geïntroduceerd door 
+\subsection{Karakteristieken}
+\label{sec:karakteristieken}
+Een blockchain onderscheid zich van andere gedistribueerde technologieën door volgende karakteristieken:
+\begin{enumerate}
+    \item {\textbf{ Open voor anonieme gebruikers}}
+
+        Een blockchain heeft het vermogen om de privacy van de gebruiker meer dan ooit te beschermen in vergelijking met banken, sociale media platformen of andere gecentraliseerde implementaties van een gedeelde databank aan gegevens door open te staan voor anonimiteit van gebruikers. Als een gebruiker identificeerbaar zou moeten zijn, zou er nood zijn aan een vertrouwde, mogelijks discriminerende partij, wat het gedecentraliseerde aspect van het grootboek in gevaar zou brengen.
+        \newline\\
+        Open voor anonieme gebruikers brengt een probleem naar boven. Anonimiteit zorgt ervoor dat transacties niet betwist kunnen worden. Een gebruiker die anoniem is kan men niet vervolgen in geval van fraude, wat wilt zeggen dat gebruikers moeten accepteren dat transacties dus niet betwist kunnen worden. Dit kan alleen maar als men op eigen houtje, op elk moment, kan controleren of een transactie geldig is. Dit is het volledig tegenovergestelde van centrale vertrouwde autoriteit, bijvoorbeeld een bank. Een gebruiker zou hierbij kunnen vertrouwen op een privaat, niet-transparant en intern grootboek van deze bank om transacties te beheren.
+        \newline\\
+        Het verwijderen van vertrouwde tussenpersonen vereist een grootboek dat voor iedereen toegankelijk is. Anders wordt gedistribueerde validatie onmogelijk.
+
+
+    \item {\textbf{Openbare en volledige geschiedenis van transacties}}
+    
+        Iedereen kan nagaan in de volledige historiek of er geen eerdere transacties zijn geweest die de middelen die worden verhandeld al reeds zijn uitgegeven. Echter kan een transactie nog steeds worden vervalst door een gebruiker die slechte bedoelingen heeft. Bijvoorbeeld de geschiedenis van een transactie proberen manipuleren en zo doende de blockchain te vervalsen om er een eigen voordeel uit te halen. Daarom wordt een blockchain beveiligd door een sterk gedistribueerd consensus protocol. Zo komen we bij het derde kenmerk waaraan een blockchain moet voldoen.
+
+    \item {\textbf{Een sterk gedistribueerd consensus protocol}}
+        
+        Indien er geen sterk gedistribueerd consensus protocol aanwezig is kan er geen vertrouwen zijn in het systeem. Het Proof-of-Work (PoW) en Proof-of-Stake (PoS) mechanisme komt hier hand in hand. Het maakt en plaatst onveranderlijke blokken van transacties in een historiek die veilig zijn ongeacht van de hoeveelheid vertrouwen men heeft in de gebruikers in kwestie. 
+\end{enumerate}
+\autocite{Ghiro2021}
+
+\subsection{Een (connotatieve) definitie}
+\label{sec:definitie-blockchain}
+De connotatieve betekenis van een blockchain is de voorstelling die eraan is ver-
+bonden, de emotionele aard dat het met zich meebrengt bovenop de eigenlijke
+betekenis. Sinds de jaren '70  is er een definitie bekend in de computerwetenschap, die blockchain simpelweg kan ontleden tot een eenvoudige datastructuur dat met elkaar verbonden is aan de hand van hashcodes die naar elkaar verwijzen. \autocite{Ghiro2021} Bitcoin en Ethereum drukte een stempel op het concept en ging de betekenis ervan gaan verbreden. Een definitie uit \textcite{Iansiti2017} verklaart dat een blockchain een openbare, gedistribueerde grootboek is van transacties die tussen twee partijen op een efficiënte, controleerbare en permanentie manier kan worden opgenomen.
+\newline\\
+In deze studie leggen we bij de definitie nog iets meer nadruk op de fundamentele aspecten dat een blockchain als een openbare, transparante, controleerbare en onveranderlijke grootboek technologie beschrijft. Met \textbf{openbaar} bedoelen we openbaar, toegankelijk voor anonieme gebruikers, zonder verplicht te zijn een vorm van identiteit vrij te geven. \textbf{Transparant} en \textbf{controleerbaar} omdat alle alle transacties volledig en openbaar worden geregistreerd en op elk moment gevalideerd kan worden door elke deelnemer aan het netwerk. \textbf{Onveranderlijk} door een sterk gedistribueerd consensus protocol dat een veilig vertrouwenloos netwerk in stand houdt. 
+\newline\\
+Deze drie elementen zijn onafscheidelijk van elkaar en vormen de essentie van een blockchain. Enkel en alleen als het weerspiegelt aan deze drie eigenschappen, geven we een platform deze benaming. Het is ook geen universele technologie, het heeft karakteristieken die voordelig zijn voor een beperkt aantal toepassingen. 
+\newline
+\autocite{Ghiro2021}
 
 \subsection{Basis principes binnen een blockchain}
 \label{sec:fundamentele-aspecten-blockchain}
@@ -258,43 +292,21 @@ Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie. \a
 In deze studie is al eerder sprake geweest van consensus protocollen. Deze soort protocollen staan in voor de veiligheid, beheerbaarheid en schaalbaarheid van een blockchain netwerk. Er bestaan verschillende consensus mechanismen voor het valideren van transacties en het belonen van diegene die de inspanning levert. We bespreken er enkele verder in detail.
 \subsubsection{Proof-of-Work (PoW)}
 \label{sec:proof-of-work}
-Voor dit onderdeel halen we de uitvinder zelve, de publicatie zelve, die de blockchain technologie voor eerst naar het publiek bracht. \textcite{Nakamoto2008} De uitvinder Satoshi Nakamoto schreef dat het Proof-of-Work (PoS) mechanisme draait om het inlezen van een bepaalde waarde, dat wanneer het uit de hashfunctie komt, aan een gevraagd aantal voorloopnullen moet bevatten. Totdat deze waarde is gevonden, wordt een zogenaamde \textbf{"nonce"} in het blok steeds incrementeel verhoogd. Om dit even visueel voor te stellen, halen we er een afbeelding bij van de mysterieuze man:
-\begin{figure}[h!]
+Voor dit onderdeel halen we de uitvinder zelve, de publicatie zelve, die de blockchain technologie voor het eerst naar het publiek bracht, \textcite{Nakamoto2008}. De uitvinder Satoshi Nakamoto schreef dat het Proof-of-Work (PoS) mechanisme draait om het inlezen van een bepaalde waarde, dat wanneer het uit de hashfunctie komt, aan een gevraagd aantal voorloopnullen moet bevatten. Totdat deze waarde is gevonden, wordt een zogenaamde \textbf{"nonce"} in het blok steeds incrementeel verhoogd. Om dit even visueel voor te stellen, halen we er een afbeelding bij uit de publicatie van de mysterieuze man: \newline
+
+\begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{images/wat-is-blockchain/proof-of-work-block-nonce.png}
-    \caption{Een andere inkijk in de architectuur van een datablok met de nadruk op de nonce die zich binnen bevindt. \newline Source: \textcite{Nakamoto2008}}
-    \label{fig:fig2_structure_blockchain}
+    \caption{Een tweede kijk naar de architectuur van een datablok. Met de nadruk op de nonce die zich binnenin bevindt. \newline Source: \textcite{Nakamoto2008}}
+    \label{fig:fig4_datablock-with-nonce}
 \end{figure}
+De moeilijkheidsgraad van deze taak wordt berekend als een exponentiële functie van het vereiste aantal voorloop nullen. Het Bitcoin protocol verwacht dat de eerste 77 bits nul moeten zijn. Het type van de One-Way hashfunctie die onder andere gebruikt wordt in de cryptografie is de SHA-256 hashfunctie. Dit wilt zeggen dat de hashcode die uit de hashfunctie komt, een lengte krijgt van 256-bits. De verzameling van alle mogelijke hashcodes, is opnieuw te berekenen met een exponentiële functie, waarvan de kardinaliteit 256 is. Enkel diegene die het juist aantal voorloopnullen heeft zijn geldig.
 \newline\\
-De moeilijkheidsgraad van deze taak wordt berekend als een exponentiële functie van het vereiste aantal voorloop nullen. Het Bitcoin protocol verwacht dat de eerste 77 bits nul moeten zijn. Het type van de One-Way hashfunctie die onder andere gebruikt wordt in de cryptografie is de SHA-256 hashfunctie. Dit wilt zeggen dat de hashcode die uit de hashfunctie komt, een lengte krijgt van 256-bits. De verzameling van alle mogelijks hashcodes, is opnieuw te berekenen met een exponentiële functie, waarvan de kardinaliteit 256 is. Enkel diegene die het juist aantal voorloopnullen heeft zijn geldig.
+Het Proof-of-Work (PoW) mechanisme maakt er een soort loterij van. Het vinden van de nonce is het winnende lot voor miners \textcite{Ghiro2021}. Als bewijs van hun vondst en inspanning moet de node dit doorvertellen aan alle andere nodes in het netwerk. Vandaar de term proof-of-work. Deze inspanning vraagt rekenkracht, die energie verbruikt. Hiervoor kan het Bitcoin protocol een beloning uitdelen aan de winnaar. De winnende node krijgt het recht een transactie op te nemen dat bitcoins uitbetaald. Beloningen motiveert nodes om deze moeilijke taak voor het ontdekken van geldige nonces uit te voeren. Zodra een nieuw blok wordt gemaakt, kan het blok niet meer aangepast worden, zonder het werk volledig opnieuw te doen. Er worden steeds blokken aan andere nieuwe blokken gekoppeld. Het wilt dus zeggen dat als men wenst een blok te veranderen, dit hele mechanisme voor alle opeenvolgende blokken opnieuw moet worden gedaan.
 \newline\\
-Het Proof-of-Work (PoW) mechanisme maakt er een soort loterij van. Het vinden van de nonce is het winnende lot voor miners \textcite{Ghiro2021}. Als bewijs van hun vondst en inspanning moet de node dit doorvertellen aan alle andere nodes in het netwerk. Vandaar de term proof-of-work. Deze inspanning vraagt rekenkracht, die energie verbruikt. Hiervoor kan het Bitcoin protocol een beloning uitdelen aan de winnaar. De winnende node krijgt het recht een transactie op te nemen dat bitcoins uitbetaald. Beloningen motiveert nodes om deze moeilijke taak voor het ontdekken van geldige nonces uit te voeren. 
-\newline\\
-Het minen of ontginnnen naar nonces is ook belangrijk om de tijd tussen de creatie van blokken te controleren. \textcite{Nakamoto2008} ging een 
+Het minen of ontginnnen naar nonces is ook belangrijk om de tijd tussen de creatie van blokken te controleren. 
 \newline\\
 \textcite{Gilbert2022} schreef in 2022 dat Bitcoin meer energie verbruikt dan wat Zweden op dat moment verbruikt. Aan de ecologische voetafdruk van het Proof-of-Work consensus mechanisme is nog een hoop werk. Hoe hoger de prijs wordt per bitcoin, hoe meer energie het vraagt om een blok te kunnen minen.
-\newline
-\autocite{Ghiro2021}
-
-\paragraph{De veiligheid van Proof-of-Work (PoW)}
-\label{sec:veiligheid-pow}
-Het hashen van blokken en het maken van kettingen is de basis voor het maken van een onvervalbare blockchain. Aldus is het Proof-of-Work (PoW) mechanisme de sleutel naar een onveranderlijke blockchain. 
-\newline
-\autocite{Ghiro2021}
-\newline\\
-Stel dat een kwaadwillende gebruiker een transactie verricht waarbij een hoog bedrag aan cryptovaluta wordt uitgegeven. De transactie wordt opgenomen in een bepaald blok. We geven deze ter voorbeeld de naam blok i. De gebruiker wenst vervolgens deze transactie ongedaan te maken. 
-\newline
-\autocite{Ghiro2021}
-\newline\\
-Een manier om dit aan te pakken kan zijn, de transactie uit de blok i te schrappen, maar dan wordt deze blok ongeldig gemaakt. Het mechanisme van "hash chaining", waarbij elke blok de hash van de vorige bevat, maken de opeenvolgende blokken ook ongeldig. De onvervalsbare eigenschap van een blockchain maakt deze soort aanvallen onmogelijk.
-\newline
-\autocite{Ghiro2021}
-\newline\\
-Een andere strategie zou zijn gebruik te maken van de regel van de langste ketting (Longest Chain Rule), waarbij een tweede en langere ketting van blokken wordt gegenereerd die start vanaf blok i - 1. Deze ketting vervangt de huidige die blok i bevat. Echter is deze aanval een ontmoedigende taak. Om het succesvol te laten lukken moet de kwaadwillende gebruiker het opnemen tegen alle andere miners in het netwerk, die op hun beurt rekenmiddelen blijven gebruiken om nieuwe blokken aan te maken en het blockchain netwerk uit te breiden. 
-\newline
-\autocite{Ghiro2021}
-\newline\\
-In het algemeen is de gemiddelde kans om als eerste een nieuwe blok aan te maken en toe te voegen een fractie van de rekenmiddelen van een gebruiker, en het maken van een nieuwe blok kan afzonderlijk worden gedaan. Voor elke nieuwe blok, gaan miners met elkaar gaan concurreren om op hetzelfde moment een geldige nonce te vinden, wanneer dus de hashnnaam van de laatste blok bekend is en uitgezonden wordt over het P2P netwerk. Daarom kan de wedstrijd voor het maken van de volgende blok als onafhankelijk worden beschouwd.
 \newline
 \autocite{Ghiro2021}
 
@@ -305,15 +317,6 @@ Het blockchain netwerk Ethereum nam de overstap van Proof-of-Work (PoW) naar Pro
 Er is minder nood aan computerkracht om blokken van transacties te valideren op het netwerk. Een blok van transacties wordt goedgekeurd en toegevoegd aan de blockchain wanneer er een minimum aan validators het blok hebben gecontroleerd. Om een kans te maken als validator te werk te gaan wordt er gevraagd een hoeveelheid cryptovaluta als onderpand te geven. De bedoeling hiervan is om de inzet af te wegen met de insteek van "hoeveel zet je in het spel om gekozen te worden". De keuze wordt willekeurig gemaakt en er is geen strijd der computerkracht aan de gang voor het oplossen van wiskundige problemen. Hier spreekt men van een strijd der rijkste. Wie meer inzet, wordt meer bevoordeeld. Iemand die meer inzet, heeft er meer belang aan dat het netwerk goed en correct blijft werken. 
 \newline\\
 \autocite{Taulli2022, Ghiro2021}
-
-\subsection{Stroomverbruik}
-\label{sec:stroomverbruik}
-In paragraaf \ref{sec:veiligheid-validatie} wordt er aangetoond hoe de veiligheid van blockchain kan verhoogd worden door de Block Generation Interval (Bgi) uit te breiden. Uitbreiden van de Bgi kan onmiddelijk gebeuren door de moeilijkheidsgraad voor een blok te maken te verhogen. De cryptografische puzzel die opgelost moet worden voor het produceren van een geldige blok wordt moeilijker, vraagt dus meer tijd, en dus meer energie.
-\autocite{Ghiro2021}
-\newline\\
-De inspanning om de blockchain zo veilig mogelijk te maken en te houden zorgde ervoor dat in bitcoin het Proof-of-Work (PoW) mechanisme enorm veel energie vraagt. Het energie verbruik van het Bitcoin netwerk in 2018 werd geschat 2.55GW te zijn en zou in de toekomst stijgen naar 7.67GW. Dit is vergelijkbaar met de hoeveelheid energie die nodig is om Ierland te voorzien van stroom. 
-\newline
-\autocite{Ghiro2021}
 
 \section{Beheer van digitale valuta en goederen}
 \subsection{Wat is een Crypto Exchange?}
