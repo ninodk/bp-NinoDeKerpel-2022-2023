@@ -180,16 +180,21 @@ Een blockchain adres is te vergelijken met een bankrekeningnummer. Het is een un
 \autocite{Taulli2022}
 \subsubsection{Wat is een publieke en private sleutel?}
 \label{sec:wat-is-een-publieke-private-sleutel}
-Een publieke sleutel kan men vergelijken met een e-mailadres, dat gebruikt wordt voor het versturen van crytpovaluta of digitale bezittingen naar een ander adres. Om een transactie te kunnen versturen moet de eigenaar een handtekening plaatsen onder de hashcode van de vorige transactie en de publieke sleutel van de nieuwe eigenaar, en deze toevoegen aan de nieuwe transactie. \textcite{Nakamoto2008}
-\newline\\
-Om iets te kunnen versturen moet men beschikken over een private sleutel, dat te vergelijken is met een wachtwoord die u toegang geeft tot uw bezittingen.\textcite{Taulli2022}
+Een publieke sleutel kan men vergelijken met een e-mailadres, dat gebruikt wordt voor het versturen van crytpovaluta of digitale bezittingen naar een ander adres. Om een transactie te kunnen versturen moet de eigenaar een handtekening plaatsen onder de hashcode van de vorige transactie en de publieke sleutel van de nieuwe eigenaar, en deze toevoegen aan de nieuwe transactie. 
 \newline
-\begin{figure}[h!]
+\autocite{}{Nakamoto2008}
+\newline\\
+Om iets te kunnen versturen moet men beschikken over een private sleutel, dat te vergelijken is met een wachtwoord die u toegang geeft tot uw bezittingen. 
+\newline
+\textcite{Taulli2022}
+
+\begin{figure}[H]
     \centering
-    \includegraphics[width=0.8\textwidth]{images/wat-is-blockchain/registratie-transactie.png}
-    \caption{Een visueel beeld van hoe een transactie verwerkt wordt alvorens het op de blockchain wordt opgeslagen \newline Source: \textcite{Ghiro2021}}
-    \label{fig:visueel-beeld-registratie-transactie}
+    \includegraphics[width=0.8\textwidth]{images/wat-is-blockchain/versturen-transactie.png}
+    \caption{Het versturen van een transactie waarbij de handtekening van de hash van de vorige transactie samen met de publieke sleutel van de ontvanger wordt meegegeven. \newline Source: \textcite{Nakamoto2008}}
+    \label{fig:versturen-transactie}
 \end{figure}
+
 \subsection{Openbare en privé blockchains}
 \label{sec:openbare-prive-blockchains}
 \subsubsection{Openbare blockchains}
@@ -336,31 +341,19 @@ Er is minder nood aan computerkracht om blokken van transacties te valideren op 
 Wanneer men cryptovaluta's en NFTs gaat aankopen houden we deze bij in een digitale portemonnee. Een eerste soort digitale portemonnee is een \textbf{Hot Wallet}, waar cryptovaluta's gemakkelijk worden opgeslaan op een crypto platform of exchange. Dit is niet zonder risico's als er een probleem zich voordoet. Als uw cryptovaluta's verloren gaan, dan is dit niet omkeerbaar, wat bij traditionele banken wel het geval is die stortingen dekt met een verzekering. Een \textbf{Cold Wallet} daarentegen is een fysiek apparaat, vergelijkbaar met een USB-stick, dat vrij veilig is omdat er weinig tot geen verbinding is met het internet. Het nadeel is dan wel dat het uitvoeren van transacties moeilijker is.
 \newline
 \autocite{Taulli2022}
-\section{Bitcoin}
-\label{sec:bitcoin}
-TODO
-\section{Ethereum}
-\label{sec:ethereum}
-TODO
+
 \section{Smart Contracts}
 \label{sec:smart-contracts}
-Het idee van Smart Contracts kwam er om digitale onderhandelingen te versnellen, te controleren en uit te voeren. Ethereum heeft gezorgd voor de verdere ontwikkeling in het blockchain systeem. 
+\subsection{Herkomst}
+\label{subsec:herkomst}
+Het idee van Smart Contracts kwam aan het licht door de nood aan het versnellen, verifiëren en uitvoeren van digitale onderhandelingen. Het Ethereum blockchain netwerk heeft gezorgd voor de verdere ontwikkeling en adoptie naar het blockchain systeem. Het stelt deelnemende partijen die elkaar niet vertrouwen of niet hoeven vertrouwen in staat om onderhandelingen uit te voeren die op een veilige en eerlijke manier kunnen gebeuren, zonder de nood aan een tussenpersoon of derde partij waarin men moet vertrouwen. 
 \subsection{Wat is een Smart Contract?}
 \label{subsec:wat-is-een-smart-contract}
 Een smart contract is een computerprogramma dat is ontworpen om automatisch, transparant en veilig te werken zonder tussenkomst van een derde partij. Het is gebaseerd op blockchain-technologie en maakt gebruik van cryptografie om de uitvoering van contractuele afspraken tussen partijen te waarborgen. Smart Contracts zijn geprogrammeerd om te reageren op specifieke gebeurtenissen en om automatisch acties uit te voeren op basis van vooraf bepaalde regels en voorwaarden. Ze worden vaak gebruikt in gedecentraliseerde applicaties (dApps) en zijn een belangrijk onderdeel van de blockchain-technologie.
 \newline
 \autocite{Wang2021}
 
-\subsection{IERC721 Contract}
-\label{sec:IERC721-contract}
-IERC721 verwijst naar de interface van het ERC-721 standaardcontract op de Ethereum blockchain. ERC staat voor Ethereum Request for Comment en is de standaard voor het creëren en beheren van NFTs.  Het bevat de vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-721 standaard. Deze functies omvatten onder andere het maken van unieke tokens of NFTs, het toewijzen van de juiste eigenaar aan deze tokens, het overdragen van tokens tussen adressen, het opvragen van tokengegevens en het controleren van eigendomsrechten. 
-\newline\\
-Door het IERC721-interfacecontract te volgen, kan een ontwikkelaar een NFT Smart Contract maken dat compatibel is met andere applicaties en platforms die de ERC-721-standaard ondersteunen. Hierdoor kunnen NFTs naadloos worden uitgewisseld en gebruikt binnen het bredere ecosysteem van Ethereum.
-\subsection{ERC-20 Contract}
-\label{sec:ERC20-contract}
-Het ERC-20 contract (of Ethereum Request for Comment 20) is een technische stadaard voor het creëren en beheren voor Fungibe tokens op de Ethereum blockchain. Fungible tokens zijn tokens die onderling uitwisselbaar zijn, wat betekent dat elke eenheid van de token gelijkwaardig is aan elke andere eenheid van dezelfde token.
-\newline\\
-Het contract specificeert de vereiste functies en gebeurtenissen die een smart contract moet implementeren om te voldoen aan de ERC-20-standaard. Deze functies omvatten onder andere het beheren van de balans van tokenns, het overdragen van tokens tussen adressen, het controleren van de voorraad van de token en het goedkeuren van andere adressen om tokens namens de eigenaar uit te geven. Dit contract laar ontwikkelaars toe compatibele tokens te maken die kunnen gebruikt worden in verschillende Ethereum-applicaties en platformen. Deze standaard heeft bijgedragen aan de adoptie van tokens en de ontwikkeling van een steeds bredere gedecentraliseerde economie. 
+
 \section{NFTs of Non-Fungible Tokens}
 \label{sec:non-fungble-tokens}
 \subsection{Introductie}
@@ -394,57 +387,103 @@ NFTs kunnen merken instaat stellen om een hogere merkgemeenschap of community op
 \newline
 \autocite{Colicev2023}
 
-\section{Een NFT als onderdeel van een merk}
-\label{sec:nft-onderdeel-merk}
+\subsection{Token standaarden}
+\label{subsec:token-standaarden}
+We nemen de tokenstandaarden ERC-20, ERC-721 en ERC-1155 onder de loep en bespreken hoe hun algoritme betrekkinng hebben de opbouw van NFTs.
+
+\subsubsection{ERC721 Token standaard}
+\label{subsubsec:ERC721-standaard}
+Het ERC-721 standaardcontract of Ethereum Request for Comment op de Ethereum blockchain staat bekend voor de manier waarop NFTs gecreëerd en beheerd kunnen worden. Het bevat de vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-721 standaard. Deze functies omvatten onder andere het maken van unieke tokens of NFTs, het toewijzen van de juiste eigenaar aan deze tokens, het overdragen van tokens tussen adressen, het opvragen van tokengegevens en het controleren van eigendomsrechten. 
+\newline\\
+Door het IERC721-interfacecontract te volgen, kan een ontwikkelaar een NFT Smart Contract maken dat compatibel is met andere applicaties en platforms die de ERC-721-standaard ondersteunen. Hierdoor kunnen NFTs naadloos worden uitgewisseld en gebruikt binnen het bredere ecosysteem van Ethereum. Hieronder het algoritme, geschreven in de Solidity programmeertaal.
+\begin{solidity}
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.18;
+
+interface ERC721 {
+function ownerOf(uint256 tokenId) external view returns (address); function transferFrom(address from, address to, uint256 tokenId)
+external payable; ...
+}
+\end{solidity}
+\autocite{Wang2021}
+
+\subsubsection{ERC-20 Token standaard}
+\label{subsubsec:ERC20-standaard}
+Het ERC-20 contract (of Ethereum Request for Comment 20) is een technische stadaard voor het creëren en beheren voor Fungibe tokens op de Ethereum blockchain. Fungible tokens zijn tokens die gelijk zijn aan elkaar, zowel qua type als waarde. Ze zijn dus onderling uitwisselbaar zijn, wat betekent dat elke eenheid van de token gelijkwaardig is aan elke andere eenheid van dezelfde token. 
+\newline\\
+Het contract specificeert de vereiste functies en gebeurtenissen die een smart contract moet implementeren om te voldoen aan de ERC-20-standaard. Deze functies omvatten onder andere het beheren van de balans van tokenns, het overdragen van tokens tussen adressen, het controleren van de voorraad van de token en het goedkeuren van andere adressen om tokens namens de eigenaar uit te geven. Dit contract laar ontwikkelaars toe compatibele tokens te maken die kunnen gebruikt worden in verschillende Ethereum-applicaties en platformen. Deze standaard heeft bijgedragen aan de adoptie van tokens en de ontwikkeling van een steeds bredere gedecentraliseerde economie. 
+\newline
+\autocite{Wang2021}
+\subsubsection{ERC-1155 Multi Token standaard}
+\label{subsubsec:ERC721-standaard}
+De Multi Token standaard vertegenwoordigt de combinatie van zowel Fungible als Non-Fungible Tokens. ERC-1155 biedt een interface die meerdere tokens kan aannemen. In tegenstelling tot de vorige token standaarden, waarbij slechts één type token in steeds verschillende contracten kon gepubliceerd worden, breidt deze standaard de functionaliteit uit en door onafhankelijke en verschillende soorten van tokens te vertegenwoordigen. 
+\begin{solidity}
+    interface ERC1155 {
+function balanceOf(address owner, uint256 id) external view returns (address);
+function balanceOfBatch(address calldata owners, uint256 calldata ids) external view returns (uint256 memory);
+function transferFrom(address from, address to, uint256 id, uint256 quantity) external payable; ...
+}
+\end{solidity}
+\autocite{Wang2021}
+
+\section{Marketen met NFTs}
+\label{sec:marketen-met-nfts}
+\subsection{Een NFT als onderdeel van een merk}
+\label{subsec:nft-onderdeel-merk}
 Een NFT of Non-Fungible Token kan fungeren als een onderdeel van een merk. Dit kan in de vorm zijn van een productontwerp, logo, beeld van het merk of waarvoor het staat, nieuwe producten, etc. 
+\newline
 \autocite{Colicev2023}
 
-\paragraph{Een merkgebonden NFT} kan een digitale tweeling zijn van een fysiek product. Bijvoorbeeld een grafische representatie van het logo van een merk in een digitale omgeving, een ticket of toegang tot een concert of exclusieve evenementen. Een merk dat een NFT uitbrengt kan zorgen voor het verhogen van hun naamsbekendheid, een publiek bereiken die men voordien niet kon bereiken (bijvoorbeeld publiek uit Generatie Z), mensen overtuigen tot het kopen van (reeds bestaande) fysieke producten of cross selling, loyaliteit opbouwen door een sterker gevoel van eigendom van bepaalde merk bezittingen te creëren, zoals een logo of ontwerpen. 
+\subsubsection{Een merkgebonden NFT} 
+\label{subsubsec:mergebonden-NFT}
+Een NFT kan een digitale tweeling zijn van een fysiek product. Bijvoorbeeld een grafische representatie van het logo van een merk in een digitale omgeving, een ticket of toegang tot een concert of exclusieve evenementen. Een merk dat een NFT uitbrengt kan zorgen voor het verhogen van hun naamsbekendheid, een publiek bereiken die men voordien niet kon bereiken (bijvoorbeeld publiek uit Generatie Z), mensen overtuigen tot het kopen van (reeds bestaande) fysieke producten of cross selling (combinatie van fysiek als digitale verkoop), loyaliteit opbouwen door een sterker gevoel van eigendom van bepaalde merk bezittingen te creëren, zoals een logo of ontwerpen. 
 
-\paragraph{NFTs inzetten als bedrijfsmiddelen}
-\label{sec:nfts-als-bedrijfsmiddelen}
+\subsubsection{NFTs inzetten als bedrijfsmiddelen}
+\label{subsubsec:nfts-als-bedrijfsmiddelen}
 NFTs hebben echter nog meer potentieel om bij te dragen tot het aandeel van een merk, aangezien ze kunnen ingezet worden als aparte bezittingen van een merk. Dit kan bereikt worden door consumenten op twee manieren te beïnvloeden in de drie fasen van de marketingtrechter.
+\newline
 \autocite{Colicev2023}
 
-\paragraph{NFTs inzetten voor het opbouwen van een gemeenschap}
-\label{sec:nfts-inzetten-gemeenschap}
-NFTs kunnen helpen bij het opbouwen van een gemeenschap die het merk kan ondersteunen. De komst van webpagina's veroorzaakte een revolutie in de online verkoop van producten. Sociale media creëerde een tweerichtingscommunicatie met klanten. Een derde golf van handel kan worden ingezet door NFTs in te zetten en te gebruiken. De kracht van online gemeenschappen zoals Discord, Telegram en Reddit zijn zeer aantrekkelijke, gedecentraliseerde en anonieme sociale media platformen waar gebruikers enorm veel tijd spenderen. Dergelijke platformen kunnen gebruikt worden om meer betrokkenheid van klanten te creëren in NFT gemeenschappen door het versturenvan organische berichten of creatieve content dat kan helpen bij de groei van merkbekendheid. Om een voorbeeld te geven, Time Magazine gebruikt Discord om gebruikers te betrekken bij dagelijkse spelletjes en uitdagingen.
+\subsection{NFTs inzetten voor het opbouwen van een gemeenschap}
+\label{subsec:nfts-inzetten-gemeenschap}
+NFTs kunnen helpen bij het opbouwen van een gemeenschap die het merk kan ondersteunen. De komst van webpagina's veroorzaakte een revolutie in de online verkoop van producten. Sociale media creëerde een tweerichtingscommunicatie met klanten. Een derde golf van handel kan worden ingezet door NFTs in te zetten en te gebruiken. De kracht van online gemeenschappen zoals Discord, Telegram en Reddit zijn zeer aantrekkelijke, gedecentraliseerde en anonieme sociale media platformen waar gebruikers enorm veel tijd (kunnen) spenderen. Dergelijke platformen kunnen gebruikt worden om meer betrokkenheid van klanten te creëren in NFT gemeenschappen door het versturen van organische berichten of creatieve inhoud dat kan helpen bij de groei van de merkbekendheid. 
+\newline\\
+Om een voorbeeld te geven, Time Magazine gebruikt Discord om gebruikers te betrekken bij dagelijkse spelletjes en uitdagingen.
+\newline\\
+Merken kunnen de aspecten van een NFT gemeenschap gebruiken om eigendom van een NFT te mengen met offline use cases, waardoor de intentie tot aankoop van producten verhoogd. Het bezit van een NFT kan toegang geven tot exclusieve merchandise, premium service zoals bijvoorbeeld prioritaire plaatsen bij een concert of events, uitnodigingen tot privé feestjes, het ontmoeten van zakenpartners, etc.
+\newline
 \autocite{Colicev2023}
-\\
-\\
-Merken kunnen de aspecten van een NFT gemeenschap gebruiken om eigendom van een NFT te mengen met offline use cases, waardoor de intentie tot aankoop van producten verhoogd. Het bezit van een NFT kan toegang geven tot exclusieve merchandise, premium service zoals bijvoorbeeld prioritaire plaatsen bij een concert of events, uitnodigingen tot privé feestjes.
+
+\subsection{Authentieke en creatieve verhaallijnen ontwerpen} 
+\label{sec:authentieke-creatieve-verhaallijn}
+Het schrijven van een identiteit en verhaal rond het merk kan een nauwere band met de klanten creëren, dat extra waarde kan hechten aan de (digitale) producten die men uitbrengt, waardoor het verzamelen of beschikken over deze (exclusieve) producten een specialer gevoel kan geven bij de consument.
+\newline
 \autocite{Colicev2023}
-\\
-\\
-\paragraph{Authentieke en creatieve verhaallijnen ontwerpen} rond de identiteit van het merk kan er een dichtere band met de klanten gecreëerd worden.
-\autocite{Colicev2023}
-\\
-\\
-\section{Fasen van de marketing trechter}
-\label{sec:marketing-trechter}
+
+\subsection{NFT Marketingstrategieën}
+\label{subsec:NFT-marketingstrategieën}
+\subsubsection{De marketing trechter}
+\label{subsec:marketing-trechter}
 De marketing of aankoop trechter is een term dat wordt gebruikt om de beslissingen van klanten stap voor stap in verschillende fasen te beschrijven. Het vertegenwoordigt het volledige proces vanaf het moment dat een consument een relatie met het merk ontwikkeld. Klanten moeten eerst het merk ontdekken voordat ze een bepaalde drang krijgen om iets te kopen.
-\autocite{Colicev2023}
-\\
-\\
-De marketing trechter bestaat dus uit 3 fasen. De fase vóór de aankoop waar bijvoorbeeld merkbekendheid aanbod komt, de fase van de aankoop en wat de klant heeft doen overtuigen om iets aan te kopen en de fase na de aankoop dat onder andere klanttevredenheid en loyaliteit gaat peilen.
-\autocite{Colicev2023}
-\\
-\\
+\newline\\
+De marketing trechter bestaat dus uit \textbf{3 fasen}. De \textbf{fase vóór de aankoop} waar bijvoorbeeld merkbekendheid aanbod komt, de \textbf{fase van de aankoop} en wat de klant heeft doen overtuigen om iets aan te kopen en de \textbf{fase na de aankoop} dat onder andere klanttevredenheid en loyaliteit gaat peilen.
+\newline\\
 Een merk gaat dan op maat gemaakte marketingstrategieën ontwerpen die passen bij elke fase van de trechter.
+\newline
 \autocite{Colicev2023}
 
-\section{Hoe kunnen merken gebruik maken van NFTs doorheen de fasen van de marketing trechter?}
-\label{sec:gebruik-nfts-markertingtrechter}
+\subsubsection{Toepassen van nieuwe marketingstrategieën met NFTs}
+\label{sec:toepassen-nieuwe-marketingstrategieën}
 We bouwen verder op het idee dat Non-Fungible Tokens (NFTs) kunnen dienen als op zichzelf staande onderdelen van een merk en kracht kunnen geven aan het bouwen van online gemeenschappen. 
-\\
-\\
-Volgende figuur toont aan hoe merken de kracht van NFTs kunnen benutten om consumenten doorheen de hele marketing trechter te beïnvloeden. 
-\begin{figure}
+\newline\\
+Volgende figuur toont aan hoe merken de kracht van NFTs benut kunnen worden om consumenten doorheen de hele marketing trechter te beïnvloeden. 
+\begin{figure}[H]
     \centering
-    \includegraphics{}
-    \caption{De marketing trechter}
-    \label{fig:my_label}
+    \includegraphics[width=0.9\textwidth]{images/nft-marketing/marketing-funnel.png}
+    \caption{De fasen van de marketing trechter en hoe NFTs benut kunnen worden doorheen elke fase. \newline Source: \autocite{Colicev2023} }
+    \label{fig:marketing-trechter}
 \end{figure}
+
 \subsection{De fase voor de aankoop (Pre-purchase stage)} 
 \label{sec:fase-voor-de-aankoop}
 Het begint bij het creëren van een bepaalde houding, gevoel of een beeld van het merk, met de bedoeling dit over te brengen naar de consument zodat ze dit later kunnen herkennen en herinneren in de aankoop fase. Om dit voor elkaar te krijgen, moeten merken hun inspanningen op vlak van NFTs richten op het creëren van merkbekendheid door hun troeven op tafel te gooien.
