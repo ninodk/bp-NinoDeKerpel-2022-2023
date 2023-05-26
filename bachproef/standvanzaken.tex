@@ -274,10 +274,9 @@ Het gevolg van vertraging bij communicatie kan gevolgen hebben op de algemene pr
 
 \subsubsection{Oplossing voor een dubbele uitbesteding}
 \label{sec:oplossing-dubbele-uitbesteding}
-De oplossing voor het dubbele uitbesteding is wat Satoshi Nakamoto heeft uitgevonden in 2008, namelijk blokken aanmaken via het Proof-of-Work (PoW) consensus mechanisme, waardoor de tijd gecontroleerd kan worden tussen het aanmaken van elke blok. Echter heeft Satoshi niet per se het Proof-of-Work (PoS) uitgevonden, hij heeft het enkel gebruikt om dit problleemop te lossen. 
+De oplossing voor het dubbele uitbesteding is wat Satoshi Nakamoto heeft uitgevonden in 2008, namelijk blokken aanmaken via het Proof-of-Work (PoW) consensus mechanisme, waardoor de tijd gecontroleerd kan worden tussen het aanmaken van elke blok. Echter heeft Satoshi niet per se het Proof-of-Work (PoS) uitgevonden, hij heeft het enkel gebruikt om dit probleem op te lossen. Adam Back schreef het idee in \textcite{Back2002} waar hij het Proo-of-work systeem de naam Hashcash gaf. Een verdere uitleg over het Proof-of-Work (PoS) consensus mechanisme wordt uitgelegd in subsectie \ref{subsubsec:proof-of-work}.
 \newline\\
-Het voorstel beschreven in \textcite{Nakamoto2008} luidt dat transacties aangeduid worden met een tijdstip. Dit gebeurd door middel van een hashcode dat een document vormt, dat op een steeds lopende ketting wordt geplaatst, dat niet gewijzigd kan worden zonder al het werk opnieuw te doen.
-Op het moment dat het probleem zich voordoet, is het belangrijk dat validators overeenkomen in welke volgorde ze deze transacties gaan uitvoeren. Ze moeten bepalen welke van hen als eerste aan de beurt komt, geldig wordt verklaard, en welke als tweede komt die uiteindelijk geweigerd moet worden.
+In het kort beschrijft \textcite{Nakamoto2008} dat transacties worden aangeduid met een tijdstip in de vorm van een hashcode, die overeenkomt met een uniek document. Dat unieke document wordt eenmaal geverifieerd en op de lopende ketting geplaatst, waar steeds nieuwe blokken aan worden toegevoegd. De regel van de langste ketting bewijst dat transacties chronologisch opvolgen, maar dit betekent ook dat de ketting met de meeste CPU-kracht de overhand heeft. Als de meerderheid van de nodes of computers in het netwerk geen kwaadwillende intenties heeft, zullen ze constant nieuwe blokken genereren op de langste ketting en zullen de aanvallers onvoldoende middelen hebben om de ketting aan te vallen.
 
 \subsection{Architectuur}
 \label{sec:blockchain-architectuur}
@@ -291,17 +290,15 @@ Het integreren van Cryptografische Hash Functies (CHFs) zijn noodzakelijk om blo
 
 \subsubsection{Wat is Hashen?}
 \label{sec:wat-is-hashen}
-Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gegevens naar een code van een vooraf bepaalde en afgesproken grootte. Deze code noemen we een Hash(code). Een Hash is vergelijkbaar met een digitale vingerafdruk om toegang te verkrijgen tot die originele gegevens, en dient als een manier om de volledigheid en betrouwbaarheid van die gegevens te verifiëren. Je kan het vergelijken met een kluis waar (gevoelige) informatie in wordt opgeslagen, de hashcode die nodig is om deze te openen en toegang te krijgen tot die informatie.  
+Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gegevens naar een code van een vooraf bepaalde en afgesproken grootte. Deze code noemen we een Hash(code). 
 \newline
 \autocite{Ghiro2021}
 
 \subsubsection{Het gebruik van Hashen in blockchain}
 \label{sec:hashen-in-blockchain}
-Er bestaan verschillende soorten hashfuncties. Binnen de context van blockchain wordt de \textit{One-Way Hashing} gebruikt. Die wiskundige functie neemt een invoer aan gegevens, genereert een hashcode, vergelijkbaar met een vingerafdruk, maar waar er geen terugweg is naar de originele data. Zolang de invoer van de gegevens hetzelfde blijven, produceert het steeds dezelfde hashcode. Één verschil, al is het maar een letter, genereert een volledig andere uitkomst. Deze soort hash kan gebruikt worden om te controleren of twee vingerafdrukken overeenkomen met elkaar maar kan niet gebruikt worden om de initiële invoer te achterhalen aan de hand van de gekregen uitvoer. Wat bij andere wiskundige functies wel mogelijk is, zoals bijvoorbeeld encryptie.
+Een hashfunctie wordt ook wel een One-Way hashfunctie genoemd. Een hashfunctie wordt vaak gebruikt binnen de context van cryptografie of voor het opslaan van wachtwoorden in een database. Indien een database gekraakt wordt, krijgt de kraker alleen maar toegang tot een reeks van wachtwoorden in de vorm van hashcodes, waar de originele waarde niet mogelijk is te verkrijgen. De wiskundige functie neemt een invoer aan gegevens, genereert een hashcode, vergelijkbaar met een vingerafdruk, maar waar er geen terugweg is naar de originele data. Zolang de invoer van de gegevens hetzelfde blijven, produceert het steeds dezelfde hashcode. Één verschil, al is het maar een letter, genereert een volledig andere uitkomst. Een hash kan dus gebruikt worden om te controleren of twee vingerafdrukken overeenkomen met elkaar maar kan niet gebruikt worden om de initiële invoer te achterhalen aan de hand van de gekregen uitvoer. Bij encryptie functies is dit wel mogelijk. 
 \newline\\
-De hashcode als resultaat van een One-Way hashfunctie is heeft steeds dezelfde lengte. De lengte bepaald de veiligheid van het algoritme, en hoe groot de kans is om een "collision attack" te bekomen. Een cillision attack is waarbij twee verschillende invoer van gegevens dezelfde hashcode genereren.
-\newline\\
-Deze soort hashfunctie wordt ook gebruikt voor het bijhouden van wachtwoorden in een database. Indien een database gekraakt wordt, krijgt de kraker alleen maar toegang tot een reeks van wachtwoorden in de vorm van hashcodes, waar de originele waarde niet mogelijk is te verkrijgen.
+De hashcode als resultaat van een One-Way hashfunctie is heeft steeds dezelfde lengte. De lengte bepaald de veiligheid van het algoritme, en hoe groot de kans is om een "collision attack" te bekomen. Een collision attack is waarbij twee verschillende invoer van gegevens dezelfde hashcode genereren.
 \newline
 \autocite{Hawthorne2019}
 
@@ -317,7 +314,7 @@ Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie. \a
 \label{sec:consensus-protocollen}
 In deze studie is al eerder sprake geweest van consensus protocollen. Deze soort protocollen staan in voor de veiligheid, beheerbaarheid en schaalbaarheid van een blockchain netwerk. Er bestaan verschillende consensus mechanismen voor het valideren van transacties en het belonen van diegene die de inspanning levert. We bespreken er enkele verder in detail.
 \subsubsection{Proof-of-Work (PoW)}
-\label{sec:proof-of-work}
+\label{subsubsec:proof-of-work}
 Voor dit onderdeel halen we de uitvinder zelve, de publicatie zelve, die de blockchain technologie voor het eerst naar het publiek bracht, \textcite{Nakamoto2008}. De uitvinder Satoshi Nakamoto schreef dat het Proof-of-Work (PoS) mechanisme draait om het inlezen van een bepaalde waarde, dat wanneer het uit de hashfunctie komt, aan een gevraagd aantal voorloopnullen moet bevatten. Totdat deze waarde is gevonden, wordt een zogenaamde \textbf{"nonce"} in het blok steeds incrementeel verhoogd. Om dit even visueel voor te stellen, halen we er een afbeelding bij uit de publicatie van de mysterieuze man: \newline
 
 \begin{figure}[H]

@@ -203,4 +203,11 @@
   url          = {https://www.forbes.com/sites/vipinbharathan/2020/06/01/the-blockchain-was-born-20-years-before-bitcoin/?sh=6022dd5d5d71},
 }
 
+@Article{Back2002,
+  author = {Back, Adam and others},
+  title  = {Hashcash-a denial of service counter-measure},
+  url    = {http://www.hashcash.org/papers/hashcash.pdf},
+  year   = {2002},
+}
+
 @Comment{jabref-meta: databaseType:biblatex;}
