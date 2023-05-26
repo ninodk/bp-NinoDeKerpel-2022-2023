@@ -190,7 +190,7 @@ Een blockchain adres is te vergelijken met een bankrekeningnummer. Het is een un
 \label{sec:wat-is-een-publieke-private-sleutel}
 Een publieke sleutel kan men vergelijken met een e-mailadres, dat gebruikt wordt voor het versturen van crytpovaluta of digitale bezittingen naar een ander adres. Om een transactie te kunnen versturen moet de eigenaar een handtekening plaatsen onder de hashcode van de vorige transactie en de publieke sleutel van de nieuwe eigenaar, en deze toevoegen aan de nieuwe transactie. 
 \newline
-\autocite{}{Nakamoto2008}
+\autocite{Nakamoto2008}
 \newline\\
 Om iets te kunnen versturen moet men beschikken over een private sleutel, dat te vergelijken is met een wachtwoord die u toegang geeft tot uw bezittingen. 
 \newline
@@ -274,6 +274,9 @@ Het gevolg van vertraging bij communicatie kan gevolgen hebben op de algemene pr
 
 \subsubsection{Oplossing voor een dubbele uitbesteding}
 \label{sec:oplossing-dubbele-uitbesteding}
+De oplossing voor het dubbele uitbesteding is wat Satoshi Nakamoto heeft uitgevonden in 2008, namelijk blokken aanmaken via het Proof-of-Work (PoW) consensus mechanisme, waardoor de tijd gecontroleerd kan worden tussen het aanmaken van elke blok. Echter heeft Satoshi niet per se het Proof-of-Work (PoS) uitgevonden, hij heeft het enkel gebruikt om dit problleemop te lossen. 
+\newline\\
+Het voorstel beschreven in \textcite{Nakamoto2008} luidt dat transacties aangeduid worden met een tijdstip. Dit gebeurd door middel van een hashcode dat een document vormt, dat op een steeds lopende ketting wordt geplaatst, dat niet gewijzigd kan worden zonder al het werk opnieuw te doen.
 Op het moment dat het probleem zich voordoet, is het belangrijk dat validators overeenkomen in welke volgorde ze deze transacties gaan uitvoeren. Ze moeten bepalen welke van hen als eerste aan de beurt komt, geldig wordt verklaard, en welke als tweede komt die uiteindelijk geweigerd moet worden.
 
 \subsection{Architectuur}
