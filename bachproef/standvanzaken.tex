@@ -181,7 +181,7 @@ Hieronder een voorbeeld van hoe twee transacties dezelfde hoeveelheid middelen w
 
 \subsubsection{Oplossing voor een dubbele uitbesteding}
 \label{sec:oplossing-dubbele-uitbesteding}
-Satoshi Nakamoto kwam in 2008 met een oplossing voor dit probleem door blokken aan te maken met het Proof-of-Work (PoW) consensus mechanisme (\ref{subsubsec:proof-of-work}), waardoor de tijd gecontroleerd kan worden tussen het aanmaken van elke blok. De transactie wordt aangeduid met een tijdstip in de vorm van een hashcode dat gelinkt wordt aan een uniek document. Eens het document gevalideerd is wordt het op de lopende ketting geplaatst, waar steeds nieuwe blokken aan toegevoegd worden. \autocite{Nakamoto2008}
+Satoshi Nakamoto kwam in 2008 met een oplossing voor dit probleem door blokken aan te maken met het Proof-of-Work (PoW) consensus mechanisme (\ref{par:proof-of-work}), waardoor de tijd gecontroleerd kan worden tussen het aanmaken van elke blok. De transactie wordt aangeduid met een tijdstip in de vorm van een hashcode dat gelinkt wordt aan een uniek document. Eens het document gevalideerd is wordt het op de lopende ketting geplaatst, waar steeds nieuwe blokken aan toegevoegd worden. \autocite{Nakamoto2008}
 \newline\\
 \textbf{De regel van de langste ketting} bewijst dat transacties chronologisch op elkaar volgen en betekent dat de ketting met de meeste computerkracht de bovenhand heeft. Zolang de meerderheid van de nodes geen slechte bedoelingen heeft en nieuwe blokken blijft genereren op de langste ketting dan hebben aanvallers altijd onvoldoende middelen om de ketting te breken.
 \newline\\
@@ -189,31 +189,30 @@ De uitvinder van het Proof-of-Work (PoW) mechanisme is Adam Back die het eerst d
 
 \subsubsection{Consensus protocollen}
 \label{subsubsec:consensus-protocollen}
-Het kopiëren van data op computers lijkt iets zeer eenvoudig voor een gewone gebruiker. Het ontwerp van blockchain maakt dit (bijna) onmogelijk door het gebruik van consensus protocollen. Een consensus protocol staat in voor de veiligheid, beheerbaarheid en schaalbaarheid van een blockchain netwerk. We bespreken het Proof-of-Work (PoW) en Proof-of-Stake (PoS) mechanisme.
+Het kopiëren van data op computers lijkt iets zeer eenvoudig voor een gewone gebruiker. Het ontwerp van blockchain maakt dit (bijna) onmogelijk door het gebruik van consensus protocollen, die instaan voor de veiligheid, beheerbaarheid en schaalbaarheid. We bespreken het Proof-of-Work (PoW) en Proof-of-Stake (PoS) mechanisme.
 
 \paragraph{Proof-of-Work (PoW)}
 \label{par:proof-of-work}
-Het Proof-of-Work (PoW) mechanisme is een soort loterij waarbij het vinden van de \"golden nonce\" het winnende lot is voor miners. \textbf{Een miner} is een node die instaat voor het maken van nieuwe blokken in de ketting van het blockchain netwerk door complexe algoritmen te hanteren en wiskundige problemen op te lossen. Om die \"golden nonce\" te vinden moeten ze een cryptografische puzzel oplossen. Deze inspanning vraagt rekenkracht en verbruikt energie, en daarom probeert het consensus protocol miners te motiveren om deze puzzel op te lossen door hun te belonen met digitale munten zoals bijvoorbeeld bitcoins. Als bewijs van hun vondst en inspanning moeten ze dit doorvertellen aan alle andere nodes in het netwerk, vandaar de term Proof-of-Work (PoW). 
+Het Proof-of-Work (PoW) mechanisme is een soort loterij waarbij het vinden van de \textit{golden nonce} het winnende lot is voor miners. \textbf{Een miner} is een node die nieuwe blokken gaat maken en valideren. Om de \textit{golden nonce} te vinden moeten ze een cryptografische puzzel oplossen door complexe algoritmen uit te voeren. Een inspanning die veel rekenkracht en energie vraagt en daarom probeert het consensus protocol miners te motiveren door hun te belonen met bijvoorbeeld bitcoins. Hoe groter het netwerk, hoe moeilijker het is om het probleem op te lossen omdat de berekening rekening houdt met alle miners in het netwerk.
 \newline\\
-Hoe groter het netwerk is hoe moeilijker het wordt om het probleem op te lossen aangezien de berekening met alle miners in het netwerk rekening houdt, wat de blockchain moeilijk te kraken maakt. Een blok dat is aangemaakt kan niet meer aangepast worden zonder het werk volledig opnieuw te doen aangezien een nieuwe blok steeds gekoppeld wordt aan een vorige blok. De meerderheid van de nodes zouden akkoord moeten gaan om fraude te plegen en alle blokken te veranderen om effectief data op de blockchain te gaan wijzigen.
+De term Proof-of-Work (PoW) komt van het feit dat een miner een bewijs moet leveren van de vondst en inspanning door dit door te vertellen aan alle andere nodes in het netwerk.
 \newline\\
-Het minen of ontginnnen naar nonces is belangrijk om de tijd tussen de creatie van blokken te controleren. 
-\newline
+Eens een blok is aangemaakt kan die niet meer aangepast worden zonder alle andere blokken aan te passen, aangezien een nieuwe blok steeds gekoppeld wordt aan de vorige. De meerderheid van de nodes zou moeten beslissen om de ketting van blokken aan te vallen om effectie data op de blockchain te wijzigen. 
 \autocite{Ghiro2021, Taulli2022}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{images/wat-is-blockchain/proof-of-work-block-nonce.png}
-    \caption[Golden Nonce binnen een datablok]{Golden Nonce binnen een datablok. \newline Bron: \textcite{Nakamoto2008}}
+    \caption[Golden Nonce in een datablok]{Golden Nonce in een datablok. 
+    \newline Bron: \textcite{Nakamoto2008}}
     \label{fig:fig4_datablock-with-nonce}
 \end{figure}
-Het Bitcoin netwerk gebruikt het Proof-of-Work (PoW) consensus mechanisme en verbruikt enorm veel energie. \textcite{Gilbert2022} schreef in 2022 dat Bitcoin meer energie verbruikt dan wat Zweden op dat moment verbruikt. De ecologische voetafdruk van het mechanisme heeft dus nog wat werk te doen. De energie die nodig is om elke 10 minuten een nieuw blok te publiceren is afhankelijk van hoeveel miners zich op het netwerk bevinden.
+Het nadeel van het Proof-of-Work (PoW) consensus mechanisme is dat het enorm veel energie verbruikt. \autocite{Gilbert2022}
 
 \paragraph{Proof-of-Stake (PoS)}
 \label{par:proof-of-stake}
-Het Proof-of-Stake (PoS) mechanisme is sneller en verbruikt 99.95\% minder energie volgens \textcite{Nambiampurath2023}. Er is minder nood aan computerkracht om blokken van transacties te valideren op het netwerk. Een blok van transacties wordt goedgekeurd en toegevoegd aan de blockchain wanneer er een minimum aan validators het blok hebben gecontroleerd. In dit mechanisme spreken we van  \textbf{een validator} en niet van een miner. Om kans te maken als validator wordt er gevraagd hoeveel cryptovaluta men ervoor over heeft in te zetten en een tijdje vast te zetten. Dit wordt ook wel "staken" genoemd. Sommige Proof-of-Stake (PoS) protocollen kiezen ervoor om validators willekeurig te selecteren op basis hun inzet en sommige kiezen op basis van reputatie. Ze worden beloond voor hun werk met transactiekosten en/of nieuwe cryptovaluta die in het systeem wordt gecreëerd. Validators lopen het risico om hun inzet te verliezen als ze zich schuldig maken aan kwaadwillig gedrag, zoals het valideren van ongeldige transacties.
+Het Proof-of-Stake (PoS) mechanisme is sneller en verbruikt 99.95\% minder energie \autocite{Nambiampurath2023}. Er is minder nood aan computerkracht om blokken van transacties te valideren op het netwerk. Een blok van transacties wordt goedgekeurd wanneer een minimum aan validators het blok hebben gevalideerd. In dit mechanisme spreken we van \textbf{een validator} en niet van een miner. Een node moet crypto munten inzetten of "staken" om kans te maken om als validator te werk te gaan. Sommige protocollen kiezen ervoor om validators willekeurig te selecteren op basis hun inzet en sommige kiezen op basis van reputatie. Ze worden beloond voor hun werk met transactiekosten en/of nieuwe crypto munten die in het ecosysteem worden gecreëerd. Validators lopen  het risico om de inzet te verliezen als ze zich niet gedragen binnen het netwerk door bijvoorbeeld ongeldigde transacties te valideren.
 \newline
-Het Ethereum netwerk gebruikt dit consensus mechanisme.
 \autocite{Taulli2022, Ghiro2021}
 
 \subsection{Architectuur}
@@ -236,14 +235,9 @@ Hashen is een proces voor het omvormen van een willekeurige hoeveelheid aan gege
 \label{sec:gebruik-hashfunctie-blockchain}
 Een (One-Way) hashfunctie wordt vaak gebruikt binnen cryptografie of voor het opslaan van wachtwoorden in een database. Het neemt een invoer aan gegevens en genereert een hashcode waar er geen terugweg is naar de originele data. Het kleinste verschil in de invoer van gegevens genereert een andere hashcode, en kan dus gebruikt om elke manipulatie of wijziging aan de oorspronkelijke gegevens op te sporen. 
 \newline\\
-In blockchain wordt de SHA-256 hashfunctie gebruikt om de gegevens veilig en onvervalsbaar te maken. Het genereert voor elke transactie en elke verandering in de gegevens een unieke hashcode. Een blok in een blockchain die een reeks van transacties bevat wordt ook nog eens gekenmerkt door een unieke hashcode, die opgeslagen wordt in de volgende blok. Elke blok is dus gekoppeld aan de vorige met behulp van die hashcode en creëert dus een ketting van blokken. Deze koppeling van blokken creëert een onbreekbare keten waarbij elke verandering in een blok een verschil veroorzaakt in de hash, en dus als een domino-effect alle opeenvolgende blokken ongeldig verklaard. 
-\newline\\
-De hashcode als resultaat van een One-Way hashfunctie is steeds dezelfde lengte en bepaald de veiligheid van het algoritme en hoe groot de kans is dat twee verschillende invoer van gegevens dezelfde hashcode kan genereren.
-\newline\\
-Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie.
+Binnen een blockchain krijgt elke blok van transacties en elke transactie een hashcode. De hashcode van een blok wordt opgeslagen in de volgende blok en creëert dus een ketting van blokken. Elke blok is dus gekoppeld aan de vorige met behulp van een hashcode. Het proberen wijzigen van een blok laat een nieuwe hashcode genereren en veroorzaakt dus een domino-effect dat alle opeenvolgende blokken ongeldig verklaard. Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie.
 \newline
 \autocite{Hawthorne2019, Ghiro2021}
-
 
 \section{Beheer van digitale valuta en goederen}
 \subsection{Wat is een Crypto Exchange?}
@@ -268,27 +262,37 @@ Een smart contract is een computerprogramma dat is ontworpen om automatisch, tra
 
 \subsection{Token standaarden}
 \label{subsec:token-standaarden}
-We nemen de tokenstandaarden ERC-20, ERC-721 en ERC-1155 onder de loep en bespreken hun protocol betrekking heeft op de opbouw van NFTs.
-\subsubsection{ERC721 Token standaard}
+We bespreken enkele token standaarden en hun protocol binnen het ecosysteem van de Ethereum blockchain. De afkorting ERC staat voor Ethereum Request for Comment.
+
+\subsubsection{ERC-721 Token standaard}
 \label{subsubsec:ERC721-standaard}
-Het ERC-721 standaardcontract of Ethereum Request for Comment op de Ethereum blockchain is een protocol voor de manier waarop NFTs gecreëerd en beheerd kunnen worden. Het bevat de vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-721 standaard. Deze functies omvatten onder andere het maken van unieke tokens of NFTs, het toewijzen van de juiste eigenaar aan deze tokens, het overdragen van tokens tussen adressen, het opvragen van tokengegevens en het controleren van eigendomsrechten. 
+Het ERC-721 standaard contract op de Ethereum blockchain is een protocol voor de manier waarop NFTs gecreëerd en beheerd kunnen worden. Het bevat vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-721 standaard. Het laat toe unieke tokens of NFTs te maken, de eigenaar toewijzen van deze tokens, het overdragen van tokens tussen adressen, het opvragen van gegevens over de token en het controleren van eigendomsrechten. 
 \newline\\
-Door het IERC721-interfacecontract te volgen, kan een ontwikkelaar een NFT Smart Contract maken dat compatibel is met andere applicaties en platforms die de ERC-721-standaard ondersteunen. Hierdoor kunnen NFTs naadloos worden uitgewisseld en gebruikt binnen het bredere ecosysteem van Ethereum. Hieronder het protocol, geschreven in de Solidity programmeertaal. \autocite{Wang2021}
-\newline\\
-Het smart contract is in bijlage te vinden. (\ref{apxsubsec:erc721-token-standaard})
-\subsubsection{ERC-20 Token standaard}
-\label{subsubsec:ERC20-standaard}
-Het ERC-20 contract (of Ethereum Request for Comment 20) is een technische standaard voor het creëren en beheren voor Fungible tokens op de Ethereum blockchain. Fungible tokens zijn tokens die gelijk zijn aan elkaar, zowel qua type als waarde. Ze zijn dus onderling uitwisselbaar zijn, wat betekent dat elke eenheid van de token gelijkwaardig is aan elke andere eenheid van dezelfde token. 
-\newline\\
-Het contract specificeert de vereiste functies en gebeurtenissen die een Smart Contract moet implementeren om te voldoen aan de ERC-20-standaard. Deze functies omvatten onder andere het beheren van de balans van tokens, het overdragen van tokens tussen adressen, het controleren van de voorraad van de token en het goedkeuren van andere adressen om tokens namens de eigenaar uit te geven. Dit contract laat ontwikkelaars toe compatibele tokens te maken die kunnen gebruikt worden in verschillende Ethereum-applicaties en platformen. Deze standaard heeft bijgedragen aan de adoptie van tokens en de ontwikkeling van een steeds bredere gedecentraliseerde economie. 
+Het interface contract IERC721 stelt een ontwikkelaar in staat een NFT Smart Contract te schrijven dat compatibel is met andere gedecentraliseerde applicaties (dApps) die de ERC-721 standaard ondersteunen. Dit wilt zeggen dat NFTs naadloos kunnen worden uitgewisseld, gebruikt en overgedragen binnen het ecosysteem van de Ethereum blockchain.
 \newline
 \autocite{Wang2021}
+\newline\\
+In bijlage (\ref{apxsubsec:erc721-token-standaard}) staat het ERC-721 standaard contract uitgeschreven in de Solidity programmeertaal. 
+
+\subsubsection{ERC-20 Token standaard}
+\label{subsubsec:ERC20-standaard}
+Het ERC-20 standaard contract op de Ethereum blockchain is een protocol voor de manier waarop cryptovalua's of 'Fungible' tokens gecreëerd en beheerd kunnen worden. 'Fungible' tokens zijn tokens die gelijk zijn aan elkaar, zowel qua type als waarde, en zijn dus onderling uitwisselbaar zijn zoals bitcoins. Het bevat vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-20 standaard. Het laat toe de balans van tokens te beheren, tokens over te dragen tussen adressen, de voorraad te controleren van de token en de toelating te geven aan de eigenaar om tokens uit te geven.
+\newline\\
+Het stelt ontwikkelaars in staat compatibele tokens te maken die gebruikt kunnen worden in verschillende dApps binnen het ecosysteem van de Ethereum blockchain. Deze standaard heeft bijgedragen tot de adoptie van tokens en de ontwikkeling van een steeds bredere gedecentraliseerde economie. 
+\newline
+\autocite{Wang2021}
+\newline\\
+In bijlage (\ref{apxsubsec:erc20-token-standaard}) staat het ERC-20 standaard contract uitgeschreven in de Solidity programmeertaal. 
 
 \subsubsection{ERC-1155 Multi Token standaard}
 \label{subsubsec:ERC721-standaard}
-De Multi Token standaard vertegenwoordigt de combinatie van zowel Fungible als Non-Fungible Tokens. ERC-1155 biedt een interface die meerdere tokens kan aannemen. In tegenstelling tot de vorige token standaarden, waarbij slechts één type token in steeds verschillende contracten kon gepubliceerd worden, breidt deze standaard de functionaliteit uit en door onafhankelijke en verschillende soorten van tokens te vertegenwoordigen. 
+Het ERC-1155 Multi Token standaard contract op de Ethereum blockchain is een protocol voor het combineren van Fungible als Non-Fungible Tokens (NFTs). ERC-1155 biedt een interface die meerdere tokens kan aannemen. 
+\newline\\
+In tegenstelling tot de vorige token standaarden waarbij slechts één type token gecreëerd kon worden gaat deze standaard de functionaliteit gaan uitbreiden door onafhankelijke en verschillende soorten van tokens te vertegenwoordigen. 
+\newline
 \autocite{Wang2021}
-Het smart contract is in bijlage te vinden. (\ref{apxsubsec:erc1155-token-standaard})
+\newline\\
+In bijlage (\ref{apxsubsec:erc1155-token-standaard}) staat het ERC-1155 Multi Token standaard contract uitgeschreven in de Solidity programmeertaal. 
 
 \section{NFT of Non-Fungible Token}
 \label{sec:non-fungble-token}
@@ -306,7 +310,7 @@ Een NFT is een type van een cryptovaluta dat afgeleid is van Smart Contracts van
 \newline
 \autocite{Wang2021}
 
-\subsection{Verschil tussen Fungible en Non-Fungible Tokens (NFTs)}
+\subsection{Het verschil met Fungible tokens}
 \label{subsec:verschil-fungible-non-fungible}
 Een NFT is een unieke token en dus niet hetzelfde als een digitale token van een cryptovaluta zoals een Bitcoin. Één bitcoin is niet verschillend van een andere en dus 'fungible' of inwisselbaar. Van een NFT kunnen er geen dezelfde zijn. Een NFT kan wel aangekocht worden door middel van een cryptovaluta's.
 \newline\\
