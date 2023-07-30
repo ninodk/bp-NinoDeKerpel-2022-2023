@@ -5,6 +5,8 @@
 
 \documentclass[dutch,dit,thesis]{hogentreport}
 
+
+
 % TODO:
 % - If necessary, replace the option `dit`' with your own department!
 %   Valid entries are dbo, dbt, dgz, dit, dlo, dog, dsa, soa
@@ -15,20 +17,13 @@
 \usepackage{listings}
 
 
+
 %% Pictures to include in the text can be put in the graphics/ folder
 \graphicspath{{graphics/}}
 
 %% For source code highlighting, requires pygments to be installed
 %% Compile with the -shell-escape flag!
 \usepackage[section]{minted}
-\usepackage[toc, acronym]{glossaries}
-\makeglossaries
-\newglossaryentry{maths}
-{
-    name=mathematics,
-    description={Mathematics is what mathematicians do}
-}
-\newacronym{gcd}{GCD}{Greatest Common Divisor}
 \usemintedstyle{solarized-light}
 \definecolor{bg}{RGB}{253,246,227} %% Set the background color of the codeframe
 
@@ -142,9 +137,7 @@
 % Als je een lijst van afkortingen of termen wil toevoegen, dan hoort die
 % hier thuis. Gebruik bijvoorbeeld de ``glossaries'' package.
 % https://www.overleaf.com/learn/latex/Glossaries
-\clearpage
-\printglossary[title=Begrippenlijst, toctitle=Begrippenlijst, type=\acronymtype]
-\printglossary
+
 
 %---------- Kern ---------------------------------------------------------------
 
