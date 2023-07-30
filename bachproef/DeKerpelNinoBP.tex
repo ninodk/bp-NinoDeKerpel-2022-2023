@@ -14,12 +14,20 @@
 \usepackage{lipsum} % For blind text, can be removed after adding actual content
 \usepackage{listings}
 
+
 %% Pictures to include in the text can be put in the graphics/ folder
 \graphicspath{{graphics/}}
 
 %% For source code highlighting, requires pygments to be installed
 %% Compile with the -shell-escape flag!
 \usepackage[section]{minted}
+\usepackage[toc]{glossaries}
+\makeglossaries
+\newglossaryentry{maths}
+{
+    name=mathematics,
+    description={Mathematics is what mathematicians do}
+}
 \usemintedstyle{solarized-light}
 \definecolor{bg}{RGB}{253,246,227} %% Set the background color of the codeframe
 
@@ -105,6 +113,8 @@
 
 %% Generates title page content
 \maketitle
+
+
 \hypersetup{pageanchor=true}
 
 \input{voorwoord}
@@ -131,6 +141,10 @@
 % Als je een lijst van afkortingen of termen wil toevoegen, dan hoort die
 % hier thuis. Gebruik bijvoorbeeld de ``glossaries'' package.
 % https://www.overleaf.com/learn/latex/Glossaries
+\clearpage
+
+\printglossary[title=Begrippenlijst, toctitle=Begrippenlijst]
+
 
 %---------- Kern ---------------------------------------------------------------
 
@@ -184,5 +198,6 @@ Het onderwerp van deze bachelorproef is gebaseerd op een onderzoeksvoorstel dat 
 
 \setlength\bibitemsep{2pt} %% Add Some space between the bibliograpy entries
 \printbibliography[heading=bibintoc]
+
 
 \end{document}
