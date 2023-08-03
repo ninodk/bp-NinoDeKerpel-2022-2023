@@ -322,7 +322,7 @@ Een marketeer gaat vaak iets uitleggen met de bedoeling er zelf brood mee te ver
 
 \subsubsection{Het verleden herhaalt zich}
 \label{subsubsec:verleden-herhaalt-zich}
-Vanaf de eerste dag van Facebook hadden jongeren al reeds een profiel aangemaakt, omdat ze natuurlijk "tech savy" of technisch aangelegd waren. "Het heeft tien jaar geduurd eer dat de bomma Facebook had, die nog steeds denkt dat ze u een privé bericht stuurt maar het eigenlijk op uw tijdlijn plaatst, en dus daar nog fouten mee maakt. Ik denk dat we nu hetzelfde gaan meemaken. Er is al een grote groep die er vertrouwd mee is, en het gaat nog vele jaren duren eer dat het de normale gang van zaken is".
+Vanaf de eerste dag van Facebook hadden jongeren al reeds een profiel aangemaakt, omdat ze natuurlijk "tech savy" of technisch aangelegd waren. "Het heeft tien jaar geduurd eer dat de bomma Facebook had, die nog steeds denkt dat ze u een privé bericht stuurt maar het eigenlijk op uw tijdlijn plaatst, en dus daar nog fouten mee maakt. Ik denk dat we nu hetzelfde gaan meemaken. Er is al een grote groep die er vertrouwd mee is, en het gaat nog vele jaren duren eer dat het de normale gang van zaken is.
 
 \subsection{Use cases}
 \label{subsec:use-cases}
@@ -331,7 +331,20 @@ Web32 gebruikt NFTs om korting te geven op toekomstige tickets voor evenementen 
 
 \subsubsection{Digitale kraskaarten}
 \label{subsubsec:nft-kraskaarten}
-A.P/Studio kwam met het idee een script te schrijven die een unieke digitale portemonnee of wallet ging genereren met daarin een NFT. Het script werd verwikkeld in een fysiek kaartje, vergelijkbaar met een bankkaart, waarbij de inloggegevens onder een kraslaagje verschuild zat. Deze unieke wallets werden uitgedeeld aan verzamelaars. Dit is een creatief voorbeeld om nieuwe concepten ontvankelijk te maken voor een nieuw publiek.
+A.P/Studio kwam met het idee een script te schrijven die een unieke digitale wallet ging genereren met daarin een NFT. Het script werd verwikkeld in een fysiek kaartje, vergelijkbaar met een bankkaart, waarbij een \textit{seed phrase} onder een afkrasfolie verschuild zat. Deze unieke wallets werden uitgedeeld op een Web32 evenement aan verzamelaars. Dit is een creatief voorbeeld om nieuwe concepten ontvankelijk te maken voor een nieuw publiek.
+
+\paragraph{Veiligheid}
+\label{par:veiligheid-digitale-kraskaarten}
+Ik sprak met mijn co-promotor Wim Van Renterghem over het idee van digitale kraskaarten en buiten dat het een origineel en creatief idee is, was het volgens hem niet veilig. "Ik heb bij alles omtrent Web3 de ingesteldheid dat het niet nodig zou moeten zijn om iemand anders te vertrouwen, dat ik enkel het systeem hoef te vertrouwen, de wiskunde, de cryptografie. Dat was niet zo bij Web32."
+\newline\\
+Het krijgen van een kaartje met een seed phrase lijkt veilig, zeker omdat er een afkrasfolie op zit, maar die kaartjes zijn gedrukt zonder folie, dus iemand heeft een document staan op de computer waarin die private keys te lezen zijn. Het kan goed zijn dat die persoon het bestand direct heeft verwijderd, maar er kan altijd een virus of keylogger of plakbord-observer geweest zijn waar hij zelf geen weet van heeft die deze seed phrases kon uitlezen.
+\newline\\
+Het grote probleem ermee dat iemand deze seed phrase bemachtigt is niet dat deze persoon de NFT in handen krijgt, maar dat je een NFT transfer enkel kan uitvoeren met Ether op je account, en stap 1 van het afhalen van je NFT dus het versturen van Ether naar een mogelijks gecompromitteerd adres. Indien dit opzettelijk zo opgezet zou zijn, zouden we dit een honeypot noemen.
+\newline\\
+Een betere manier is natuurlijk via smart contracts, je maakt een lijst met codes aan die in te wisselen zijn bij een smart contract voor een NFT. Deze print je dan op het kaartje onder de folie. Je roept dan een functie aan op het smart contract met deze code, en als deze correct is en nog niet gebruikt, krijg je je NFT. Je kan natuurlijk de codes niet gewoon opslaan in je smart contract want dan kunnen die simpelweg uitgelezen worden. Deze moeten gehashed worden (enkel de hashes worden verstuurd naar het smart contract!), zodat enkel verificatie gedaan kan worden.
+\newline\\
+Op deze manier heeft Wim het alvast aangepakt voor hun NFTs voor LAN parties en hackatons bij Howest.
+
 
 \subsubsection{Digitale momentopnames}
 \label{subsubsec:digitale-momentopnames}
@@ -341,19 +354,23 @@ Kunst evenementen, optredens of momentopnames die moeilijk in een fysiek tastbaa
 
 \subsubsection{NFTs als oplossing voor praktische of logistieke problemen}
 \label{subsubsec:use-case-nft-behangpapier}
-PLUS-ONE Gallery ging al eens te werk met een kunstenaar waarbij het werk vaak geïntegreerd werd als behangpapier. Voor een verzamelaar is het minder aantrekkelijk om gewoon een stuk behangpapier te kopen. Het geeft minder vrijheid in het feit dat de verzamelaar misschien ooit wilt verhuizen, verbouwen of eventueel het werk wilt doorverkopen. Een oplossing hiervoor is het bronbestand registreren op de blockchain in de vorm van een NFT. De waarde zit in de NFT, die verkocht wordt aan de verzamelaar. In het Smart Contract van de NFT kan een reproductierecht worden toegevoegd dat toelaat het te integreren als behangpapier. De waarde van het behangpapier aan uw muur is louter de productiekost van het papier en de echte waarde van het kunstwerk zit in de NFT. Het geeft de verzamelaar het recht om het werk te restaureren of het reproductierecht en het bronbestand door te verkopen. De verzamelaar krijgt op die manier het werk concreter in handen louter dan een papieren certificaat dat toelaat om het nog eens af te printen en aan de muur te hangen. 
+PLUS-ONE Gallery ging al eens te werk met een kunstenaar waarbij het werk vaak geïntegreerd werd als behangpapier. Voor een verzamelaar is het minder aantrekkelijk om gewoon een stuk behangpapier te kopen want het geeft minder vrijheid in het feit dat de verzamelaar misschien ooit wilt verhuizen, verbouwen of eventueel het werk wilt doorverkopen. Een oplossing hiervoor is het bronbestand als NFT registreren op de blockchain waarbij de echte waarde van het kunstwerk in de NFT zit die verkocht wordt aan de verzamelaar, en de waarde van het behangpapier aan uw muur louter de productiekost is van het papier. 
+\newline\\
+In het Smart Contract van de NFT kan een reproductierecht worden toegevoegd dat toelaat het te integreren als behangpapier. Het geeft de verzamelaar het recht om het werk te restaureren of het reproductierecht en het bronbestand door te verkopen. De verzamelaar krijgt op die manier het werk concreter in handen louter dan een papieren certificaat dat toelaat om het nog eens af te printen en aan de muur te hangen. 
 
-\subsubsection{Gebruik van NFTs kan de ecologische voetafdruk verminderen}
+\subsubsection{NFT als oplossing voor de ecologische voetafdruk}
 \label{subsubsec:use-case-nfts-ecologische-voetafdruk}
-De Amerikaanse kunstenaar Frank Stella die bekend is om zijn grote sculpturen begon met het verkopen van 3D objecten van zijn sculpturen als NFT. Omdat het verzenden van zo een groot sculptuur vanuit Amerika een hoop geld kost en enorm vervuilend is aangezien het verscheept moet worden, ging de NFT de effectieve waarde van het sculptuur bevatten en dienen als ontwerpplan dat het recht geeft het te laten produceren door een lokale fabrikant. De verzamelaar hoeft zo geen kosten te maken voor het te laten verzenden, verzekeren of in te voeren. Buiten het feit dat het kosten bespaart en de planeet niet vervuild, blijft op die manier het eindresultaat van het kunstwerk nog open. Het reproductierecht van de NFT geeft de verzamelaar de vrijheid om te kiezen hoe groot of uit welk materiaal het kan worden gemaakt. Thomas met een interessante anekdote: "heeft de verzamelaar tijdelijk niet veel plaats, dan kan het bijvoorbeeld door een lokale fabrikant worden geproduceerd in plastiek in een kleiner formaat. Beslist de verzamelaar te verhuizen naar een groter huis en het sculptuur in zijn ware grootte in het brons te laten vergieten en in het midden van zijn tuin te plaatsen, dan heeft hij alle vrijheid om dat te doen". 
+De Amerikaanse kunstenaar Frank Stella die bekend is om zijn grote sculpturen begon met het verkopen van 3D objecten van zijn sculpturen als NFT. Omdat het verzenden van zo een groot sculptuur vanuit Amerika een hoop geld kost voor de verzamelaar en enorm vervuilend is aangezien het verscheept moet worden, ging de NFT de effectieve waarde van het sculptuur bevatten en dienen als ontwerpplan dat het recht geeft het te laten produceren door een lokale fabrikant. De verzamelaar hoeft zo geen kosten te maken voor het te laten verzenden, verzekeren of in te voeren. Buiten het feit dat het kosten bespaart en de planeet niet vervuild, blijft op die manier het eindresultaat van het kunstwerk nog open. Het reproductierecht van de NFT geeft de verzamelaar de vrijheid om te kiezen hoe groot of uit welk materiaal het kan worden gemaakt. 
+\newline\\
+Thomas met een grappige anekdote: "heeft de verzamelaar tijdelijk niet veel plaats, dan kan het bijvoorbeeld door een lokale fabrikant worden geproduceerd in plastiek in een kleiner formaat. Beslist de verzamelaar te verhuizen naar een groter huis en het sculptuur in zijn ware grootte in het brons te laten vergieten en in het midden van zijn tuin te plaatsen, dan heeft hij alle vrijheid om dat te doen". 
 \newline\\
 De kunstenaar gaat een dialoog aan met de verzamelaar die impact heeft op het eindresultaat van het kunstwerk. Het biedt vrijheid voor de verzamelaar, die het verder leven van het kunstwerk in handen heeft door mogelijks zelf unieke varianten te creëren. 
 \newline\\
-Dit gegeven wordt gefaciliteerd door het concept van NFTs dat tegelijk past in de huidige tijdsgeest door de aanwezigheid van gamificatie, iets wat opnieuw past binnen onze generatie. Thomas voegt er aan toe: "we zijn opgegroeid met platformen waar we dingen zelf kunnen personaliseren, zoals onze eigen sociale media pagina's".
+Dit gegeven wordt gefaciliteerd door het concept van NFTs dat tegelijk past in de huidige tijdsgeest door de aanwezigheid van gamificatie, iets wat ook eigen is aan onze generatie. Thomas voegt er aan toe: "we zijn opgegroeid met platformen waar we dingen zelf kunnen personaliseren, zoals onze eigen sociale media pagina's".
 
 \subsubsection{NFT en documentatie om schrapen van AI machines tegen te gaan}
 \label{subsubsec:use-case-nft-kunstwerk}
-Om tegen te gaan dat gegevens over een digitaal werk wordt opgeslagen in een AI databank kan er een module in de documentatie geschreven worden dat dit expliciet verbiedt, om zo het werk van de maker te beschermen. Het is interessant en belangrijk om over na te denken, als het schrijven van goede documentatie wanneer men iets doet op de blockchain of van iets een NFT maakt.
+Om tegen te gaan dat gegevens over een digitaal werk wordt opgeslagen in een AI databank kan er een module in een smart contract geschreven worden dat dit expliciet verbiedt, om zo het werk van de maker te beschermen. Het is interessant en belangrijk om over na te denken, als het schrijven van goede documentatie wanneer men iets doet op de blockchain of van iets een NFT maakt.
 
 \section{Koncept3: template van een gedecentraliseerde applicatie (dApp)}
 \label{sec:template-gedecentraliseerd-applicatie}
