@@ -126,8 +126,8 @@ Een blockchain adres is te vergelijken met een bankrekeningnummer. Het is een un
 \begin{figure}[h!]
     \centering
     \includegraphics[width=0.7\textwidth]{images/wat-is-blockchain/versturen-transactie.png}
-    \caption[Versturen transactie]{Het versturen van een transactie waarbij de handtekening van de hash van de vorige transactie samen met de publieke sleutel van de ontvanger wordt meegegeven.}
-    \source{\textcite{Nakamoto2008}}
+    \caption[Versturen transactie]{Het versturen van een transactie waarbij de handtekening van de hash van de vorige transactie samen met de publieke sleutel van de ontvanger wordt meegegeven.
+    \newline Bron: \autocite{Nakamoto2008}}
     \label{fig:versturen-transactie}
 \end{figure}
 \textbf{Een publieke sleutel} kan men vergelijken met een e-mailadres, dat gebruikt wordt voor het versturen van cryptovaluta of digitale bezittingen naar een ander blockchain adres. Om een transactie te kunnen versturen moet de zender een handtekening plaatsen onder de hashcode van de vorige transactie en de publieke sleutel van de nieuwe eigenaar, en deze toevoegen aan de nieuwe transactie. 
@@ -229,20 +229,19 @@ TODO
 \label{sec:wat-is-een-crypto-exchange}
 \subsection{Wat is een Wallet?}
 \label{sec:digitale portemonnee}
-Een digitale portemonnee of wallet is een plaats waar digitale bezittingen zoals cryptovaluta of NFTs worden bijgehouden. Een eerste soort digitale portemonnee is een \textbf{Hot Wallet} waar cryptovaluta's gemakkelijk worden opgeslaan op een crypto platform of exchange. Dit is niet zonder risico's als er een probleem zich voordoet. Als uw cryptovaluta's verloren gaan, dan is dit niet omkeerbaar, wat bij traditionele banken wel het geval is die stortingen dekt met een verzekering. Een \textbf{Cold Wallet} daarentegen is een fysiek apparaat, vergelijkbaar met een USB-stick, dat vrij veilig is omdat er weinig tot geen verbinding is met het internet. Het nadeel is dan wel dat het uitvoeren van transacties moeilijker is.
+Een digitale portemonnee of wallet is een applicatie dat gebruikt wordt voor interactie met een blockchain netwerk en dient als opslagplaats voor uw transacties en digitale bezittingen waaronder identiteit gegevens, cryptovaluta's en NFTs. Een wallet is de enige bevoegdheid van uw gegevens.
 \newline
-\autocite{Taulli2022}
+\autocite{Sheridan2022}
 
 \section{Smart Contracts}
 \label{sec:smart-contracts}
-\subsection{Herkomst}
-\label{subsec:herkomst}
-Het idee van Smart Contracts kwam aan het licht door de nood aan het versnellen, verifiëren en uitvoeren van digitale onderhandelingen. Het Ethereum blockchain netwerk heeft gezorgd voor de verdere ontwikkeling en adoptie naar het blockchain systeem. Het stelt deelnemende partijen die elkaar niet vertrouwen of niet hoeven vertrouwen in staat om onderhandelingen uit te voeren die op een veilige en eerlijke manier kunnen gebeuren, zonder de nood aan een tussenpersoon of derde partij waarin men moet vertrouwen. 
 \subsection{Wat is een Smart Contract?}
 \label{subsec:wat-is-een-smart-contract}
-Een smart contract is een computerprogramma dat is ontworpen om automatisch, transparant en veilig te werken zonder tussenkomst van een derde partij. Het is gebaseerd op blockchain-technologie en maakt gebruik van cryptografie om de uitvoering van contractuele afspraken tussen partijen te waarborgen. Smart Contracts zijn geprogrammeerd om te reageren op specifieke gebeurtenissen en om automatisch acties uit te voeren op basis van vooraf bepaalde regels en voorwaarden. Ze worden vaak gebruikt in gedecentraliseerde applicaties (dApps) en zijn een belangrijk onderdeel van de blockchain-technologie.
+Een smart contract wordt gebruikt voor het overbrengen van gegevens, logica en regels binnen een blockchain netwerk. Het bestaat uit computer code dat ontworpen is om automatisch, transparant en veilig een transactie uit te voeren zonder tussenkomst van een derde partij. De code beschrijft de logica van een transactie die tussen twee partijen wordt uitgevoerd. 
+\newline\\
+Smart contracts vertrouwen op nodes om de gegevens van een digitale wallet te valideren en de parameters door te geven om de uitvoering van contractuele afspraken tussen partijen te waarborgen. Ze zijn geprogrammeerd om te reageren op specifieke gebeurtenissen en om automatische acties uit te voeren op basis van vooraf bepaalde regels en voorwaarden. Elke interactie met een smart contract wordt vastgelegd in een (data)blok op de ketting door de node die het smart contract heeft uitgevoerd. 
 \newline
-\autocite{Wang2021}
+\autocite{Wang2021,Sheridan2022}
 
 \subsection{Token standaarden}
 \label{subsec:token-standaarden}
@@ -252,7 +251,7 @@ We bespreken enkele token standaarden en hun protocol binnen het ecosysteem van 
 \label{subsubsec:ERC721-standaard}
 Het ERC-721 standaard contract op de Ethereum blockchain is een protocol voor de manier waarop NFTs gecreëerd en beheerd kunnen worden. Het bevat vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-721 standaard. Het laat toe unieke tokens of NFTs te maken, de eigenaar toewijzen van deze tokens, het overdragen van tokens tussen adressen, het opvragen van gegevens over de token en het controleren van eigendomsrechten. 
 \newline\\
-Het interface contract IERC721 stelt een ontwikkelaar in staat een NFT Smart Contract te schrijven dat compatibel is met andere gedecentraliseerde applicaties (dApps) die de ERC-721 standaard ondersteunen. Dit wilt zeggen dat NFTs naadloos kunnen worden uitgewisseld, gebruikt en overgedragen binnen het ecosysteem van de Ethereum blockchain.
+Het interface contract IERC721 stelt een ontwikkelaar in staat een NFT Smart Contract te schrijven dat compatibel is met andere gedecentraliseerde applicaties (DApps) die de ERC-721 standaard ondersteunen. Dit wilt zeggen dat NFTs naadloos kunnen worden uitgewisseld, gebruikt en overgedragen binnen het ecosysteem van de Ethereum blockchain.
 \newline
 \autocite{Wang2021}
 \newline\\
@@ -262,7 +261,7 @@ In bijlage (\ref{apxsubsec:erc721-token-standaard}) staat het ERC-721 standaard 
 \label{subsubsec:ERC20-standaard}
 Het ERC-20 standaard contract op de Ethereum blockchain is een protocol voor de manier waarop cryptovalua's of 'Fungible' tokens gecreëerd en beheerd kunnen worden. 'Fungible' tokens zijn tokens die gelijk zijn aan elkaar, zowel qua type als waarde, en zijn dus onderling uitwisselbaar zijn zoals bitcoins. Het bevat vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-20 standaard. Het laat toe de balans van tokens te beheren, tokens over te dragen tussen adressen, de voorraad te controleren van de token en de toelating te geven aan de eigenaar om tokens uit te geven.
 \newline\\
-Het stelt ontwikkelaars in staat compatibele tokens te maken die gebruikt kunnen worden in verschillende dApps binnen het ecosysteem van de Ethereum blockchain. Deze standaard heeft bijgedragen tot de adoptie van tokens en de ontwikkeling van een steeds bredere gedecentraliseerde economie. 
+Het stelt ontwikkelaars in staat compatibele tokens te maken die gebruikt kunnen worden in verschillende DApps binnen het ecosysteem van de Ethereum blockchain. Deze standaard heeft bijgedragen tot de adoptie van tokens en de ontwikkeling van een steeds bredere gedecentraliseerde economie. 
 \newline
 \autocite{Wang2021}
 \newline\\
@@ -495,11 +494,68 @@ Er is nood aan een technische en financiële basis om NFTs te kunnen creëren en
 NFTs zijn visueel aantrekkelijk, heel interactief en intuïtief zinvol voor gebruikers en kunnen de overgang naar Web3 toegankelijker maken naarmate de technologie toegankelijker wordt en het steeds meer gebruikers gaat aantrekken. Onderzoek is nodig om inzicht te verwerven en te begrijpen welke soort klanten geschikt zijn om NFTs aan te nemen. Mensen uit de generatie Z (1995 - 2010) is al meer bekend met nieuwe technologieën, hierbij kan het vlotter verlopen.
 \autocite{Colicev2023}
 
+\section{Ontwikkelen in Web3}
+\label{sec:ontwikkelen-in-web3}
+\subsection{Web3 frameworks en libraries}
+\label{subsec:web3-frameworks-en-libraries}
+Een bibliotheek of library is verschillend van een framework of raamwerk. Beide termen omvatten het beschikken over een basis aan reeds bestaande code die vaak gebruikte methodes voor onder andere authenticatie, user-interface of beveiliging beschikken. Het voordeel is dat op die manier projecten sneller ontwikkeld kunnen worden. 
+\newline\\
+Een library biedt meer controle over de manier van werken tijdens het schrijven van een programma. Terwijl een framework minder flexibel is en al een eigen gestroomlijnde manier van werken heeft en het enige wat men kan doen is overnemen en accepteren hoe het werkt. Dit is vergelijkbaar met het gebruiken van een API of Application Programming Interface waar een documentatie is geschreven van wat er mogelijk is om te doen. 
+\newline
+\autocite{Taulli2022}
+\newline\\
+Een Web3 bibliotheek overbrugt interacties tussen blockchains en smart contracts waardoor het mogelijk wordt om gedecentraliseerde applicaties (DApps) te ontwikkelen. Het vanzelfsprekend dat Web3 applicaties gebruik maken van blockchain technologie. De Ethereum blockchain wordt het meeste gebruikt en biedt de beste ervaring bij het ontwikkelen van DApps. 
+\newline\\
+We bespreken enkele meest gebruikte bibliotheken en raamwerken voor Web3. Het overgrote deel zijn geschreven in JavaScript of TypeScript.
+\newline
+\autocite{Sheridan2022}
+
+\subsubsection{Web3.js Library}
+\label{subsubec:web3js}
+De Web3.js bibliotheek biedt een reeks van methodes voor nodes om transacties af te handelen op het Ethereum blockchain netwerk. De bibliotheek werkt probleemloos samen met traditionele webapplicaties en desktop programma's. 
+\newline\\
+De bibliotheek zorgt voor de ondersteuning met Metamask, één van de meest bekendste digitale wallets, waarmee verbonden kan worden met het Ethereum blockchain netwerk.
+
+\subsubsection{Ethers.js Library}
+\label{subsubec:ethersjs}
+Deze bibliotheek bestaat uit verschillende modules die elk een specifieke rol hebben voor het verkrijgen van interactie met de Ethereum blockchain. We bespreken de vier voornaamste:
+\newline
+De module \textit{ethers.provide} zorgt voor het afhandelen van transacties. 
+\newline
+De module \textit{ethers.contract} helpt bij het implementeren en beheren van een smart contract.
+\newline
+De module \textit{ethers.utils} zorgt voor het opmaken en verwerken van gegevens door DApps.
+\newline
+De module \textit{ethers.wallet} zorgt voor het opzetten van verbindingen met Ethereum adressen.
+\newline
+\autocite{Taulli2022}
+
+\subsubsection{Truffle Framework}
+\label{subsubec:truffle-framework}
+\textit{Truffle} is een uitgebreid raamwerk dat gebruiksvriendelijke hulpprogramma's aanbiedt voor het maken, debuggen en implementeren van smart contracts voor het Ethereum blockchain netwerk. Het bevat ook een collectie van grafische user-interface (GUI) componenten.
+\newline\\
+Het is makkelijk te integreren met andere populaire raamwerken in de traditionele wereld van web ontwikkeling zoals \textit{React}, \textit{Angular} en \textit{Vue}.
+\newline
+\autocite{Taulli2022}
+
+\subsubsection{Hardhat Framework}
+\label{subsubec:hardhat-framework}
+Dit raamwerk maakt het mogelijk om gemakkelijk een marktplaats op te zetten voor het verhandelen van NFTs. Het neemt de complexiteit voor het beheren van digitale goeden in handen.
+\newline
+\autocite{Taulli2022}
+
+\subsubsection{OpenZeppelin SDK Framework}
+\label{subsubec:openzeppelin-framework}
+\textit{OpenZeppelin} is geschreven in de Python programmeertaal en biedt componenten voor NFTs en andere tokens. Het beschikt over sterke ingebouwde beveiligingsmethodes en een eigen ontwikkelingomgeving, en maakt het gemakkelijk om over te schakelen naar een nieuwere versie van een smart contract.
+\newline
+\autocite{Taulli2022}
 
 \section{De Web3 Technologie Stack}
 \label{sec:web3-tech-stack}
 Een technologie stack houdt de hulpmiddelen in die nodig zijn voor het ontwikkelen van een applicatie.
+
 \subsection{MERN Technologie Stack}
+\label{subsec:mern-tech-stack}
 De MERN (\textbf{M}ongoDb, \textbf{E}xpress, \textbf{R}eact, \textbf{N}ode) stack wordt vaak gebruikt voor het ontwikkelen van complexe web applicaties en wordt gebruikt door bedrijven zoals Uber Eats, Meta en Walmart. 
 
 \begin{itemize}
@@ -541,7 +597,7 @@ Net zoals bij de evolutie van het internet is deze laag enorm gegroeid en geëvo
 
 \subsection{Layer 3}
 \label{sec:layer-3}
-De applicatielaag of Layer 3 is de werkplaats waar gedecentraliseerde applicaties (dApps) ontwikkeld worden en de protocollen die hun draaiend houden. Een groot deel van de ontwikkeling gaat naar NFTs, gedecentraliseerde spelletjes en financieringsmodellen (DeFi). Maar deze dApps kunnen eender wat zijn.
+De applicatielaag of Layer 3 is de werkplaats waar gedecentraliseerde applicaties (DApps) ontwikkeld worden en de protocollen die hun draaiend houden. Een groot deel van de ontwikkeling gaat naar NFTs, gedecentraliseerde spelletjes en financieringsmodellen (DeFi). Maar deze DApps kunnen eender wat zijn.
 \newline\\
 De gebruiker kom in contact met twee onderdelen van deze laag. Als eerste \textbf{de applicatie} zelf en als tweede \textbf{de uitvoering} van de applicatie dat het beheer van de regels en voorwaarden omvat die in smart contracts zijn opgesteld. De acties tussen de applicatie en de uitvoering worden steeds op elkaar afgestemd.
 \newline
