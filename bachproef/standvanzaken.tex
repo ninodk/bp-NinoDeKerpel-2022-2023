@@ -5,7 +5,6 @@
 % bijzonder aan wat de link is met het vorige en volgende hoofdstuk.
 
 % Pas na deze inleidende paragraaf komt de eerste sectiehoofding.
-\paragraph{}
 \section{Inleiding}
 In dit onderdeel van het onderzoek wordt een vergelijkende studie uitgevoerd op basis van een literatuurstudie. 
 
@@ -96,33 +95,49 @@ Verder in de studie praten we over validatie en veiligheid inzake consensus prot
     \label{fig:visueel-beeld-registratie-transactie}
 \end{figure}
 
+\subsubsection{Wat is een Digitale Wallet?}
+\label{subsubsec:digitale-wallet}
+Een digitale portemonnee of wallet is een applicatie dat gebruikt wordt voor interactie met een blockchain netwerk en dient als opslagplaats voor uw transacties en digitale bezittingen. Het kan onder andere verscheidene blockchain adressen bewaren, cryptovaluta's en digitale tokens. Een wallet is de enige bevoegdheid over uw gegevens.
+\newline
+\autocite{Sheridan2022}
 
-\subsubsection{Wat is een blockchain adres?}
-\label{subsubsec:wat-is-een-blockchain-adres}
+\paragraph{Wat is een blockchain adres?}
+\label{par:wat-is-een-blockchain-adres}
 Een blockchain adres bestaat uit een reeks alfanumerieke tekens, gegenereerd op basis van een publieke- en private sleutel, en is te vergelijken met een bankrekeningnummer. Het is een unieke identificatiecode die een gebruiker toelaat digitale bezittingen of tokens te verzenden en te ontvangen.
 \newline
 \autocite{Taulli2022}
 
-\subsubsection{Wat is een publieke en private sleutel?}
-\label{subsubsec:wat-is-een-publieke-private-sleutel}
+\paragraph{Wat is een publieke sleutel?}
+\label{par:wat-is-een-publieke-sleutel}
+Een publieke sleutel kan men vergelijken met een e-mailadres, dat gebruikt wordt voor het versturen van cryptovaluta's of digitale bezittingen naar een ander blockchain adres. Om een transactie te kunnen versturen moet de zender een handtekening plaatsen onder de hashcode van de vorige transactie en de publieke sleutel van de nieuwe eigenaar, en deze toevoegen aan de nieuwe transactie. 
+\newline
+\autocite{Nakamoto2008}
+
+\paragraph{Wat is een private sleutel?}
+\label{par:wat-is-een-private-sleutel}
+Een private sleutel is te vergelijken met een wachtwoord die u toegang geeft tot uw digitale bezittingen en u toelaat transacties te versturen.
+\newline
+\autocite{Taulli2022}
 \begin{figure}[h!]
     \centering
     \includegraphics[width=0.7\textwidth]{images/wat-is-blockchain/versturen-transactie.png}
-    \caption[Versturen transactie]{Het versturen van een transactie waarbij de handtekening van de hash van de vorige transactie samen met de publieke sleutel van de ontvanger wordt meegegeven.
+    \caption[Publieke -en private sleutel in de praktijk]{Het gebruik van een publieke -en private sleutel bij versturen van een transactie
     \newline Bron: \textcite{Nakamoto2008}}
     \label{fig:versturen-transactie}
 \end{figure}
-\textbf{Een publieke sleutel} kan men vergelijken met een e-mailadres, dat gebruikt wordt voor het versturen van cryptovaluta's of digitale bezittingen naar een ander blockchain adres. Om een transactie te kunnen versturen moet de zender een handtekening plaatsen onder de hashcode van de vorige transactie en de publieke sleutel van de nieuwe eigenaar, en deze toevoegen aan de nieuwe transactie. 
-\newline
-\autocite{Nakamoto2008}
-\newline\\
-\textbf{Een private sleutel} is te vergelijken met een wachtwoord die u toegang geeft tot uw digitale bezittingen en u toelaat transacties te versturen.
-\newline
 \textcite{Taulli2022}
+
+\subsubsection{Wat is een Smart Contract?}
+\label{subsubsec:wat-is-een-smart-contract}
+Een smart contract wordt gebruikt voor het overbrengen van gegevens, logica en regels binnen een blockchain netwerk. Het bestaat uit computercode dat ontworpen is om automatisch, transparant en veilig een transactie uit te voeren zonder tussenkomst van een derde partij. De code beschrijft de logica van een transactie die tussen twee partijen wordt uitgevoerd. 
+\newline\\
+Het vertrouwt op nodes om de gegevens van een digitale wallet te valideren en de uitvoering van contractuele afspraken tussen partijen te waarborgen. Ze zijn geprogrammeerd om te reageren op specifieke gebeurtenissen en om automatische acties uit te voeren op basis van vooraf bepaalde regels en voorwaarden. Elke interactie met een smart contract wordt vastgelegd in een (data)blok op de ketting door de node die het smart contract heeft uitgevoerd. 
+\newline
+\autocite{Wang2021,Sheridan2022}
 
 \subsection{Veiligheid en validatie}
 \label{subsec:veiligheid-validatie}
-Het kopiëren of aanpassen van data op computers lijkt iets zeer eenvoudig voor een gewone gebruiker. Het ontwerp van blockchain maakt dit (bijna) onmogelijk door het gebruik van consensus protocollen en cryptografische hash functies die instaan voor de veiligheid, beheerbaarheid en schaalbaarheid van het netwerk.
+Het ontwerp van blockchain maakt het (bijna) onmogelijk om data te gaan kopiëren of aanpassen door het gebruik van consensus protocollen en cryptografische hash functies die instaan voor de veiligheid, beheerbaarheid en schaalbaarheid van het netwerk. 
 
 \subsubsection{Wat is een consensus protocol?}
 \label{subsubsec:wat-is-een-consensus-protocol}
@@ -130,72 +145,80 @@ Een consensus protocol staat in voor het aanmaken en valideren van nieuwe blokke
 
 \paragraph{Proof-of-Work (PoW)}
 \label{par:proof-of-work}
-Nodes houden het netwerk in stand en veilig door te communiceren met elkaar. Als er vertraging oploopt in deze communicatie mag dit geen invloed hebben op geldtransacties of overdracht van digitale goederen. Het Proof-of-Work (PoW) mechanisme werd als oplossing voorgesteld door Satoshi Nakamoto in \textcite{Nakamoto2008}, maar is oorspronkelijk uitgevonden door Adam Back die het de naam "Hashcash" gaf in \textcite{Back2002}. Om de tijd te controleren tussen het aanmaken van nieuwe blokken krijgt elke blok een tijdstip toegekend in de vorm van een hashcode, dat gelinkt wordt aan een uniek document. Een miner is een node die dit document gaat valideren door een cryptografische puzzel op te lossen. Dit vraagt enorm veel rekenkracht en energie, waarvoor een miner wordt beloond met digitale tokens zoals bijvoorbeeld bitcoins. 
+Als er vertraging oploopt in de communicatie tussen nodes mag geen invloed hebben op geldtransacties of overdracht van digitale goederen. Het Proof-of-Work (PoW) mechanisme is hiervoor de oplossing, dat werd voorgesteld door Satoshi Nakamoto in \textcite{Nakamoto2008}, maar is uitgevonden door Adam Back die het de naam "Hashcash" gaf in \textcite{Back2002}. De tijd tussen het aanmaken van nieuwe blokken wordt gecontroleerd door elke blok een tijdstip toe te kennen in de vorm van een hashcode, dat gelinkt wordt aan een uniek document die een miner of node gaat valideren door een cryptografische puzzel op te lossen. Dit vraagt enorm veel rekenkracht en energie, waarvoor een beloning wordt gegeven in de vorm van digitale tokens zoals bijvoorbeeld bitcoins. 
 \newline\\
-Een geldig blok wordt in chronologische volgorde op de lopende ketting geplaatst en kan niet meer aangepast worden zonder alle andere blokken aan te passen, aangezien een nieuw blok steeds gekoppeld wordt aan een vorige. De meerderheid van de nodes zou moeten beslissen om de ketting van blokken aan te vallen om effectief data op de blockchain te wijzigen. De term Proof-of-Work (PoW) komt van het feit dat een miner een bewijs moet leveren van de vondst en inspanning door dit door te vertellen aan alle andere nodes in het netwerk.
+Als een blok geldig is wordt die chronologisch op de lopende ketting geplaatst en gekoppeld aan de vorige blok door middel van de hashcode. Een blok kan dus niet meer aangepast worden zonder alle andere blokken op de lopende ketting aan te passen. De meerderheid van de nodes zou moeten beslissen om de ketting van blokken aan te vallen om effectief data op de blockchain te wijzigen. De term Proof-of-Work (PoW) komt van het feit dat een miner een bewijs moet leveren van de vondst en inspanning door dit door te vertellen aan alle andere nodes in het netwerk.
 
 \paragraph{Proof-of-Stake (PoS)}
 \label{par:proof-of-work}
-Om milieubewuster blokken aan te maken en valideren werd het Proof-of-Stake (PoS) mechanisme ontwikkeld, dat 99.95\% minder energie verbruikt en nog eens sneller is. \autocite{Nambiampurath2023} Een blok wordt goedgekeurd wanneer een minimum aan nodes of validators in dit geval hebben gevalideerd. In plaats van een cryptografische puzzel op te lossen moet een node cryptovaluta inzetten of "staken" om kans te maken als validator. Validators worden beloond met transactiekosten en/of nieuwe crypto munten die in het ecosysteem worden gecreëerd. Maar ze lopen ook het risico hun inzet te verliezen als ze zich niet gedragen binnen het netwerk door bijvoorbeeld ongeldige transacties te valideren.
+Om milieubewuster blokken aan te maken en te valideren werd het Proof-of-Stake (PoS) mechanisme ontwikkeld, dat 99.95\% minder energie verbruikt en nog eens sneller is. \autocite{Nambiampurath2023} Een blok wordt goedgekeurd wanneer een minimum aan nodes of validators in dit geval het blok gevalideerd hebben. In plaats van een cryptografische puzzel op te lossen moet een node cryptovaluta inzetten of "staken" om kans te maken als validator. Ook validators worden beloond met cryptovaluta maar ze lopen het risico hun inzet te verliezen als ze zich niet gedragen binnen het netwerk door bijvoorbeeld ongeldige transacties te valideren.
 \newline
 \autocite{Ghiro2021, Taulli2022}
 
 \subsubsection{Het gebruik van cryptografische hashfuncties in een blockchain}
 \label{subsubsec:hashfuncties-blockchain}
-Het integreren van Cryptografische Hash Functies (CHFs) in de datastructuur is noodzakelijk om een blockchain onvervalsbaar te maken en een historiek aan transacties bij te houden. Een visueel voorbeeld is te zien op de figuur \ref{fig:datastructuur-blockchain}.
+Om een blockchain een onvervalsbare en veilige technologie te maken wordt een (One-Way) hashfunctie gebruikt in de datastructuur die een invoer aan gegevens aanneemt en een hashcode genereert zonder terugweg naar de originele data. Het kleinste verschil in de invoer van gegevens genereert een andere hashcode, en kan manipulatie of wijzigingen opsporen. Elk blok en elke transactie binnen een blok krijgt een hashcode. De hashcode van het blok wordt opgeslagen in het volgende blok en creëert dus een ketting van blokken. Het proberen wijzigen van een blok laat een nieuwe hashcode genereren en veroorzaakt een domino-effect dat alle opeenvolgende blokken ongeldig gaat verklaren.
 \newline\\
-Binnen een blockchain wordt een (One-Way) hashfunctie gebruikt die een invoer aan gegevens aanneemt en een hashcode genereert, zonder terugweg naar de originele data. Het kleinste verschil in de invoer van gegevens genereert een andere hashcode, en kan dus gebruikt om elke manipulatie of wijziging aan de oorspronkelijke gegevens op te sporen. Binnen blockchain krijgt elke blok van transacties en elke transactie een hashcode. De hashcode van een blok wordt opgeslagen in de volgende blok en creëert dus een ketting van blokken. Het proberen wijzigen van een blok laat een nieuwe hashcode genereren en veroorzaakt dus een domino-effect dat alle opeenvolgende blokken ongeldig gaat verklaren. Dit mechanisme maakt een blockchain een onvervalsbare en veilige technologie.
+Een visueel voorbeeld is te zien op de figuur \ref{fig:datastructuur-blockchain}.
 \newline
 \autocite{Hawthorne2019, Ghiro2021}
 \begin{figure}[h!]
     \centering
     \includegraphics[width=0.8\textwidth]{images/wat-is-blockchain/Blockchain-datastructuur.png}
-    \caption[Blockchain structuur]{De structuur van een blockchain 
+    \caption[Datastructuur binnen een blockchain]{Datastructuur binnen een blockchain 
     \newline Bron: \textcite{Ghiro2021}}
     \label{fig:datastructuur-blockchain}
 \end{figure}
 
-\section{Metaverses en Virtual Reality (VR)}
-\label{sec:metaverses-virtual-reality}
-
-\subsection{Virtual Realtiy (VR)}
-\label{subsec:virtual-reality-vr}
-Virtual Reality (VR) is een technologie dat zich geëvolueerd heeft naar verschillende industrieën, waar het vroeger enkel gezien werd voor gaming doeleinden. Vandaag de dag is het moeilijk om industrie op te noemen die hier niet mee aan het experimenteren is. De reden hiervoor is door de populariteit van blockchain technologie waarvan steeds meer VR platformen gebruik maken door het aspect van decentralisatie, veiligheid, transparantie en de gemakkelijke toegankelijkheid. De gegevens binnen het platform kunnen niet gewijzigd worden en het gebruik ervan is makkelijk te traceren. 
+\section{NFT of Non-Fungible Token}
+\label{sec:non-fungble-token}
+\subsection{Wat is een NFT?}
+\label{sec:introductie-NFT}
+De digitale wereld heeft het altijd moeilijk gehad om de authenticiteit te beschermen van een digitale maker omdat het gemakkelijk is iets te kopiëren en te plakken. Vanaf er iets digitaal verzonden, verkocht of aangekocht wordt ontstaat er een digitale versplintering.
+\newline\\
+Het concept van Non-Fungible Tokens (NFTs) maakt het mogelijk voor een digitale maker, eigenaar, merk of verzamelaar om op een gemakkelijke manier het bestaan en eigendom van digitale bezittingen te bewijzen. Met behulp van blockchain technologie wordt er een unieke token gecreëerd van een digitaal object en geregistreerd op een gedecentraliseerd netwerk. Een unieke token of NFT kan gekoppeld worden aan virtuele of digitale bezittingen die verschillende vormen kunnen aannemen zoals video's, afbeeldingen, kunstwerken, tickets voor concerten of evenementen, tot misschien later toegang to uw persoonlijke wagen.
+\newline\\
+Een NFT maakt vrije handel mogelijk en is een oplossing voor het beschermen van intellectueel eigendom (IP) van ideeën, producten of merken.
 \newline
-\autocite{Sheridan2022}
+\autocite{Wang2021, Taulli2022} 
 
+\subsection{Het verschil met Fungible tokens}
+\label{subsec:verschil-fungible-non-fungible}
+In tegenstelling tot 'fungible' tokens zoals Bitcoin, zijn NFTs uniek en niet uitwisselbaar, waardoor ze geschikt zijn om iets of iemand op een unieke manier te identificeren. Een 'fungible' token is inwisselbaar want één bitcoin is gelijk aan een andere, en hebben hetzelfde type en dezelfde waarde.
+\newline\\
+Een NFT kan wel aangekocht met cryptovaluta's of fungible tokens. Beide soorten tokens worden door blockchain technologie gerealiseerd maar gebruikt voor andere doeleinden.  
+\newline
+\autocite{Taulli2022, Wang2021}
+
+\subsection{Royalties}
+\label{subsec:royalties}
+Een royalty is een geprogrammeerde clausule in een smart contract dat automatisch een percentage van een doorverkoop van een uniek digitaal object of NFT gaat storten aan de originele maker en/of andere mensen die hebben bijgedragen tot het eindresultaat van het werk of object. 
+\newline\\
+Een NFT maakt vrije handel mogelijk waardoor de authentieke eigenaar of bijdragers altijd het percentage krijgen dat is neergeschreven in het contract, of het nu een doorverkoop op een secundaire markt is of een peer-to-peer (P2P) uitwisseling, bijvoorbeeld aan een vriend.
+\autocite{Wang2021}
+
+\section{Marketen met Metaverses}
+\label{sec:marketen-in-de-metaverse}
 \subsection{Wat is een Metaverse?}
 \label{subsec:wat-is-een-metaverse}
-Een metaverse is een verzameling van onderling verbonden online virtuele ruimtes in een realtime omgeving en verbindt de digitale met de fysieke wereld. Het stelt een gebruiker instaat met een digitale avatar onder te dompelen in een virtuele wereld waar peer-to-peer interacties, transacties en het bouwen van eigen digitaal materiaal mogelijk is door de ondersteunende Virtual Reality (VR), Augmented Reality (AR) en blockchain technologie. 
-\newline\\
-Het gebruik van blockchain technologie maakt virtuele economie mogelijk op basis van cryptovaluta's en digitale tokens zoals Non-Fungible Tokens (NFTs) die gekoppeld zijn aan digitale bezittingen. 
+Een metaverse is een verzameling van onderling verbonden online virtuele ruimtes die de digitale met de fysieke wereld gaat verbinden op basis van blockchain technologie. Het stelt een gebruiker instaat met een digitale avatar onder te dompelen in een virtuele wereld waar peer-to-peer interacties, transacties en het bouwen van eigen digitaal materiaal mogelijk. is door de ondersteunende Virtual Reality (VR), Augmented Reality (AR) en blockchain technologie. 
 
-\subsubsection{In de context van Web3}
-\label{subsubsec:in-de-context-van-web3}
-Het concept van metaverse is een aandrijfkracht en bouwsteen van het Web3 ecosysteem, net zoals sociale media dat voor Web2 was. De onderliggende blockchain technologie maakt een transparant, onveranderlijk en gedecentraliseerd digitaal grootboek dat digitale gebeurtenissen gaat vastleggen waardoor controle en bevoegdheid over beslissingen weg te nemen zijn bij centrale entiteiten en overhandigd kunnen worden aan gebruikers in peer-to-peer (P2P) netwerken, dat de kernprincipes binnen Web3 tot werkelijkheid brengt in een metaverse.
-\newline\\
-In de praktijk maakt metaverse al gebruik van het concept van digitale eigendom en het virtueel verhandelen door het gebruik van NFTs. 
+\subsubsection{Rol binnen het Web3 ecosysteem}
+\label{subsubsec:rol-binnen-web3-ecosysteem}
+Het gebruik van blockchain technologie brengen de kernprincipes van Web3 tot leven in een virtuele wereld waar virtuele handel en eigendom over digitale bezittingen op basis van fungible -en non-fungible tokens mogelijk wordt gemaakt waar gebruikers in een gedecentraliseerde context met elkaar kunnen verbinden. 
 \newline
 \autocite{Zhang2022}
 
-\paragraph{Bored Ape Yacht Club (BAYC)}
-\label{par:bored-ape-yacht-club-metaverse}
-Yuga Labs heeft met de Bored Ape Yacht Club (BAYC) een stempel gezet binnen Web3 als één van de meest succesvolle NFT gemeenschap. Door volledige eigendomsrechten te geven over een Bored Ape NFT krijgt de houder het recht om eigen kleren te maken en te verkopen met het ontwerp van de unieke aap, vroege toegang tot hun metaverse, vroege toegang tot toekomstige beperkte NFT lanceringen, exclusieve ervaringen binnen het unieke Bored Ape verhaal, en een plaats in de frontlinie om de gedecentraliseerde gemeenschap te doen groeien. 
-
-\subsection{Metaverse marketing}
+\subsection{Invloed op traditionele marketing}
 \label{subsec:metaverse-marketing}
-Het concept van metaverse voegt een nieuw en digitaal marketingkanaal toe naast het gebruik van websites, mobiele applicaties, sociale media, en andere traditionele kanalen. Het marketen met metaverses is een nieuwe manier om in een virtuele wereld reclame te maken en klanten te betrekken op commercieel vlak, waar waarde creatie en onderlinge verbondenheid in een peer-to-peer (P2P netwerk centraal staat.  
+Het gebruik van een metaverse maakt het voor een bedrijf of merk mogelijk nieuwe marketing activiteiten en strategieën onder te dompelen in een virtuele wereld. Het creëert een nieuw marketing kanaal en zorgt dus voor een uitbreiding van de reeds bestaande mediums die gebruikt worden voor marketing doeleinden. Als een bouwsteen van Web3 zorgt het voor nieuwe mogelijkheden voor het merk als consument die steunen op de kernprincipes van deze internet evolutie dat een nieuwe periode inblaast voor de manier van marketen. 
 \newline
 \autocite{Zhang2022}
 
-\subsubsection{Het verandert de traditionele manier van marketen}
-\label{subsubsec:drie-redenen-waarom-metaverse-marketing-verandert}
-Het gebruik van een metaverse maakt het voor een bedrijf mogelijk nieuwe marketing activiteiten en strategieën onder te dompelen in een virtuele wereld. Het creëert een nieuw marketing kanaal en zorgt dus voor een uitbreiding van de reeds bestaande mediums die gebruikt worden voor merk gerelateerde activiteiten en strategieën. Als laatste is een metaverse een bouwsteen van Web3 en zorgt het voor nieuwe mogelijkheden voor consumenten als bedrijven die steunen op deze kernprincipes van de evolutie, in een nieuwe periode van marketing. 
-\newline
-\autocite{Zhang2022}
-
-\subsubsection{Een nieuw (digitaal) marketing kanaal}
+\subsubsection{Een nieuw digitaal marketing kanaal}
 \label{subsubec:een-nieuw-digitaal-marketing-kanaal}
+Het concept van metaverse voegt een nieuw en digitaal marketingkanaal toe naast het gebruik van websites, mobiele applicaties, sociale media, en andere traditionele kanalen. Het vormt een nieuwe manier om in een virtuele wereld reclame te maken en klanten te betrekken op commercieel vlak, waar waarde creatie en onderlinge verbondenheid in een peer-to-peer (P2P) netwerk centraal staat.  
+\newline\\
 Het concept van metaverses werd in het begin vooral ingezet in de gaming industrie maar dit breidt zich steeds sneller uit tot andere sectoren zoals sport liga's en clubs, luxe en fashion merken, auto bedrijven, toerisme, veilingen, fast food -en drankbedrijven en andere technologie bedrijven zijn actieve spelers binnen de metaverse markt. In Zuid-Korea en Indonesië komt het concept van smart cities (opnieuw) naar boven. 
 \newline\\
 De bedrijven die actief zijn in de metaverse zijn voornamelijk afkomstig uit de fysieke wereld en gebruiken de metaverse als een manier om een jongere doelgroep te bereiken. Bedrijven zoals Roblox, Decentraland en Fortnite zijn de Facebook en Twitter van deze generatie aan het worden.
@@ -205,6 +228,10 @@ De bedrijven die actief zijn in de metaverse zijn voornamelijk afkomstig uit de 
 \subsubsection{Use case van metaverse marketing}
 \label{subsubsec:metaverse-marketing-patronen-raamwerken}
 We bespreken enkele use cases van metaverse marketing en technieken die worden toegepast door bedrijven die aantonen hoe er waarde gecreëerd kan worden binnen de wereld van Web3. Dit zijn echter enkele voorbeelden en dus niet beperkt tot deze use cases. Het toont aan dat het concept aan het leven is.
+
+\paragraph{Bored Ape Yacht Club (BAYC)}
+\label{par:bored-ape-yacht-club-metaverse}
+Yuga Labs heeft met de Bored Ape Yacht Club (BAYC) een stempel gezet binnen Web3 als één van de meest succesvolle NFT gemeenschap. Door volledige eigendomsrechten te geven over een Bored Ape NFT krijgt de houder het recht om eigen kleren te maken en te verkopen met het ontwerp van de unieke aap, vroege toegang tot hun metaverse, vroege toegang tot toekomstige beperkte NFT lanceringen, exclusieve ervaringen binnen het unieke Bored Ape verhaal, en een plaats in de frontlinie om de gedecentraliseerde gemeenschap te doen groeien. 
 
 \paragraph{The Hyundai Mobility Adventure op Roblox}
 \label{par:hyundai-Roblox}
@@ -302,95 +329,9 @@ Er wordt voorgesteld om het concept van metaverse als een nieuw digitaal marketi
 \end{figure}
 
 
-\section{Beheer van digitale valuta en goederen}
-\subsection{Wat is een Crypto Exchange?}
-TODO
-\label{sec:wat-is-een-crypto-exchange}
-\subsection{Wat is een Wallet?}
-\label{sec:digitale portemonnee}
-Een digitale portemonnee of wallet is een applicatie dat gebruikt wordt voor interactie met een blockchain netwerk en dient als opslagplaats voor uw transacties en digitale bezittingen waaronder identiteit gegevens, cryptovaluta's en NFTs. Een wallet is de enige bevoegdheid over uw gegevens.
-\newline
-\autocite{Sheridan2022}
 
-\section{Smart Contracts}
-\label{sec:smart-contracts}
-
-\subsection{Wat is een Smart Contract?}
-\label{subsec:wat-is-een-smart-contract}
-Een smart contract wordt gebruikt voor het overbrengen van gegevens, logica en regels binnen een blockchain netwerk. Het bestaat uit computercode dat ontworpen is om automatisch, transparant en veilig een transactie uit te voeren zonder tussenkomst van een derde partij. De code beschrijft de logica van een transactie die tussen twee partijen wordt uitgevoerd. 
-\newline\\
-Smart contracts vertrouwen op nodes om de gegevens van een digitale wallet te valideren en de parameters door te geven om de uitvoering van contractuele afspraken tussen partijen te waarborgen. Ze zijn geprogrammeerd om te reageren op specifieke gebeurtenissen en om automatische acties uit te voeren op basis van vooraf bepaalde regels en voorwaarden. Elke interactie met een smart contract wordt vastgelegd in een (data)blok op de ketting door de node die het smart contract heeft uitgevoerd. 
-\newline
-\autocite{Wang2021,Sheridan2022}
-
-\subsection{Token standaarden}
-\label{subsec:token-standaarden}
-We bespreken enkele token standaarden en hun protocol binnen het ecosysteem van de Ethereum blockchain. De afkorting ERC staat voor Ethereum Request for Comment.
-
-\subsubsection{ERC-721 Token standaard}
-\label{subsubsec:ERC721-standaard}
-Het ERC-721 standaard contract op de Ethereum blockchain is een protocol voor de manier waarop NFTs gecreëerd en beheerd kunnen worden. Het bevat vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-721 standaard. Het laat toe unieke tokens of NFTs te maken, de eigenaar toewijzen van deze tokens, het overdragen van tokens tussen adressen, het opvragen van gegevens over de token en het controleren van eigendomsrechten. 
-\newline\\
-Het interface contract IERC721 stelt een ontwikkelaar in staat een NFT Smart Contract te schrijven dat compatibel is met andere gedecentraliseerde applicaties (DApps) die de ERC-721 standaard ondersteunen. Dit wilt zeggen dat NFTs naadloos kunnen worden uitgewisseld, gebruikt en overgedragen binnen het ecosysteem van de Ethereum blockchain.
-\newline
-\autocite{Wang2021}
-\newline\\
-In bijlage (\ref{apxsubsec:erc721-token-standaard}) staat het ERC-721 standaard contract uitgeschreven in de Solidity programmeertaal. 
-
-\subsubsection{ERC-20 Token standaard}
-\label{subsubsec:ERC20-standaard}
-Het ERC-20 standaard contract op de Ethereum blockchain is een protocol voor de manier waarop cryptovalua's of 'Fungible' tokens gecreëerd en beheerd kunnen worden. 'Fungible' tokens zijn tokens die gelijk zijn aan elkaar, zowel qua type als waarde, en zijn dus onderling uitwisselbaar zijn zoals bitcoins. Het bevat vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-20 standaard. Het laat toe de balans van tokens te beheren, tokens over te dragen tussen adressen, de voorraad te controleren van de token en de toelating te geven aan de eigenaar om tokens uit te geven.
-\newline\\
-Het stelt ontwikkelaars in staat compatibele tokens te maken die gebruikt kunnen worden in verschillende DApps binnen het ecosysteem van de Ethereum blockchain. Deze standaard heeft bijgedragen tot de adoptie van tokens en de ontwikkeling van een steeds bredere gedecentraliseerde economie. 
-\newline
-\autocite{Wang2021}
-\newline\\
-In bijlage (\ref{apxsubsec:erc20-token-standaard}) staat het ERC-20 standaard contract uitgeschreven in de Solidity programmeertaal. 
-
-\subsubsection{ERC-1155 Multi Token standaard}
-\label{subsubsec:ERC721-standaard}
-Het ERC-1155 Multi Token standaard contract op de Ethereum blockchain is een protocol voor het combineren van Fungible als Non-Fungible Tokens (NFTs). ERC-1155 biedt een interface die meerdere tokens kan aannemen. 
-\newline\\
-In tegenstelling tot de vorige token standaarden waarbij slechts één type token gecreëerd kon worden gaat deze standaard de functionaliteit gaan uitbreiden door onafhankelijke en verschillende soorten van tokens te vertegenwoordigen. 
-\newline
-\autocite{Wang2021}
-\newline\\
-In bijlage (\ref{apxsubsec:erc1155-token-standaard}) staat het ERC-1155 Multi Token standaard contract uitgeschreven in de Solidity programmeertaal. 
-
-\section{NFT of Non-Fungible Token}
-\label{sec:non-fungble-token}
-\subsection{Wat is een NFT?}
-\label{sec:introductie-NFT}
-De digitale wereld heeft het altijd moeilijk gehad om de authenticiteit te beschermen van een digitale maker omdat het gemakkelijk is iets te kopiëren en te plakken. Vanaf er iets digitaal verzonden, verkocht of aangekocht wordt ontstaat er een digitale versplintering.
-\newline\\
-Het concept van Non-Fungible Tokens (NFTs) maakt het mogelijk voor een digitale maker, eigenaar, merk of verzamelaar om op een gemakkelijke manier het bestaan en eigendom van digitale bezittingen te bewijzen. Met behulp van blockchain technologie wordt er een unieke token gecreëerd van een digitaal object en geregistreerd op een gedecentraliseerd netwerk. Een unieke token of NFT kan gekoppeld worden aan virtuele of digitale bezittingen die verschillende vormen kunnen aannemen zoals video's, afbeeldingen, kunstwerken, tickets voor concerten of evenementen, tot misschien later uw persoonlijke wagen.
-\newline\\
-Een NFT maakt vrije handel mogelijk en biedt een manier om een oplossing te bieden voor het beschermen van intellectueel eigendom (IP) van ideeën, producten of merken.
-\newline
-\autocite{Wang2021, Taulli2022} 
-
-\subsection{Herkomst}
-\label{subsec:herkomst}
-Een NFT is een type cryptovaluta dat afgeleid is van Smart Contracts van het Ethereum netwerk. Het werd voor het eerst voorgesteld in het EIP-721 (Ethereum Improvement Proposols), waar richtlijnen en specificaties werden neergeschreven voor ontwikkelaars over hoe een NFT ontworpen kon worden. Het werd verder in ontwikkeling gezet in het voorstel EIP-1155. In tegenstelling tot klassieke cryptovaluta's zoals Bitcoin, zijn NFTs uniek en niet uitwisselbaar, waardoor ze geschikt zijn om iets of iemand op een unieke manier te identificeren.
-\newline
-\autocite{Wang2021}
-
-\subsection{Het verschil met Fungible tokens}
-\label{subsec:verschil-fungible-non-fungible}
-Een NFT is een unieke token waardoor er geen dezelfde kunnen zijn. Een 'fungible' token is inwisselbaar zoals bijvoorbeeld een bitcoin token. Één bitcoin is gelijk aan een andere bitcoin want ze hebben hetzelfde type en dezelfde waarde. Een NFT kan wel aangekocht worden door middel van een cryptovaluta of fungible token. Beide tokens worden door blockchain technologie gerealiseerd maar gebruikt voor andere doeleinden.  
-\newline
-\autocite{Taulli2022}
-
-\subsection{Royalties}
-\label{subsec:royalties}
-Een royalty is een geprogrammeerde clausule in een smart contract dat automatisch een percentage van een doorverkoop van een uniek digitaal object of NFT gaat storten aan de originele maker en/of andere mensen die hebben bijgedragen tot het eindresultaat van het werk of object. 
-\newline\\
-Een NFT maakt vrije handel mogelijk waardoor de authentieke eigenaar of bijdragers altijd het percentage krijgen dat is neergeschreven in het contract, of het nu een doorverkoop op een secundaire markt is of een peer-to-peer (P2P) uitwisseling, bijvoorbeeld aan een vriend.
-\autocite{Wang2021}
-
-\section{Marketen in Web3}
-\label{sec:marketen-in-Web3}
-
+\section{Marketen met NFTs}
+\label{sec:marketen-met-NFTs}
 
 \subsection{NFT als merk component}
 \label{sec:NFT-als-merkcomponent}
@@ -665,7 +606,7 @@ Deze technologische stack wordt ook wel de MERN (\textbf{M}ongoDb, \textbf{E}xpr
 
 De verschillende onderdelen van de Web3 technologie stack zijn onderverdeeld in lagen. 
 \subsection{Layer 1}
-\label{sec:layer-1}
+\label{subsec:layer-1}
 De eerste laag of Layer 1 is de fundering van blockchain technologie die het doet werken en die digitale munten zoals Bitcoin, Ethereum en altcoins mogelijk maakt. De laag bevindt zich heel dicht bij de hardware en netwerkinfrastructuur en zorgt voor het opzetten van verbindingen, vergemakkelijkt transacties en is verantwoordelijk voor het opzetten en het uitvoeren van Smart Contracts. 
 \newline\\
 Het is de woonplaats van de consensus algoritmen Proof-of-Work (PoW) (\ref{subsubsec:proof-of-work}) en Proof-of-Stake (PoS) (\ref{sec:proof-of-stake}) en de werkplaats om digitale tokens of cryptovaluta's te ontwikkelen. 
@@ -673,19 +614,53 @@ Het is de woonplaats van de consensus algoritmen Proof-of-Work (PoW) (\ref{subsu
 Bij het ontwikkelen van een applicatie is het begrijpen van de basisprincipes van deze technologie voldoende.
 
 \subsection{Layer 2}
-\label{sec:layer-2}
+\label{subsec:layer-2}
 De tweede laag van de blockchain technologie is bedoeld om technologieën te ontwerpen die helpen de prestaties en efficiëntie van de onderliggen protocollen in Laag 1 te verbeteren zonder de veiligheid en decentralisatie ervan op te offeren. Hier worden ook toepassingen voor infrastructuur ontwikkeld.
 \newline\\
 Net zoals bij de evolutie van het internet is deze laag enorm gegroeid en geëvolueerd om steeds een betrouwbare en stabiele technologische infrastructuur te bieden waar toepassingen voor bedrijven en consumenten op kunnen draaien. Het consensus mechanisme Proof-of-Stake (PoS) (\ref{sec:proof-of-stake}) dat veel sneller en meer milieubewust te werk gaat is in deze laag ontwikkeld.
 
 
 \subsection{Layer 3}
-\label{sec:layer-3}
+\label{subsec:layer-3}
 De applicatielaag of Layer 3 is de werkplaats waar gedecentraliseerde applicaties (DApps) ontwikkeld worden en de protocollen die hun draaiend houden. Een groot deel van de ontwikkeling gaat naar NFTs, gedecentraliseerde spelletjes en financieringsmodellen (DeFi). Maar deze DApps kunnen eender wat zijn.
 \newline\\
 De gebruiker kom in contact met twee onderdelen van deze laag. Als eerste \textbf{de applicatie} zelf en als tweede \textbf{de uitvoering} van de applicatie dat het beheer van de regels en voorwaarden omvat die in smart contracts zijn opgesteld. De acties tussen de applicatie en de uitvoering worden steeds op elkaar afgestemd.
 \newline
 \autocite{Taulli2022}
+
+\subsection{Token standaarden}
+\label{subsec:token-standaarden}
+We bespreken enkele token standaarden en hun protocol binnen het ecosysteem van de Ethereum blockchain. De afkorting ERC staat voor Ethereum Request for Comment.
+
+\subsubsection{ERC-721 Token standaard}
+\label{subsubsec:ERC721-standaard}
+Het ERC-721 standaard contract op de Ethereum blockchain is een protocol voor de manier waarop NFTs gecreëerd en beheerd kunnen worden. Het bevat vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-721 standaard. Het laat toe unieke tokens of NFTs te maken, de eigenaar toewijzen van deze tokens, het overdragen van tokens tussen adressen, het opvragen van gegevens over de token en het controleren van eigendomsrechten. 
+\newline\\
+Het interface contract IERC721 stelt een ontwikkelaar in staat een NFT Smart Contract te schrijven dat compatibel is met andere gedecentraliseerde applicaties (DApps) die de ERC-721 standaard ondersteunen. Dit wilt zeggen dat NFTs naadloos kunnen worden uitgewisseld, gebruikt en overgedragen binnen het ecosysteem van de Ethereum blockchain.
+\newline
+\autocite{Wang2021}
+\newline\\
+In bijlage (\ref{apxsubsec:erc721-token-standaard}) staat het ERC-721 standaard contract uitgeschreven in de Solidity programmeertaal. 
+
+\subsubsection{ERC-20 Token standaard}
+\label{subsubsec:ERC20-standaard}
+Het ERC-20 standaard contract op de Ethereum blockchain is een protocol voor de manier waarop cryptovalua's of 'Fungible' tokens gecreëerd en beheerd kunnen worden. 'Fungible' tokens zijn tokens die gelijk zijn aan elkaar, zowel qua type als waarde, en zijn dus onderling uitwisselbaar zijn zoals bitcoins. Het bevat vereiste functies en events die een Smart Contract moet implementeren om te voldoen aan de ERC-20 standaard. Het laat toe de balans van tokens te beheren, tokens over te dragen tussen adressen, de voorraad te controleren van de token en de toelating te geven aan de eigenaar om tokens uit te geven.
+\newline\\
+Het stelt ontwikkelaars in staat compatibele tokens te maken die gebruikt kunnen worden in verschillende DApps binnen het ecosysteem van de Ethereum blockchain. Deze standaard heeft bijgedragen tot de adoptie van tokens en de ontwikkeling van een steeds bredere gedecentraliseerde economie. 
+\newline
+\autocite{Wang2021}
+\newline\\
+In bijlage (\ref{apxsubsec:erc20-token-standaard}) staat het ERC-20 standaard contract uitgeschreven in de Solidity programmeertaal. 
+
+\subsubsection{ERC-1155 Multi Token standaard}
+\label{subsubsec:ERC721-standaard}
+Het ERC-1155 Multi Token standaard contract op de Ethereum blockchain is een protocol voor het combineren van Fungible als Non-Fungible Tokens (NFTs). ERC-1155 biedt een interface die meerdere tokens kan aannemen. 
+\newline\\
+In tegenstelling tot de vorige token standaarden waarbij slechts één type token gecreëerd kon worden gaat deze standaard de functionaliteit gaan uitbreiden door onafhankelijke en verschillende soorten van tokens te vertegenwoordigen. 
+\newline
+\autocite{Wang2021}
+\newline\\
+In bijlage (\ref{apxsubsec:erc1155-token-standaard}) staat het ERC-1155 Multi Token standaard contract uitgeschreven in de Solidity programmeertaal. 
 
 \subsection{Aanmaken van een digitale portemonnee}
 \label{sec:aanmaken-digitale-portemonnee}
