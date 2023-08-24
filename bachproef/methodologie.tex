@@ -605,15 +605,29 @@ We sluiten het contract af met methodes die instaan voor het terug geven van de 
 
 \subsection{Stap 04 - Wallet-Connect}
 \label{subsec:stap04-wallet-connect}
-In deze stap gaan we een wallet structuur gaan opzetten die de verbinding tussen onze gedecentraliseerde app (DApp) en de digitale portemonnee van de eindgebruiker mogelijk maakt. Hiervoor gebruiken we \href{https://walletconnect.com/}{WalletConnect}. Het installeren van WalletConnect voor een React Next.js applicaties is te vinden in de \href{https://docs.walletconnect.com/2.0/web3modal/react/wagmi/installation}{documentatie}. Voor de implementatie verwijs ik naar mijn \href{https://github.com/ninodk/Koncept3/Step-04-Wallet-Connect}{GitHub-repository}.
+In deze stap gaan we een wallet structuur opzetten die de verbinding tussen onze gedecentraliseerde app (DApp) en de digitale portemonnee van de eindgebruiker mogelijk maakt. Hiervoor gebruiken we \href{https://walletconnect.com/}{WalletConnect}. Het installeren van WalletConnect voor een React Next.js applicaties is te vinden in de \href{https://docs.walletconnect.com/2.0/web3modal/react/wagmi/installation}{documentatie}. Voor de implementatie verwijs ik naar mijn \href{https://github.com/ninodk/Koncept3/Step-04-Wallet-Connect}{GitHub-repository}.
+\newline\\
+Het resultaat van deze stap is een knop in de rechterhoek van de web pagina die de verbinding tot stand brengt met de DApp, dat te zien is op figuur \ref{fig:wallet-connected-bar}. Door op de knop te klikken opent er een popup scherm dat overeenkomt met figuur \ref{fig:wallet-connect-modal}. Hier valt op te merken dat de wallet structuur verschillende soorten digitale wallet applicaties ondersteunt. Ik gebruik hoofdzakelijk Metamask, die in de literatuurstudie besproken is. Eens de verbinding tot stand is gebracht zien we rechtsboven ons blockchain adres met de aantal cryptomunten die we ter beschikking hebben. In mijn geval zijn dit testmunten die gebruikt worden voor test redenen. Als we klikken op de knop met ons adres, dan krijgen we opnieuw een popup scherm dat overeenkomt met \ref{fig:wallet-connected-modal}. 
+Op het einde van deze stap bekomt men een knop in de rechter hoek die het mogelijk maakt om te verbinden met de applicatie met uw digitale portemonnee. 
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=1\textwidth]{images/wat-is-blockchain/wallet-connect.png}
-    \caption[Wallet Connect]{Wallet Connect \newline Bron: Koncept3}
-    \label{fig:wallet-connect}
+    \includegraphics[width=0.5\textwidth]{images/koncept3/wallet-connected-bar.png}
+    \caption[Connected Bar]{Connected Bar}
+    \label{fig:wallet-connected-bar}
 \end{figure}
-
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/koncept3/wallet-connected-bar.png}
+    \caption[Wallet Connect Modal]{Wallet Connect Modal}
+    \label{fig:wallet-connect-modal}
+\end{figure}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/koncept3/wallet-connected-bar.png}
+    \caption[Wallet Connected Modal]{Wallet Connected Modal}
+    \label{fig:wallet-connected-modal}
+\end{figure}
 \subsection{Stap 05 - Frontend NFT Development}
 \label{subsec:stap05-frontend-evet-dev}
 We verwijzen steeds naar de code en de stappen in de 
