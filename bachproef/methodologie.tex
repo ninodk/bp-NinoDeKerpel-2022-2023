@@ -368,7 +368,7 @@ In het Smart Contract van de NFT kan een reproductierecht worden toegevoegd dat 
 \label{subsubsec:use-case-nfts-ecologische-voetafdruk}
 De Amerikaanse kunstenaar Frank Stella die bekend is om zijn grote sculpturen begon met het verkopen van 3D objecten van zijn sculpturen als NFT. Omdat het verzenden van zo een groot sculptuur vanuit Amerika een hoop geld kost voor de verzamelaar en enorm vervuilend is aangezien het verscheept moet worden, ging de NFT de effectieve waarde van het sculptuur bevatten en dienen als ontwerpplan dat het recht geeft het te laten produceren door een lokale fabrikant. De verzamelaar hoeft zo geen kosten te maken voor het te laten verzenden, verzekeren of in te voeren. Buiten het feit dat het kosten bespaart en de planeet niet vervuild, blijft op die manier het eindresultaat van het kunstwerk nog open. Het reproductierecht van de NFT geeft de verzamelaar de vrijheid om te kiezen hoe groot of uit welk materiaal het kan worden gemaakt. 
 \newline\\
-Thomas met een grappige anekdote: "heeft de verzamelaar tijdelijk niet veel plaats, dan kan het bijvoorbeeld door een lokale fabrikant worden geproduceerd in plastiek in een kleiner formaat. Beslist de verzamelaar te verhuizen naar een groter huis en het sculptuur in zijn ware grootte in het brons te laten vergieten en in het midden van zijn tuin te plaatsen, dan heeft hij alle vrijheid om dat te doen". 
+Thomas met een leuke anekdote: "heeft de verzamelaar tijdelijk niet veel plaats, dan kan het bijvoorbeeld door een lokale fabrikant worden geproduceerd in plastiek in een kleiner formaat. Beslist de verzamelaar te verhuizen naar een groter huis en het sculptuur in zijn ware grootte in het brons te laten vergieten en in het midden van zijn tuin te plaatsen, dan heeft hij alle vrijheid om dat te doen". 
 \newline\\
 De kunstenaar gaat een dialoog aan met de verzamelaar die impact heeft op het eindresultaat van het kunstwerk. Het biedt vrijheid voor de verzamelaar, die het verder leven van het kunstwerk in handen heeft door mogelijks zelf unieke varianten te creëren. 
 \newline\\
@@ -378,18 +378,46 @@ Dit gegeven wordt gefaciliteerd door het concept van NFTs dat tegelijk past in d
 \label{subsubsec:use-case-nft-kunstwerk}
 Om tegen te gaan dat gegevens over een digitaal werk wordt opgeslagen in een AI databank kan er een module in een smart contract geschreven worden dat dit expliciet verbiedt, om zo het werk van de maker te beschermen. Het is interessant en belangrijk om over na te denken, als het schrijven van goede documentatie wanneer men iets doet op de blockchain of van iets een NFT maakt.
 
-\section{Koncept3: template van een gedecentraliseerde applicatie (dApp)}
+\section{Koncept3: template van een gedecentraliseerde applicatie (DApp)}
+In dit onderdeel bespreken we een mogelijke implementatie en ontwikkeling van een DApp. Er wordt stap voor stap besproken hoe ik te werk ben gegaan bij het ontwikkelen en de keuzes die gemaakt moeten omtrent gebruikte technologieën, hulpmiddelen en netwerken. Er wordt steeds verwezen naar stap binnen een Github repository waar de volledige broncode van Koncept3 ter beschikking staat.
+\newline\\
+Voor dit onderdeel is technologische kennis vereist, of toch sterk aangeraden.
 \label{sec:template-gedecentraliseerd-applicatie}
 \subsection{Stap 01 - Opzetten van het project}
 \label{sec:opzetten-project}
+Als eerste beginnen we bij het opzetten van onze projectstructuur, kijken we uit naar een blockchain om onze DApp op te publiceren, de ontwikkel omgeving(en) we gaan gebruiken om het platform recht te trekken, en welke Web3 bibliotheken en raamwerken we hiervoor moeten installeren en configureren. 
+\newline\\
 We verwijzen steeds naar de code en de stappen in de \href{https://github.com/ninodk/Koncept3/Step-01-Project-Setup}{GitHub-repository}.
-\newline\\
-Als eerste gaan we een commando uitvoeren voor het opzetten van een React applicatie dat samenwerkt met Next.js en TypeScript. 
-\newline\\
-Kies een geschikte locatie op je computer, open uw terminal en voer het volgende commando uit:
+
+\subsection{Aanmaken van een Github repository}
+\label{subsubsec:aanmaken-github}
+Het is vanzelfsprekend om het versiebeheersysteem GitHub te gebruiken voor het veilig bijhouden van geschreven code en te herstellen indien nodig. Bekijk volgende \href{https://github.com/git-guides/git-init}{documentatie} om een repository aan te maken en te initialiseren.
+
+\subsubsection{Architectuur van de applicatie architectuur}
+\label{subsubsec:applicatie-architectuur}
+Het kiezen van een architectuur is belangrijk om het project logisch onder te verdelen in verschillende modules of componenten met elk hun verantwoordelijkheid. Dit houdt onder andere code proper, resistent tegen fouten (of toch zo goed mogelijk), uitbreidbaar en vermijd redundantie. De kennis die ik vergaard heb tijdens mijn opleiding en de ervaring die ik heb opgebouwd tijdens het ontwikkelen van projecten heeft mij voor deze use case tot de projectstructuur gebracht die te zien is op de figuur \ref{fig:projectstructuur-dapp}. 
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+    \includegraphics[width=1\linewidth]{images/wat-is-blockchain/project-structure-2.png}
+    \caption[Projectstructuur Koncept3]{Projectstructuur Koncept3}
+    \label{fig:projectstructuur-dapp}
+\end{wrapfigure}
+
+De publicatie \href{https://www.preethikasireddy.com/post/the-architecture-of-a-web-3-0-application}{The Architecture of a Web 3.0 application} werd ook in rekening gebracht en kan voor meer duiding zorgen. Dit is zeker niet de enige en de enkele juiste structuur.
+
+\subsubsection{Een React Next.js app}
+\label{subsubsec:react-next-js-app}
+Het aanmaken van een Next.js applicatie dat steunt op het raamwerk van React om de font-end van onze applicatie te ontwikkelen en geschreven kan worden in TypeScript steunt normaliter nog steeds op het volgende commando. Een geschikte locatie uitkiezen op uw computer is aangeraden vooraleer dit in te voeren in een terminal naar keuze. 
 \begin{lstlisting}
     npx create-next-app <naam-project> --typescript
 \end{lstlisting}
+
+\subsubsection{Projectstructuur}
+\label{subsubec:projectstructuur}
+
+\subsubsection{HardHat als decentrale ontwikkelomgeving}
+\label{subsubsec:hardhat-ontwikkelomgeving}
+Voor het bouwen, onderhouden en testen van mijn decentrale ontwikkelomgeving gebruik ik het HardHat framework. 
 
 \subsubsection{Installeren van de nodige afhankelijkheden (dependencies)}
 \label{sec:installeren-dependencies}
@@ -400,13 +428,6 @@ Kies een geschikte locatie op je computer, open uw terminal en voer het volgende
 
 \subsubsection{Initialiseren van de lokale Hardhat Smart Contract omgeving}
 \label{sec:hardhat-initialiseren}
-
-Volgende projectstructuur zou mogelijk zijn:
-\begin{figure}[H]
-    \includegraphics[scale=0.7]{images/wat-is-blockchain/project-structure-2.png}
-    \caption[Projectstructuur dApp]{Mogelijke projectstructuur van een gedecentraliseerde dApp (dApp) \newline Bron: Koncept3}
-    \label{fig:projectstructuur-dapp}
-\end{figure}
 
 \subsubsection{Kiezen van een blockchain netwerk}
 In deze technische handleiding hebben we gekozen om de gedecentraliseerde applicatie (dApp) op het Polygon netwerk te publiceren. Maak een account aan op de \href{https://polygonscan.com/register}{Polygon} website.  

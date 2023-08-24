@@ -489,64 +489,18 @@ NFTs zijn visueel aantrekkelijk, heel interactief en intuïtief zinvol voor gebr
 
 \section{Ontwikkelen in Web3}
 \label{sec:ontwikkelen-in-web3}
-\subsection{Web3 frameworks en libraries}
-\label{subsec:web3-frameworks-en-libraries}
-Een bibliotheek of library is verschillend van een framework of raamwerk. Beide termen omvatten het beschikken over een basis aan reeds bestaande code die vaak gebruikte methodes voor onder andere authenticatie, user interface of beveiliging beschikken, die gebruikt kunnen worden om projecten sneller te ontwikkelen. 
-\newline\\
-Een library biedt meer controle over de manier van werken tijdens het schrijven van een programma. Terwijl een framework minder flexibel is en al een eigen manier van werken heeft en het enige wat men kan doen is dit overnemen en accepteren hoe het werkt. Dit is vergelijkbaar met het gebruiken van een API of Application Programming Interface waar een documentatie is geschreven van wat er mogelijk is om te doen. 
-\newline
-\autocite{Taulli2022}
-\newline\\
-Een Web3 bibliotheek overbrugt interacties tussen blockchains en smart contracts waardoor het mogelijk wordt om gedecentraliseerde applicaties (DApps) te ontwikkelen. Het is vanzelfsprekend dat Web3 applicaties gebruik maken van blockchain technologie. De Ethereum blockchain wordt het meeste gebruikt en biedt de beste ervaring bij het ontwikkelen van DApps. 
-\newline\\
-We bespreken enkele meest gebruikte bibliotheken en raamwerken voor Web3. Het overgrote deel zijn geschreven in JavaScript of TypeScript.
-\newline
-\autocite{Sheridan2022}
+\subsection{De Web3 Technologie Stack}
+\label{subsec:web3-tech-stack}
+Een technologie stack houden de hulpmiddelen in die nodig zijn voor het ontwikkelen van een applicatie. Op figuur \ref{fig:web3-stack-edge-node} is een ruim overzicht te zien van Nader Dabit die in 2022 zijn interpretatie gaf uit het oogpunt van een ontwikkelaar, van de steeds groeiende web3 stack.
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=1\textwidth]{images/web3-stack/web3-stack.jpeg}
+    \caption[De Web3 stack]{De Web3 stack door Nader Dabit {\newline Bron: \hyperlink{https://dev.to/edge-and-node/the-complete-guide-to-full-stack-web3-development-4g74}{dev.to}}}
+    \label{fig:web3-stack-edge-node}
+\end{figure}
 
-\subsubsection{Web3.js Library}
-\label{subsubec:web3js}
-De Web3.js bibliotheek biedt een reeks van methodes voor nodes om transacties af te handelen op het Ethereum blockchain netwerk. De bibliotheek werkt probleemloos samen met traditionele webapplicaties en desktop programma's. 
-\newline\\
-De bibliotheek zorgt voor de ondersteuning met Metamask, één van de meest bekendste digitale wallets, waarmee verbonden kan worden met het Ethereum blockchain netwerk.
-
-\subsubsection{Ethers.js Library}
-\label{subsubec:ethersjs}
-Deze bibliotheek bestaat uit verschillende modules die elk een specifieke rol hebben voor het verkrijgen van interactie met de Ethereum blockchain. We bespreken de vier voornaamste:
-\newline
-De module \textit{ethers.provide} zorgt voor het afhandelen van transacties. 
-\newline
-De module \textit{ethers.contract} helpt bij het implementeren en beheren van een smart contract.
-\newline
-De module \textit{ethers.utils} zorgt voor het opmaken en verwerken van gegevens door DApps.
-\newline
-De module \textit{ethers.wallet} zorgt voor het opzetten van verbindingen met Ethereum blockchain adressen.
-\newline
-\autocite{Taulli2022}
-
-\subsubsection{Truffle Framework}
-\label{subsubec:truffle-framework}
-\textit{Truffle} is een uitgebreid raamwerk dat gebruiksvriendelijke hulpprogramma's aanbiedt voor het maken, debuggen en implementeren van smart contracts voor het Ethereum blockchain netwerk. Het bevat ook een collectie van grafische user-interface (GUI) componenten. Het is makkelijk te integreren met andere populaire raamwerken in de traditionele wereld van web ontwikkeling zoals \textit{React}, \textit{Angular} en \textit{Vue}.
-\newline
-\autocite{Taulli2022}
-
-\subsubsection{Hardhat Framework}
-\label{subsubec:hardhat-framework}
-Dit raamwerk maakt het mogelijk om gemakkelijk een marktplaats op te zetten voor het verhandelen van NFTs. Het neemt de complexiteit voor het beheren van digitale goederen in handen.
-\newline
-\autocite{Taulli2022}
-
-\subsubsection{OpenZeppelin SDK Framework}
-\label{subsubec:openzeppelin-framework}
-OpenZeppelin is geschreven in de Python programmeertaal en biedt componenten voor NFTs en andere tokens. Het beschikt over sterke ingebouwde beveiligingsmethodes en een eigen ontwikkelingomgeving, en maakt het gemakkelijk om over te schakelen naar een nieuwere versie van een smart contract.
-\newline
-\autocite{Taulli2022}
-
-\section{De Web3 Technologie Stack}
-\label{sec:web3-tech-stack}
-Een technologie stack houdt de hulpmiddelen in die nodig zijn voor het ontwikkelen van een applicatie.
-
-\subsection{MERN Technologie Stack}
-\label{subsec:mern-tech-stack}
+\subsubsection{MERN Technologie Stack}
+\label{subsubsec:mern-tech-stack}
 De MERN (\textbf{M}ongoDb, \textbf{E}xpress, \textbf{R}eact, \textbf{N}ode) stack wordt vaak gebruikt voor het ontwikkelen van complexe web applicaties en wordt gebruikt door bedrijven zoals Uber Eats, Meta en Walmart. 
 
 \begin{itemize}
@@ -569,20 +523,21 @@ De MERN (\textbf{M}ongoDb, \textbf{E}xpress, \textbf{R}eact, \textbf{N}ode) stac
 \end{itemize}
 \autocite{Taulli2022}
 De verschillende onderdelen van de Web3 technologie stack zijn onderverdeeld in lagen. 
-\subsection{Layer 1}
-\label{subsec:layer-1}
+\subsubsection{Layer 1}
+\label{subsubsec:layer-1}
 De eerste laag of Layer 1 is de fundering die de blockchain technologie doet werken en die digitale munten zoals Bitcoin, Ethereum en andere cryptovaluta's mogelijk maakt. De laag bevindt zich heel dicht bij de hardware en netwerkinfrastructuur en zorgt voor het opzetten van verbindingen, vergemakkelijkt transacties en is verantwoordelijk voor het opzetten en het uitvoeren van smart contracts.
 \newline\\
-Het is de woonplaats van de consensus algoritmen Proof-of-Work (PoW) (\ref{par:proof-of-work}) en Proof-of-Stake (PoS) (\ref{proof}) en de werkplaats om digitale tokens of cryptovaluta's te ontwikkelen. 
+Het is de woonplaats van de consensus algoritmen Proof-of-Work (PoW) (\ref{par:proof-of-work}) en Proof-of-Stake (PoS) (\ref{par:proof-of-stake}) en de werkplaats om digitale tokens of cryptovaluta's te ontwikkelen. 
 \newline\\
 Bij het ontwikkelen van een applicatie is het begrijpen van de basisprincipes van deze technologie voldoende.
 
-\subsection{Layer 2}
-\label{subsec:layer-2}
+\subsubsection{Layer 2}
+\label{subsubsec:layer-2}
 De tweede laag is bedoeld om technologieën te ontwerpen die helpen bij de prestaties en efficiëntie van de onderliggen protocollen in Laag 1 te verbeteren zonder de veiligheid en decentralisatie ervan op te offeren. Hier worden ook toepassingen voor infrastructuur ontwikkeld. Net zoals bij de evolutie van het internet is deze laag enorm gegroeid en geëvolueerd om steeds een betrouwbare en stabiele technologische infrastructuur te bieden waar toepassingen voor bedrijven en consumenten op kunnen draaien. Het consensus mechanisme Proof-of-Stake (PoS) (\ref{par:proof-of-stake}) dat veel sneller en meer milieubewust te werk gaat is in deze laag ontwikkeld.
-
-\subsection{Layer 3}
-\label{subsec:layer-3}
+\newline\\
+Een voorbeeld van een Layer 2 blockchain is Polygon. Het blockchain netwerk biedt oplossingen voor de schaalbaarheid van het Ethereum netwerk. Ontwikkelaars kunnen dezelfde applicaties maken als op Ethereum met bijkomende voordelen zoals lagere transactiekosten en snellere transmissie van transacties. Later in deze studie wordt er aangetoond hoe het leven in Koncept3 werd geblazen op de Polygon blockchain. 
+\subsubsection{Layer 3}
+\label{subsubsec:layer-3}
 De applicatielaag of Layer 3 is de werkplaats waar gedecentraliseerde applicaties (DApps) ontwikkeld worden en de protocollen die hun draaiend houden. Een groot deel van de ontwikkeling gaat naar NFTs, gedecentraliseerde spelletjes en financieringsmodellen (DeFi). Maar deze DApps kunnen eender wat zijn.
 \newline\\
 De gebruiker komt in contact met twee onderdelen van deze laag. Als eerste de applicatie zelf en als tweede de uitvoering van de applicatie dat het beheer van de regels en voorwaarden omvat die in smart contracts zijn opgesteld. De acties tussen de applicatie en de uitvoering worden steeds op elkaar afgestemd.
@@ -622,6 +577,66 @@ In tegenstelling tot de vorige token standaarden waarbij slechts één type toke
 \autocite{Wang2021}
 \newline\\
 In bijlage (\ref{apxsubsec:erc1155-token-standaard}) staat het ERC-1155 Multi Token standaard contract uitgeschreven in de Solidity programmeertaal. 
+
+\subsection{Web3 frameworks en libraries}
+\label{subsec:web3-frameworks-en-libraries}
+Een bibliotheek of library is verschillend van een framework of raamwerk. Beide termen omvatten het beschikken over een basis aan reeds bestaande code die vaak gebruikte methodes voor onder andere authenticatie, user interface of beveiliging beschikken, die gebruikt kunnen worden om projecten sneller te ontwikkelen. 
+\newline\\
+Een library biedt meer controle over de manier van werken tijdens het schrijven van een programma. Terwijl een framework minder flexibel is en al een eigen manier van werken heeft en het enige wat men kan doen is dit overnemen en accepteren hoe het werkt. Dit is vergelijkbaar met het gebruiken van een API of Application Programming Interface waar een documentatie is geschreven van wat er mogelijk is om te doen. 
+\newline
+\autocite{Taulli2022}
+\newline\\
+Een Web3 bibliotheek overbrugt interacties tussen blockchains en smart contracts waardoor het mogelijk wordt om gedecentraliseerde applicaties (DApps) te ontwikkelen. Het is vanzelfsprekend dat Web3 applicaties gebruik maken van blockchain technologie. De Ethereum blockchain wordt het meeste gebruikt en biedt de beste ervaring bij het ontwikkelen van DApps. 
+\newline\\
+We bespreken de bibliotheken die later in deze studie gehanteerd worden bij het opzetten van de Koncept3 DApp in de methodologie. Het overgrote deel zijn geschreven in JavaScript of TypeScript.
+\newline
+\autocite{Sheridan2022}
+
+\subsubsection{Web3.js Library}
+\label{subsubec:web3js}
+De Web3.js bibliotheek biedt een reeks van methodes voor nodes om transacties af te handelen op het Ethereum blockchain netwerk. De bibliotheek werkt probleemloos samen met traditionele webapplicaties en desktop programma's. 
+\newline\\
+De bibliotheek zorgt voor de ondersteuning met Metamask, één van de meest bekendste digitale wallets, waarmee verbonden kan worden met het Ethereum blockchain netwerk.
+
+\subsubsection{Ethers.js Library}
+\label{subsubec:ethersjs}
+Deze bibliotheek bestaat uit verschillende modules die elk een specifieke rol hebben voor het verkrijgen van interactie met de Ethereum blockchain. We bespreken de vier voornaamste:
+\newline
+De module \textit{ethers.provide} zorgt voor het afhandelen van transacties. 
+\newline
+De module \textit{ethers.contract} helpt bij het implementeren en beheren van een smart contract.
+\newline
+De module \textit{ethers.utils} zorgt voor het opmaken en verwerken van gegevens door DApps.
+\newline
+De module \textit{ethers.wallet} zorgt voor het opzetten van verbindingen met Ethereum blockchain adressen.
+\newline
+\autocite{Taulli2022}
+
+\subsubsection{Truffle Framework}
+\label{subsubec:truffle-framework}
+\textit{Truffle} is een uitgebreid raamwerk dat gebruiksvriendelijke hulpprogramma's aanbiedt voor het maken, debuggen en implementeren van smart contracts voor het Ethereum blockchain netwerk. Het bevat ook een collectie van grafische user-interface (GUI) componenten. Het is makkelijk te integreren met andere populaire raamwerken in de traditionele wereld van web ontwikkeling zoals \textit{React}, \textit{Angular} en \textit{Vue}.
+\newline
+\autocite{Taulli2022}
+
+\subsubsection{Hardhat Framework}
+\label{subsubec:hardhat-framework}
+Dit raamwerk maakt het mogelijk om software bestemd voor op de Ethereum blockchain te compileren, publiceren en error vrij te houden. Het helpt ook ontwikkelaars bij het beheren en automatiseren van Smart Contracts en DApps. Een voorbeeld voor een implementatie van Hardhat is het mogelijk maken voor het verhandelen van NFTs op een decentrale marktplaats.
+\newline
+\autocite{Taulli2022}
+
+\subsubsection{OpenZeppelin SDK Framework}
+\label{subsubec:openzeppelin-framework}
+OpenZeppelin is geschreven in de Python programmeertaal en biedt componenten voor NFTs en andere tokens. Het beschikt over sterke ingebouwde beveiligingsmethodes en een eigen ontwikkelingomgeving, en maakt het gemakkelijk om over te schakelen naar een nieuwere versie van een smart contract.
+\newline
+\autocite{Taulli2022}
+
+\subsection{Decentraal opslaan van gegevens met IPFS}
+\label{subsec:decentraal-opslaan-van-gegevens}
+Om op decentrale wijze informatie te gaan opslaan en delen op het internet wordt in tegenstelling tot het traditionele web dat vertrouwt op centrale servers, IPFS of InterPlanetary File System gebruikt. Een revolutionair gedistribueerd systeem dat bestanden gaat verspreiden over een gedecentraliseerd netwerk van computers wereldwijd.
+
+\subsection{WalletConnect: een digitaal wallet systeem}
+\label{subsec:een-digitaal-wallet-systeem}
+WalletConnect is een open-source protocol dat gebruikers in staat stelt om veilig en gemakkelijk verbinding te maken tussen gedecentraliseerde applicaties (DApps) en verschillende cryptocurrency-portefeuilles. Met WalletConnect kunnen gebruikers interactie hebben met DApps zonder hun private sleutels of gevoelige informatie bloot te stellen aan de internetomgeving.
 
 \subsection{Aanmaken van een digitale portemonnee}
 \label{sec:aanmaken-digitale-portemonnee}
