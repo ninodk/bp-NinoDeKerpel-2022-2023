@@ -587,7 +587,21 @@ Merk op dat alsook dit door de OpenZeppelin bibliotheek wordt geleverd dat boven
 \label{par:variabelen-brand-store-contract}
 Net zoals bij het BrandNFT contract wordt hier een waarde bijgehouden voor het identificeren van elk uniek digitaal merk item. We willen de maker van de digitale objecten automatisch royalties of comnissies doorstorten wanneer deze merk items of NFTs worden doorverkocht. Daarom houden we het blockchain adres van de eigenaar van het merk bij, dat ook de eigenaar van het contract is in de variabele \textit{brandOwner}. Het keyword \textit{payable} laat geldtransacties van en naar het adres toe.
 \newline\\
-De variabele \textit{listingPrice} stelt het percentage voor die de digitale maker krijgt dat op de waarde berekent wordt van de token die op het netwerk is gepubliceerd.
+De variabele \textit{listingPrice} stelt het percentage voor die de digitale maker krijgt op de doorverkoop.
+
+\paragraph{Een struct van een BrandItem}
+\label{par:struct-brand-item}
+In de code definiëren we een struct van een BrandItem dat de vorm bepaald van een BrandItem. Men kan het vergelijken met de NFT, of het merk product, in een doos of verpakking te steken waarop we dan een prijs en barcode plakken die we dan in de winkelrekken kunnen plaatsen.
+
+\paragraph{Methodes}
+\label{par:methodes-brandstore}
+De methode \textit{getListingPrice()} willen we kunnen gebruiken en opvragen in onze front-end van onze applicatie. 
+\newline\\
+De methode \textit{createBrandItem()} krijgt het smart contract adres van de BrandNFT, het betreffende tokenId en de prijs als argument binnen dat gebruikt wordt om een BrandItem aan te maken volgens de struct die we al reeds hebben besproken. Als het product een digitale schoen is, dan is deze methode het mechanisme dat het in de digitale schoenendoos steekt. Uiteindelijk wordt het eigendomsrecht van de NFT overgedragen naar het BrandStore Smart Contract, zodat die later kan worden overgedragen naar de koper. Het product zit in de doos en is klaar voor verkoop. 
+\newline\\
+De methode \textit{createMarketSale()} gaat de verkoop van een merk item afhandelen door de corresponderende NFT van het BrandNFT contract op te halen, en dus te controleren op bestaan en geldigheid. Er moet ook worden gecontroleerd of de vraagprijs overeenkomt met de prijs die wordt doorgegeven of bewijze van spreken op tafel wordt gelegd. Als alles inorde blijkt te zijn, kunnen we het product en het eigendomsrecht overdragen aan de koper. 
+\newline\\
+We sluiten het contract af met methodes die instaan voor het terug geven van de producten die te koop staan met \textit{fetchBrandItems()}, de aangekochte producten door een gebruiker met \textit{fetchMyNFTs()} en een methode de NFTs retourneert die de digitale maker heeft gecreëerd.
 
 \subsection{Stap 04 - Wallet-Connect}
 \label{subsec:stap04-wallet-connect}
