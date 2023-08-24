@@ -421,70 +421,124 @@ Om de applicatie grafisch te voorzien van stijl heb ik gebruik gemaakt van Tailw
 \label{subsubec:polygon-keuze-blockchain-k3}
 Ik heb ervoor gekozen om Koncept3 te laten draaien op het Polygon blockchain netwerk, weliswaar het testnetwerk Polygon Mumbai.
 \newline\\
-We maken gebruik van \href{infuro.io}{Infura} om die ons een gemakkelijk te gebruiken interface biedt voor interactie met Ethereum blockchain netwerken, en dus ook Polygon. Navigeer naar de website, maak een account aan en creëer een nieuw Web3 API project.
+We maken gebruik van \href{infuro.io}{Infura} die ons een gemakkelijk te gebruiken interface biedt voor interactie met Ethereum blockchain netwerken, en dus ook Polygon. Navigeer naar de website, maak een account aan en creëer een nieuw Web3 API project.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/koncept3/create-web3-api-infura.png}
+    \caption[Nieuw Web3 API Project Infura]{Nieuw Web3 API Project aanmaken in Infura}
+    \label{fig:nieuw-web3-api-project-infura}
+\end{figure}
+Hierna krijgt men een overzicht van de beschikbare eindpunten of endpoints dat bestaat uit een URL met als laatste deel uw unieke sleutel of API key, die werd aangemaakt bij het creëren van uw project. Het is te vergelijken met een wachtwoord die u toegang geeft tot een interface van een blockchain zodat communicatie en interactie mogelijk wordt. Het is dus af te raden om deze sleutel te verspreiden of publiek toegankelijk te maken. We hebben deze API sleutel later nodig dus hou die zeker bij de hand.
+\newline\\
+In deze handleiding maken we gebruik van het Polygon Mumbai testnetwerk en dus de endpoint op figuur \ref{fig:polygon-mumbai-api-endpoint-infura}. 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/koncept3/polygon-mainnet-infura-api.png}
+    \caption[Polygon Mainnet API Endpoint]{Polygon Mainnet API Endpoint}
+    \label{fig:polygon-mainnet-api-endpoint-infura}
+\end{figure}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/koncept3/polygon-mainnet-infura-api-ipfs.png}
+    \caption[Polygon Mumbai API Endpoint]{Polygon Mumbai API Endpoint}
+    \label{fig:polygon-mumbai-api-endpoint-infura}
+\end{figure}
 
+\subsubsection{Decentrale opslag van gegevens met IPFS}
+\label{sec:decentrale-opslag-gegevens-IPFS}
+Zoals eerder werd uitgelegd in de literatuurstudie \ref{sec:decentrale-opslag-gegevens-IPFS} maken we gebruik van IPFS om gegevens decentraal op te slaan. Net zoals in de vorige stap maken we gebruik van Infura om een IPFS project aan te maken, die voor ons de infrastructuur levert om op een gemakkelijke manier te interageren met het gedistribueerd systeem.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/koncept3/create-ipfs-infura.png}
+    \caption[Nieuw IPFS API Project Infura]{Nieuw IPFS API Project aanmaken in Infura}
+    \label{fig:polygon-mumbai-api-endpoint-infura}
+\end{figure}
+Infura verplicht ons een uniek subdomein aan te maken om onder andere het hoog netwerk verkeer onder controle te houden door steeds meer ontwikkeling van gedecentraliseerde applicaties (DApps). Een voorbeeld van de instellingen is te zien op de figuur \ref{fig:dedicated-gateway-ipfs-infura}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/koncept3/dedicated-gateway-ipfs.png}
+    \caption[Instellen van een uniek subdomein]{Instellen van een uniek subdomein}
+    \label{fig:dedicated-gateway-ipfs-infura}
+\end{figure}
+Op figuur \ref{fig:overzicht-ipfs-project} een finaal overzicht.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/koncept3/api-key-summary-ipfs.png}
+    \caption[Overzicht IPFS API project]{Overzicht IPFS API project}
+    \label{fig:overzicht-ipfs-project}
+\end{figure}
 
-\subsubsection{Installeren van nodige afhankelijkheden (dependencies)}
-\label{sec:installeren-dependencies}
-\paragraph{Hardhat decentrale ontwikkelomgeving}
-\label{par:hardhat-decentrale-ontwikkelomgeving}
+\subsubsection{Hardhat decentrale ontwikkelomgeving}
+\label{subsubsec:hardhat-decentrale-ontwikkelomgeving}
 Voor het bouwen, onderhouden en testen van mijn decentrale ontwikkelomgeving gebruik ik het HardHat framework. Het raamwerk zorgt ervoor dat ik op een gemakkelijke manier Smart Contracts kan publiceren en testen op test- als echte blockchain netwerken.
 \newline\\ 
-Het installeren en configureren van Hardhat wordt duidelijk uitgelegd in de \href{https://hardhat.org/hardhat-runner/docs/getting-started}{documentatie}.
+Het installeren en configureren van Hardhat wordt duidelijk uitgelegd in de \href{https://hardhat.org/hardhat-runner/docs/getting-started}{documentatie}. 
 
-\subsubsection{Initialiseren van de lokale Hardhat Smart Contract omgeving}
-\label{sec:hardhat-initialiseren}
-
-
-
-\subsubsection{Lokale omgevingsvariabelen}
-\label{sec:lokale-omgevingsvariabelen}
-Lokale omgevingsvariabelen worden gebruikt om informatie op te slaan die specifiek is voor een bepaalde toepassing of proces dat op een computer draait. Het bevat een reeks van sleutel-waarde paren die gebruikt kunnen worden tijdens het uitvoeren van de applicatie.
+\paragraph{Lokale omgevingsvariabelen}
+\label{par:lokale-omgevingsvariabelen}
+Lokale omgevingsvariabelen worden gebruikt om gevoelige informatie op te slaan die specifiek is voor een bepaalde toepassing of proces dat op een computer draait. Het bevat een reeks van sleutel-waarde paren die gebruikt kunnen worden tijdens het uitvoeren van de applicatie. Hier gaan we onder andere onze API sleutels van onze Infura projecten als andere informatie die niet voor het publiek toegankelijk mag zijn gaan opslaan. Hier kunnen we ook specificeren of we in een testomgeving of productieomgeving bevinden, dat bepaald of we het testnetwerk of het echte netwerk van een blockchain gebruiken.
 \newline\\
-Applicaties vereisen vaak verschillende configuratie-instellingen, zoals  sleutels voor database verbindingen, API-sleutels of andere gevoelige informatie. Lokale omgevingsvariabelen kunnen worden gebruikt om deze informatie veilig op te slaan, zonder deze bloot te stellen in configuratiebestanden of broncode. Het kan ook gebruikt worden voor ontwikkelaars om ontwikkel -en testomgevingen te configureren of systeem instellingen op te slaan specifiek voor een bepaalde gebruiker.
-\newline\\
-In de verdere configuratie van Hardhat maken we een verborgen bestand voor lokale omgevingsvariabelen waar API-sleutels van uw account van Polygon en Infura worden opgeslaan
+Hiervoor is het installeren van \href{https://www.npmjs.com/package/dotenv}{npm: dotenv} noodzakelijk. Een voorbeeld van een .env bestand is te vinden in bijlagen (\ref{apxsubsubsec:koncept3-dotenv-bestand}).
 
-\subsubsection{Configureren van de lokale Hardhat Smart Contract omgeving}
-\label{sec:hardhat-configureren}
-Volg volgende stappen:
-\begin{enumerate}
-    \item Maak een nieuw bestand in de root van het project en geef het de naam: \lstinline{.env}
-    \item Kopieer de API-sleutel van uw Polygon account en plak deze in het \lstinline{.env} bestand
-    \item Navigeer naar de website van \href{infura.io}{Infura}, klik op 'Endpoints' en kopieer de API-sleuten naar het \lstinline{.env} bestand.
-    \item Installeer de \href{https://www.npmjs.com/package/dotenv}{npm dotenv} package met het commando: \lstinline{npm install dotenv}.
-Het .env bestand kan er als volgt uitzien:
-\begin{lstlisting}
-POLYGONSCAN_API_KEY="EEPVS9ZVVR2Y6ZWCN9ZIX6ME6E2RH7QT5J"
-INFURA_API_KEY="29f03676a1bb4744bd76f26a38359346"
-\end{lstlisting}
-\item Open het bestand: \lstinline{hardhat.config.js}
-\item Navigeer opnieuw naar de  website van \href{infura.io}{Infura} en kopieer de URL voor het Mumbai testnet en het Polygon mainnet
-\item Vervang de API-sleutel in de URL door een verwijzing naar de variabele in het .env bestand
-\end{enumerate}
-
-Het hardhat.config.js bestand moet er als volgt uitzien: 
+\paragraph{hardhat.config.ts}
+\label{par:hardhat-config}
+In het configuratiebestand van Hardhat schrijven we neer hoe en met welke gegevens we interactie aangaan met een blockchain netwerk. De API sleutels van het Web3 API project die we daarnet hebben aangemaakt op Infura moeten we hier definiëren, afkomstig uit onze omgevingsvariabelen en dus afgeschermd voor de buitenwereld. Een voorbeeld van hoe dit bestand er kan uitzien is te vinden in bijlagen (\ref{apxsubsubsec:hardhat-config}).
 
 \subsection{Stap 02 - UI Design}
 \label{sec:stap-02-ui-design}
-We verwijzen steeds naar de code en de stappen in de \href{https://github.com/ninodk/Koncept3/Step-02-UI-Design}{GitHub-repository}.
-\newline\\
+In deze stap wordt een basis uitgewerkt voor de grafische user interface (GUI) van de applicatie en is verder in detail te bekijken in de \href{https://github.com/ninodk/Koncept3/Step-02-UI-Design}{GitHub-repository}. Hieronder zijn enkele schermafbeeldingen te zien van het eindresultaat.
 
+\paragraph{Home pagina}
+\label{par:home-pagina}
 \begin{figure}[H]
     \centering
     \includegraphics[width=1\textwidth]{images/wat-is-blockchain/home-page-1.png}
-    \caption[Homepagina van Koncept3]{Homepagina van Koncept3 (1/2) \newline Bron: Koncept3}
-    \label{fig:home-page}
+    \caption[Home pagina van Koncept3]{Homepagina van Koncept3 (1/2)}
+    \label{fig:home-page-2-2}
 \end{figure}
-
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=1\textwidth]{images/wat-is-blockchain/home-page-2.png}
-    \caption[Homepagina van Koncept3]{Homepagina van Koncept3 (2/2) \newline Bron: Koncept3}
-    \label{fig:home-page}
+    \caption[Homepagina van Koncept3]{Homepagina van Koncept3 (2/2)}
+    \label{fig:home-page-1-2}
 \end{figure}
 
+\paragraph{Collections pagina}
+\label{par:collections-pagina}
+
+\paragraph{Create NFT pagina}
+\label{par:create-nft-pagina}
+
+\paragraph{NFT Detail pagina}
+\label{par:NFT-detail-pagina}
+
+\paragraph{Events pagina}
+\label{par:events-pagina}
+
+\paragraph{Create Event pagina}
+\label{par:create-event-pagina}
+
+\paragraph{Events Detail pagina}
+\label{par:event-detail-pagina}
+
+\paragraph{Contests pagina}
+\label{par:contests-pagina}
+
+\paragraph{Create Contests pagina}
+\label{par:create-contest-pagina}
+
+\paragraph{Contests Detail pagina}
+\label{par:contest-detail-pagina}
+
+\paragraph{Creator Space pagina}
+\label{par:creator-space-pagina}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/wat-is-blockchain/creator-page.png}
+    \caption[Makers pagina]{Creator Space Page \newline Bron: Koncept3}
+    \label{fig:aanmaken-van-NFT}
+\end{figure}
 
 \begin{figure}[H]
     \centering
@@ -495,17 +549,46 @@ We verwijzen steeds naar de code en de stappen in de \href{https://github.com/ni
 
 \subsection{Stap 03 - Smart Contract Development}
 \label{subsec:smart-contracts}
-We verwijzen steeds naar de code en de stappen in de 
-\href{https://github.com/ninodk/Koncept3/Step-03-Smart-Contract-Development}{GitHub-repository}.
+In deze stap gaan we van start met het opstellen van onze Smart Contracts. Hiervoor maken we gebruik van de OpenZeppelin bibliotheek dat een veilige Smart Contract ontwikkelomgeving biedt, de mogelijkheid geeft om contract standaarden ERC20 (\ref{apxsubsec:erc20-token-standaard}) en ERC721 (\ref{apxsubsec:erc721-token-standaard}) te implementeren en zelf verder uit te breiden. Verdere uitleg en de manier van installeren wordt uitgelegd in de \href{https://github.com/OpenZeppelin/openzeppelin-contracts}{OpenZeppelin GitHub repository}.
+\newline\\
+We bespreken het smart contract \textbf{BrandNFT.sol} (\ref{apxsubsubsec:brandnft-smart-contract}) en \textbf{BrandStore.sol} (\ref{apxsubsubsec:brandstore-smart-contract}) die geschreven zijn voor de Koncept3 DApp. De volledige smart contract code is beschikbaar in bijlage of in de \href{https://github.com/ninodk/Koncept3/Step-03-Smart-Contract-Development}{GitHub-repository} met een meer uitgebreide code documentatie.
 
-\subsubsection{NFT Smart Contract}
-\label{sec:nft-smart-contract}
-Zie bijlage
+\subsubsection{BrandNFT Smart Contract}
+\label{subsubsec:nft-smart-contract}
+\paragraph{Implementatie van ERC721URIStorage}
+\label{par:token-standaard-ERC721URIStorage}
+Het BrandNFT Smart Contract implementeert de token standaard ERC721URIStorage, dat een uitbreiding is op de token standaard ERC721 zodat we een URI van een NFT kunnen instellen en opslaan. Een Uniform Resource Identifier (URI) verwijst naar de locatie van de metadata waarin details zoals de naam, beschrijving, attributen en afbeelding van de NFT te vinden zijn en dus door de houder kan worden aangeroepen. 
+\newline\\
+Merk op dat we deze contract standaarden kunnen implementeren en uitbreiden door het gebruik van de OpenZeppelin bibliotheek die bovenaan het contract geïmporteerd wordt.
 
+\paragraph{Argumenten en variabelen}
+\label{par:argumenten-variabelen-brandnft-smart-contract}
+Binnen het contract wordt een tokenId variabele bijhouden die elke token op unieke wijze gaat identificeren. Het contract krijgt het adres van het BrandStore Smart Contract als argument om het beheer van deze NFTs in handen te geven van de brandStore. Het krijgt de verantwoordelijkheid om transacties en verandering in eigenaarschap van deze tokens af te handelen. 
 
-\subsubsection{NFT Marketplace Smart Contract}
+\paragraph{Aanmaken van de token}
+\label{par:aanmaken-van-token-brandnft-contract}
+De methode \textit{createToken()} staat in voor het aanmaken van een NFT, het registreren van de maker van het digitaal object en het instellen van de tokenURI die wordt meegegeven als argument. In deze functie geven we ook het BrandStore Smart Contract de toestemming om de tokens van eigenaar te doen veranderen met \textit{setApprovalForAll}.
+
+\paragraph{Registreren en afvuren van een Event}
+\label{par:registreren-afvuren-event}
+Om de front-end van onze applicatie op de hoogte te brengen van het moment van creatie van een nieuwe NFT definiëren we het Event \textit{BrandNFTCreated} en "emitten" of vuren we deze af in de createToken methode.
+
+\subsubsection{BrandStore Smart Contract}
 \label{subsubsec:nft-marketplace-contract}
-Zie bijlage
+Het BrandStore Smart Contract legt de regels van de digitale winkel van het merk op en staat in voor het beheer van de NFTs en behandeld de transacties die hiermee gepaard gaan. Binnen dit contract spreken we van een BrandItem, dat hetzelfde lijkt als een BrandNFT, maar toch verschillend is. Een BrandNFT kan men vergelijken met een effectief uniek product, dat nog niet in de winkelrekken ligt of zogezegd te koop staat. Het product bestaat gewoon. Een BrandItem wordt gevormd wanneer het effectief beschikbaar wordt in de cataloog van het merk en op de toonbank wordt gelegd met meegegeven prijs.
+
+\paragraph{ReentrancyGuard}
+\label{par:reentrancyguard-brand-store-contract}
+Het smart contract implementeert het ontwerp patroon en veiligheidsmechanisme \textit{ReeantrancyGuard} voor het te beveiligen tegen gebruikers die steeds het contract aanroepen met slechte bedoelingen.
+\newline\\
+Merk op dat alsook dit door de OpenZeppelin bibliotheek wordt geleverd dat bovenaan het contract geïmporteerd wordt.
+
+\paragraph{Instellen van variabelen en royalties}
+\label{par:variabelen-brand-store-contract}
+Net zoals bij het BrandNFT contract wordt hier een waarde bijgehouden voor het identificeren van elk uniek digitaal merk item. We willen de maker van de digitale objecten automatisch royalties of comnissies doorstorten wanneer deze merk items of NFTs worden doorverkocht. Daarom houden we het blockchain adres van de eigenaar van het merk bij, dat ook de eigenaar van het contract is in de variabele \textit{brandOwner}. Het keyword \textit{payable} laat geldtransacties van en naar het adres toe.
+\newline\\
+De variabele \textit{listingPrice} stelt het percentage voor die de digitale maker krijgt dat op de waarde berekent wordt van de token die op het netwerk is gepubliceerd.
+
 \subsection{Stap 04 - Wallet-Connect}
 \label{subsec:stap04-wallet-connect}
 We verwijzen steeds naar de code en de stappen in de 
