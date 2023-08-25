@@ -568,10 +568,24 @@ In het configuratie bestand \textbf{hardhat.config.ts} \ref{apxsubsubsec:hardhat
 
 \subsection{Stap 04 - Opzetten van een wallet structuur}
 \label{subsec:stap04-wallet-connect}
-In deze stap gaan we een wallet structuur opzetten met \href{https://walletconnect.com/}{WalletConnect} dat gebruik maakt van \href{https://wagmi.sh/}{Wagmi} voor een feilloze verbinding tussen een DApp en de digitale portemonnee van de eindgebruiker. De structuur ondersteunt het gebruik van verschillende soorten digitale wallet applicaties. De meest populaire is Metamask, dat is aangehaald in de literatuurstudie (\ref{subsubsec:metamask}).
+In deze stap gaan we een wallet structuur opzetten met \href{https://walletconnect.com/}{WalletConnect} dat gebruik maakt van \href{https://wagmi.sh/}{Wagmi} voor een feilloze verbinding tussen een DApp en de digitale portemonnee van de eindgebruiker. De structuur ondersteunt het gebruik van verschillende soorten digitale wallet applicaties. De meest populaire is Metamask.
 \newline\\
 Om de bibliotheek van WalletConnect te installeren binnen een React Next.js project raad ik aan volgende \href{https://docs.walletconnect.com/2.0/web3modal/react/wagmi/installation}{documentatie} te bekijken. Voor de implementatie verwijs ik naar mijn \href{https://github.com/ninodk/Koncept3/Step-04-Wallet-Connect}{GitHub-repository}.
 
+\paragraph{Aanmaken van een Metamask digitale portemonnee}
+\label{par:aanmaken-digitale-portemonnee-metamask}
+De meest populaire digitale wallet applicatie voor het verbinden met gedecentraliseerde applicaties (DApps) is Metamask. Hieronder wordt er stap voor stap beschreven hoe het aanmaken van een digitale wallet in zijn werking gaat.
+\begin{enumerate}
+    \item Installeer de \href{https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn}{Metamask-extensie} voor je browser (beschikbaar voor Chrome, Firefox, Edge en Brave) en klik op de knop \"Add to Chrome\" (of de overeenkomstige knop voor je browser).
+    \item Nadat de installatie is voltooid, zou er een nieuwe pictogram van Metamask in je browserbalk moeten verschijnen. Klik op dit pictogram om Metamask te openen.
+    \item Klik op de knop "Create a Wallet" (of "Een portemonnee aanmaken") om een nieuwe wallet aan te maken.
+    \item Lees en accepteer de gebruiksvoorwaarden en klik op "Next".
+    \item Maak een wachtwoord aan voor je wallet. Het wachtwoord moet minimaal acht tekens lang zijn en moet ten minste één hoofdletter, één kleine letter en één cijfer bevatten.
+    \item Maak een back-up van je seed phrase (ook bekend als de herstelzin). Dit is een reeks van 12 woorden die je nodig hebt om toegang te krijgen tot je wallet als je ooit je wachtwoord vergeet of als je computer crasht. Schrijf deze seed phrase op een stuk papier en bewaar het op een veilige plek, buiten het bereik van anderen en weg van internet.
+    \item Bevestig de seed phrase door de woorden in de juiste volgorde in te voeren en klik op "Confirm".
+    \item Gefeliciteerd, je hebt nu succesvol een Metamask wallet aangemaakt!
+\end{enumerate}
+Let op: Bewaar je wachtwoord en seed phrase op een veilige plek en deel deze informatie nooit met iemand anders.
 \subsubsection{Eindresultaat}
 \label{subsubsec:stap-04-eindresultaat}
 
