@@ -412,6 +412,15 @@ Het aanmaken van een Next.js applicatie dat steunt op het raamwerk van React om 
     npx create-next-app <naam-project> --typescript
 \end{lstlisting}
 Een geschikte locatie uitkiezen op uw computer is aangeraden vooraleer dit in te voeren in een terminal naar keuze.
+\newline\\
+Om het project uit te voeren in ontwikkelomgeving gebruiken we het commando:
+\begin{lstlisting}
+    npm run dev
+\end{lstlisting}
+In productieomgeving:
+\begin{lstlisting}
+    npm run build && npm start
+\end{lstlisting}
 
 \subsubsection{Tailwind CSS}
 \label{sec:tailwind-css}
@@ -551,7 +560,7 @@ In deze stap wordt een basis uitgewerkt voor de grafische user interface (GUI) v
 \label{subsec:smart-contracts}
 In deze stap gaan we van start met het opstellen van onze Smart Contracts. Hiervoor maken we gebruik van de OpenZeppelin bibliotheek dat een veilige Smart Contract ontwikkelomgeving biedt, de mogelijkheid geeft om contract standaarden ERC20 (\ref{apxsubsec:erc20-token-standaard}) en ERC721 (\ref{apxsubsec:erc721-token-standaard}) te implementeren en zelf verder uit te breiden. Verdere uitleg en de manier van installeren wordt uitgelegd in de \href{https://github.com/OpenZeppelin/openzeppelin-contracts}{OpenZeppelin GitHub repository}.
 \newline\\
-We bespreken het smart contract \textbf{BrandNFT.sol} (\ref{apxsubsubsec:brandnft-smart-contract}) en \textbf{BrandStore.sol} (\ref{apxsubsubsec:brandstore-smart-contract}) die geschreven zijn voor de Koncept3 DApp. De volledige smart contract code is beschikbaar in bijlage of in de \href{https://github.com/ninodk/Koncept3/Step-03-Smart-Contract-Development}{GitHub-repository} met een meer uitgebreide code documentatie.
+We bespreken het smart contract \textbf{BrandNFT.sol} (\ref{apxpar:brandnft-smart-contract}) en \textbf{BrandStore.sol} (\ref{apxpar:brandstore-smart-contract}) die geschreven zijn voor de Koncept3 DApp. De volledige smart contract code is beschikbaar in bijlage of in de \href{https://github.com/ninodk/Koncept3/Step-03-Smart-Contract-Development}{GitHub-repository} met een meer uitgebreide code documentatie.
 
 \subsubsection{BrandNFT Smart Contract}
 \label{subsubsec:nft-smart-contract}
@@ -565,13 +574,13 @@ Merk op dat we deze contract standaarden kunnen implementeren en uitbreiden door
 \label{par:argumenten-variabelen-brandnft-smart-contract}
 Binnen het contract wordt een tokenId variabele bijhouden die elke token op unieke wijze gaat identificeren. Het contract krijgt het adres van het BrandStore Smart Contract als argument om het beheer van deze NFTs in handen te geven van de brandStore. Het krijgt de verantwoordelijkheid om transacties en verandering in eigenaarschap van deze tokens af te handelen. 
 
-\paragraph{Aanmaken van de token}
-\label{par:aanmaken-van-token-brandnft-contract}
-De methode \textit{createToken()} staat in voor het aanmaken van een NFT, het registreren van de maker van het digitaal object en het instellen van de tokenURI die wordt meegegeven als argument. In deze functie geven we ook het BrandStore Smart Contract de toestemming om de tokens van eigenaar te doen veranderen met \textit{setApprovalForAll}.
-
 \paragraph{Registreren en afvuren van een Event}
 \label{par:registreren-afvuren-event}
 Om de front-end van onze applicatie op de hoogte te brengen van het moment van creatie van een nieuwe NFT definiëren we het Event \textit{BrandNFTCreated} en "emitten" of vuren we deze af in de createToken methode.
+
+\paragraph{Methodes}
+\label{par:aanmaken-van-token-brandnft-contract}
+De methode \textit{createToken()} staat in voor het aanmaken van een NFT, het registreren van de maker van het digitaal object en het instellen van de tokenURI die wordt meegegeven als argument. In deze functie geven we ook het BrandStore Smart Contract de toestemming om de tokens van eigenaar te doen veranderen met \textit{setApprovalForAll}.
 
 \subsubsection{BrandStore Smart Contract}
 \label{subsubsec:nft-marketplace-contract}
@@ -595,17 +604,75 @@ In de code definiëren we een struct van een BrandItem dat de vorm bepaald van e
 
 \paragraph{Methodes}
 \label{par:methodes-brandstore}
-De methode \textit{getListingPrice()} willen we gebruiken en kunnen opvragen in onze front-end van onze applicatie. 
+De methode \textit{getListingPrice()} willen we gebruiken en kunnen opvragen in onze front-end van onze applicatie zodat we dit niet hard hoeven schrijven. 
 \newline\\
-De methode \textit{createBrandItem()} krijgt het smart contract adres van de BrandNFT, het betreffende tokenId en de prijs als argument binnen dat gebruikt wordt om een BrandItem aan te maken volgens de struct die we al reeds hebben besproken. Als het product een digitale schoen is, dan is deze methode het mechanisme dat het in de digitale schoenendoos steekt. Uiteindelijk wordt het eigendomsrecht van de NFT overgedragen naar het BrandStore Smart Contract, zodat die later kan worden overgedragen naar de koper. Het product zit in de doos en is klaar voor verkoop. 
+De methode \textit{createBrandItem()} krijgt het BrandNFT smart contract adres, een tokenId en de prijs binnen als argumenten dat gebruikt wordt om een BrandItem aan te maken volgens de struct die we al reeds hebben besproken. Als het product een digitale schoen is, dan is deze methode het mechanisme dat het in de digitale schoenendoos steekt. Op het einde wordt het eigendomsrecht van de NFT overgedragen naar het BrandStore Smart Contract, zodat die later kan worden overgedragen naar de koper. Het product zit in de doos en is klaar voor verkoop. 
 \newline\\
-De methode \textit{createMarketSale()} gaat de verkoop van een merk item afhandelen door de corresponderende NFT van het BrandNFT contract op te halen, en dus te controleren op bestaan en geldigheid. Er moet ook worden gecontroleerd of de vraagprijs overeenkomt met de prijs die wordt doorgegeven of bewijze van spreken op tafel wordt gelegd. Als alles inorde blijkt te zijn, kunnen we het product en het eigendomsrecht overdragen aan de koper. 
+De methode \textit{createMarketSale()} gaat de verkoop van een merk item afhandelen door de betreffende NFT van het BrandNFT contract op te halen, en te controleren op bestaan en geldigheid. Er wordt ook gecontroleerd of de vraagprijs overeenkomt met de prijs die wordt doorgegeven. Als alles geldig is dan kunnen we het product en het eigendomsrecht overdragen aan de koper. 
 \newline\\
-We sluiten het contract af met methodes die instaan voor het terug geven van de producten die te koop staan met \textit{fetchBrandItems()}, de aangekochte producten door een gebruiker met \textit{fetchMyNFTs()} en een methode de NFTs retourneert die de digitale maker heeft gecreëerd.
+We sluiten het contract af met methodes die instaan voor het retourneren van de NFTs die te koop staan met \textit{fetchBrandItems()}, de aangekochte NFTs door een gebruiker met \textit{fetchMyNFTs()} en een methode \textit{fetchBrandItemsCreated} die de NFTs retourneert die de digitale maker heeft gecreëerd.
 
-\subsection{Stap 04 - Wallet-Connect}
+\subsubsection{Compileren en testen van het Smart Contract}
+\label{subsubsec:testen-smart-contract}
+Voor het compileren en testen van onze smart contracts maken we gebruik van de Hardhat bibliotheek.
+\paragraph{Compileren}
+\label{par:compileren-smart-contract}
+Alvorens we van start gaan met het verder implementeren van onze applicatie gaan we onze smart contracts eens compileren om te controleren of het geen schrijffouten bevat, geen haakjes vergeten zijn, etc. Dit doen we met het commando 
+\begin{lstlisting}
+    npx hardhat compile
+\end{lstlisting}
+
+Na het succesvol compileren worden de mappen \textit{artifacts} en \textit{typechain-types} toegevoegd. De \textit{artifacts} map bevat een ABI of Application Binary Interface van het contract in JSON formaat die gebruikt wordt in de front-end van onze applicatie om te kunnen communiceren met ons smart contract. De \textit{typechain-types} creëert een type van elk smart contract zodat we typeringen kunnen hebben in onze front-end, dat ons onder andere meer informatie geeft over wat de methode van ons verwacht.
+\paragraph{Testen}
+\label{par:testen-smart-contract}
+Na het compileren weten we zeker dat onze smart contracts schrijffout vrij zijn. Maar dit wil niet zeggen dat er nog logische fouten inzetten. Daarom is het ook belangrijk om de code te gaan testen. In bijlage \ref{apxpar:brand-nft-store-smart-contract-test} staat de testcode die ik heb geschreven om de voornaamste geschreven regels van het smart contract BrandNFT en BrandStore te testen. De code is ook te vinden in mijn \href{https://github.com/ninodk/Koncept3/blob/main/server/src/test/brand-nft-store.spec.ts}{GitHub repository}.
+\newline\\
+De testcode kan uitgevoerd worden met het volgende commando: 
+\begin{lstlisting}
+    npx hardhat test
+\end{lstlisting}
+\paragraph{Foutje gemaakt?}
+\label{par:foutje-gemaakt-smart-contract}
+Bij het verbeteren van een fout of het aanpassen van code moeten we het smart contract opnieuw gaan compileren en testen. We voeren het volgende commando uit om onze gecompileerde mappen te verwijderen:
+\begin{lstlisting}
+    npx hardhat clean
+\end{lstlisting}
+De ge-update versie van ons smart contract gaan we dan opnieuw compileren en testen met de commando's van hierboven.
+
+\subsubsection{Publiceren van het Smart Contract}
+\label{subsubsec:compileren-smart-contract}
+Het publiceren van een smart contract is te vergelijken met de backend server starten van uw applicatie in de traditionele context van web ontwikkeling. Alleen in de context van blockchain betekent iets publiceren, iets permanent opslaan. Om onszelf toe te laten fouten te maken bij het opstellen van smart contract code of andere functionaliteiten maken we gebruik van test netwerken. Zo kunnen we "trial and error" gewijs ontwikkelen waar we nog fouten mogen maken. Het contract bevindt zich dan nog niet in de echte decentrale wereld.
+
+\paragraph{Hardhat Local Test Network}
+\label{par:hardhat-local-test-netwerk}
+De Hardhat bibliotheek voorziet een lokaal testnetwerk dat ons ook nog eens voorziet van Ethereum test tokens die we kunnen gebruiken om transactiekosten te betalen tijdens het testen. Het lokaal test netwerk kan worden opgestart met volgende commando:
+\begin{lstlisting}
+npx hardhat node
+\end{lstlisting}
+
+\paragraph{Polygon Mumbai Testnet}
+\label{par:polygon-mumbai-testnet}
+Het blockchain netwerk Polygon voorziet het Mumbai Testnet als test netwerk, dat niet lokaal draait en iets meer aansluit bij hoe het in de realiteit te werk gaat. Hier kunnen we ook voorzien worden van MATIC test tokens. MATIC is de cryptovaluta die binnen het ecosysteem van Polygon wordt gebruikt. Het aanvragen en versturen van test tokens naar uw blockchain adres kan via volgende \href{https://faucet.polygon.technology/}{link}.
+
+\paragraph{Deploy script}
+\label{par:deploy-script-smart-contract}
+Eens men beslist heeft welk test netwerk te gebruiken kunnen we het smart contract publiceren door een deploy script uit te voeren. Een voorbeeld van zo een script is te vinden in bijlage \ref{apxpar:deploy-script} of via de \href{https://github.com/ninodk/Koncept3/blob/main/server/src/scripts/deploy.ts}{GitHub repository link}. Merk op dat op het einde van het script het smart contract adres van BrandNFT en BrandStore naar een nieuw bestond wordt geschreven om dit te kunnen gebruiken in de frontend van onze applicatie.  
+\newline\\
+Het script uitvoeren doen we met het volgende commando voor een JavaScript project:
+\begin{lstlisting}
+npx hardhat run scripts/deploy.js --network <hardhat-config-network-name>
+\end{lstlisting}
+Voor een Typescript project:
+\begin{lstlisting}
+npx hardhat run scripts/deploy.ts --network <hardhat-config-network-name>
+\end{lstlisting}
+In het configuratie bestand \textbf{hardhat.config.ts} \ref{apxsubsubsec:hardhat-config} hebben we \textit{hardhat} gedefinieerd voor het lokale test netwerk, \textit{polygon\_mumbai} en \textit{polygon\_mainnet} voor dat van het Polygon netwerk. Als deze namen niet overeenkomen krijgt men een foutmelding en kan het contract niet gepubliceerd worden.
+\paragraph{Toevoegen van een testaccount}
+\label{par:toevoegen-test-account}
+
+\subsection{Stap 04 - Opzetten van een wallet structuur}
 \label{subsec:stap04-wallet-connect}
-In deze stap gaan we een wallet structuur opzetten die de verbinding tussen onze gedecentraliseerde app (DApp) en de digitale portemonnee van de eindgebruiker mogelijk maakt. Hiervoor gebruiken we \href{https://walletconnect.com/}{WalletConnect}. De structuur ondersteunt het gebruik van verschillende soorten digitale wallet applicaties. De meest populaire is Metamask, dat is aangehaald in de literatuurstudie (\ref{subsubsec:metamask}).
+In deze stap gaan we een wallet structuur opzetten met \href{https://walletconnect.com/}{WalletConnect} dat gebruik maakt van \href{https://wagmi.sh/}{Wagmi} voor een feilloze verbinding tussen een DApp en de digitale portemonnee van de eindgebruiker. De structuur ondersteunt het gebruik van verschillende soorten digitale wallet applicaties. De meest populaire is Metamask, dat is aangehaald in de literatuurstudie (\ref{subsubsec:metamask}).
 \newline\\
 Om de bibliotheek van WalletConnect te installeren binnen een React Next.js project raad ik aan volgende \href{https://docs.walletconnect.com/2.0/web3modal/react/wagmi/installation}{documentatie} te bekijken. Voor de implementatie verwijs ik naar mijn \href{https://github.com/ninodk/Koncept3/Step-04-Wallet-Connect}{GitHub-repository}.
 
@@ -644,36 +711,75 @@ een iets gedetailleerder grafisch scherm met enkele opties zoals ons te deconnec
 \clearpage
 
 \subsection{Stap 05 - Frontend NFT Development}
-\label{subsec:stap05-frontend-evet-dev}
-We verwijzen steeds naar de code en de stappen in de 
-\href{https://github.com/ninodk/Koncept3/Step-05-Frontend-NFT-Development}{GitHub-repository}.
+\label{subsec:stap05-frontend-nft-dev}
+Na het grotendeels schrijven van onze kernlogica van onze applicatie in smart contracts kunnen we beginnen met het bouwen van onze frontend van onze applicatie. Want als we momenteel het project zouden uitvoeren, dan kunnen we nog niks doen. In dit gedeelte gaan we onze smart contracts gaan aanroepen, de geschreven logica gebruiken en het resultaat zichtbaar maken voor de eindgebruiker. We bespreken per pagina of functionaliteit het eindresultaat en hoe we te werk zijn gegaan om dit te bereiken. Om het overzichtelijk te houden verwijs ik voor een meer gedetailleerde interesse naar de \href{https://github.com/ninodk/Koncept3/Step-05-Frontend-NFT-Development}{GitHub repository} waar alle code ter beschikking staat.
+
+\paragraph{Create NFT pagina}
+\label{par:collections-pagina}
+Voor het aanmaken van een merk NFT maak ik gebruik van IPFS voor het opslaan van de metadata van de NFT. Die gegevens worden in het invulformulier zoals op figuur \ref{fig:koncept3-create-nft-pagina} ingevoerd door de merk eigenaar. Om mijn voorziene opslagplaats te bereiken gebruik ik mijn uniek subdomein, \textit{API Key} en \textit{API Key Secret} dat we in stap \ref{sec:decentrale-opslag-gegevens-IPFS} hebben aangemaakt. Als het opslaan succesvol is dan krijg ik van IPFS een hashwaarde. Dit wordt gebruikt om de unieke locatie binnen mijn persoonlijke opslagcontainer, binnen het gedistribueerd systeem van IPFS aan te duiden, waar de metadata zich bevindt. Ik roep de methode \textit{createToken()} aan van het BrandNFT contract met de hashwaarde als argument voor de \textit{tokenURI}. Ik wacht tot het Event BrandNFTCreated vanuit het smart contract wordt afgevuurd en mij de tokenId van de NFT levert, die ik doorgeef aan de methode \textit{createBrandItem()} van het BrandStore contract om het merk item op de marktplaats te koop te zetten. 
 \newline\\
-Het eindresultaat:
+Een een nieuwe NFT kan enkel worden aangemaakt door de merk eigenaar, en dus eigenaar van het BrandStore smart contract. Op de figuur \ref{fig:koncept3-create-nft-pagina} zijn we verbonden met het blockchain adres van de eigenaar waardoor de knop 'Create NFT' toegankelijk is
+\newline\\
+
 \begin{figure}[H]
     \centering
-    \includegraphics[width=1\textwidth]{images/wat-is-blockchain/NFTs.png}
-    \caption[NFT Collectie pagina]{NFT Collectie Pagina \newline Bron: Koncept3}
-    \label{fig:nft-page}
+    \includegraphics[width=1\textwidth]{images/koncept3/k3-create-nft.png}
+    \caption[Create NFT pagina]{Create NFT pagina}
+    \label{fig:koncept3-create-nft-pagina}
 \end{figure}
 
-\subsection{Stap 06 - Frontend Event Development}
-\label{subsec:stap06-frontend-evet-dev}
-We verwijzen steeds naar de code en de stappen in de 
-\href{https://github.com/ninodk/Koncept3/Step-06-Frontend-Event-Development}{GitHub-repository}.
-\newline\\
+\paragraph{Collections pagina}
+\label{par:collections-pagina}
+De collectie pagina biedt een overzicht van de merk NFTs die momenteel te koop staan. We doen dit door de methode \textit{fetchBrandItems()} van het BrandStore smart contract aan te roepen. We kunnen een NFT in detail bekijken door de geleverde metadata af te beelden afkomstig uit de tokenURI, en een NFT kopen door de methode \textit{createMarketSale()} aan te roepen.
+
 \begin{figure}[H]
     \centering
-    \includegraphics[width=1\textwidth]{images/wat-is-blockchain/events.png}
-    \caption[Evenement pagina]{Events Pagina \newline Bron: Koncept3}
-    \label{fig:nft-page}
+    \includegraphics[width=1\textwidth]{images/koncept3/k3-collections.png}
+    \caption[Collections pagina]{Collections pagina}
+    \label{fig:koncept3-collections-pagina}
+\end{figure}
+
+\paragraph{NFT Detail pagina}
+\label{par:nft-detail-pagina}
+Voor het weergeven van de details van een NFT wordt opnieuw de methode \textit{fetchBrandItems()} aangeroepen vanuit het BrandStore contract. Voor elk BrandItem halen we de metadata door de tokenURI of hashwaarde door te geven aan de API van IPFS, die ons toegang verleent tot onze opslagcontainer door de combinatie van onze \textit{API Key} en \textit{API Key Secret}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/koncept3/k3-collections-NFT-detail.png}
+    \caption[NFT Detail pagina]{NFT Detail pagina}
+    \label{fig:koncept3-nft-detail-pagina}
+\end{figure}
+
+\paragraph{Creator Space pagina}
+\label{par:creator-space-pagina}
+De Creator Space pagina bestaat uit twee componenten. Het component \textit{Collected} roept de methode \textit{fetchMyNFTs} aan die de verzamelde NFTs retourneert van het adres van de digitale portmonnee van de verbonden gebruiker die deze leestransactie verstuurd.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/koncept3/k3-creator-space-collected-nft.png}
+    \caption[Creator Space Collected pagina]{Creator Space Collected pagina}
+    \label{fig:koncept3-creator-space-collected}
+\end{figure}
+Op dezelfde manier gaat het component \textit{Created} te werk, maar hier wordt de methode \textit{fetchBrandItemsCreated} aangeroepen die momenteel enkel voor de merkeigenaar de aangemaakte NFTs retourneert.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/koncept3/k3-creator-space-created-nft.png}
+    \caption[Creator Space Created pagina]{Creator Space Created pagina}
+    \label{fig:koncept3-creator-space-created}
+\end{figure}
+Beide componenten roepen de methodes aan vanuit het BrandStore smart contract.
+
+\paragraph{Home pagina}
+\label{par:home-pagina}
+Het is ironisch om te eindigen met de thuispagina van de applicatie, maar hier heb ik op het einde een mogelijke manier gegeven om traditionele of nieuwe klanten van een merk te laten kennismaken met heel wat nieuwe termen en concepten door handleidingen en informatiebronnen aan te bieden. Hiervoor hebben we onze smart contracts niet nodig.  
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{images/koncept3/k3-home-1-2.png}
+    \caption[Home pagina (1/2)]{Home pagina (1/2)}
+    \label{fig:home-page-1-2}
 \end{figure}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=1\textwidth]{images/wat-is-blockchain/contests.png}
-    \caption[Contest pagina]{Contests Pagina \newline Bron: Koncept3}
-    \label{fig:nft-page}
+    \includegraphics[width=1\textwidth]{images/koncept3/k3-home-2-2.png}
+    \caption[Home pagina (2/2)]{Home pagina (2/2)}
+    \label{fig:home-page-2-2}
 \end{figure}
-\subsection{Stap 07 - The Graph Protocol}
-\label{subsec:stap07-graph-protocol}
-We verwijzen steeds naar de code en de stappen in de 
-\href{https://github.com/ninodk/Koncept3/Step-07-The-Graph-Protocol}{GitHub-repository}.
